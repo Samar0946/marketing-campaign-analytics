@@ -1,0 +1,2173 @@
+date,channel,campaign,impressions,clicks,cost_eur,conversions,revenue_eur
+2026-01-01,Google Ads,Search - Brand,9273,412,632.84,35,2209.44
+2026-01-01,Google Ads,Search - Generic,7766,398,621.34,25,1733.51
+2026-01-01,Google Ads,Display Retargeting,7293,314,455.55,15,768.01
+2026-01-01,Meta Ads,Prospecting - Lookalike,7089,98,66.7,3,131.1
+2026-01-01,Meta Ads,Retargeting - Cart,11272,192,126.06,5,253.22
+2026-01-01,Meta Ads,Awareness - Video,8478,113,77.59,4,210.67
+2026-01-01,TikTok Ads,Spark Ads - GenZ,7008,136,54.29,2,93.16
+2026-01-01,TikTok Ads,In-Feed - Launch,5731,73,20.62,1,41.57
+2026-01-01,Email,Newsletter - Weekly,9772,299,29.38,26,1252.47
+2026-01-01,Email,Abandoned Cart Flow,6764,190,22.01,17,780.23
+2026-01-01,Influencer,Micro-Influencer Wave 1,8917,164,81.04,6,337.49
+2026-01-01,Influencer,Micro-Influencer Wave 2,10170,169,88.64,6,334.83
+2026-01-02,Google Ads,Search - Brand,7471,330,385.33,19,1358.5
+2026-01-02,Google Ads,Search - Generic,11366,508,818.26,37,2214.04
+2026-01-02,Google Ads,Display Retargeting,9254,473,658.64,40,1761.68
+2026-01-02,Meta Ads,Prospecting - Lookalike,10232,187,116.1,8,312.8
+2026-01-02,Meta Ads,Retargeting - Cart,8021,155,123.08,6,291.19
+2026-01-02,Meta Ads,Awareness - Video,7423,160,109.13,6,354.64
+2026-01-02,TikTok Ads,Spark Ads - GenZ,8694,138,49.39,3,110.59
+2026-01-02,TikTok Ads,In-Feed - Launch,5382,70,29.1,2,76.25
+2026-01-02,Email,Newsletter - Weekly,5484,155,14.7,12,704.52
+2026-01-02,Email,Abandoned Cart Flow,9345,350,35.92,32,1900.94
+2026-01-02,Influencer,Micro-Influencer Wave 1,4416,87,48.28,5,232.31
+2026-01-02,Influencer,Micro-Influencer Wave 2,9127,181,82.1,8,432.12
+2026-01-03,Google Ads,Search - Brand,8862,366,620.22,20,1393.9
+2026-01-03,Google Ads,Search - Generic,11451,469,600.83,33,2012.08
+2026-01-03,Google Ads,Display Retargeting,4530,205,241.27,15,864.67
+2026-01-03,Meta Ads,Prospecting - Lookalike,10266,152,94.03,8,361.22
+2026-01-03,Meta Ads,Retargeting - Cart,7820,181,89.28,8,456.63
+2026-01-03,Meta Ads,Awareness - Video,8845,115,59.94,5,286.88
+2026-01-03,TikTok Ads,Spark Ads - GenZ,7862,105,37.72,3,127.03
+2026-01-03,TikTok Ads,In-Feed - Launch,6078,118,50.55,2,90.5
+2026-01-03,Email,Newsletter - Weekly,5596,185,21.72,15,1015.61
+2026-01-03,Email,Abandoned Cart Flow,8163,271,34.81,23,1241.31
+2026-01-03,Influencer,Micro-Influencer Wave 1,5754,96,52.19,3,150.64
+2026-01-03,Influencer,Micro-Influencer Wave 2,8929,179,119.92,5,348.81
+2026-01-04,Google Ads,Search - Brand,8740,363,426.57,27,1706.73
+2026-01-04,Google Ads,Search - Generic,8907,417,577.42,25,1322.03
+2026-01-04,Google Ads,Display Retargeting,6714,325,469.61,18,1194.94
+2026-01-04,Meta Ads,Prospecting - Lookalike,8286,119,79.13,5,229.28
+2026-01-04,Meta Ads,Retargeting - Cart,8234,166,125.43,9,395.81
+2026-01-04,Meta Ads,Awareness - Video,5785,116,81.21,5,429.11
+2026-01-04,TikTok Ads,Spark Ads - GenZ,8636,142,64.93,5,187.39
+2026-01-04,TikTok Ads,In-Feed - Launch,8992,80,30.86,2,81.31
+2026-01-04,Email,Newsletter - Weekly,11931,268,29.56,19,1068.27
+2026-01-04,Email,Abandoned Cart Flow,9615,290,24.31,24,1570.48
+2026-01-04,Influencer,Micro-Influencer Wave 1,6177,128,70.88,3,195.45
+2026-01-04,Influencer,Micro-Influencer Wave 2,8755,104,58.8,2,109.64
+2026-01-05,Google Ads,Search - Brand,7248,322,484.95,25,1384.94
+2026-01-05,Google Ads,Search - Generic,8283,356,449.56,31,2115.44
+2026-01-05,Google Ads,Display Retargeting,6189,301,555.54,24,1268.28
+2026-01-05,Meta Ads,Prospecting - Lookalike,7944,183,106.32,9,550.77
+2026-01-05,Meta Ads,Retargeting - Cart,6944,123,41.08,4,211.92
+2026-01-05,Meta Ads,Awareness - Video,6219,152,77.61,6,336.28
+2026-01-05,TikTok Ads,Spark Ads - GenZ,12296,76,35.7,2,64.3
+2026-01-05,TikTok Ads,In-Feed - Launch,10083,129,46.95,3,110.75
+2026-01-05,Email,Newsletter - Weekly,9295,303,37.51,23,1772.48
+2026-01-05,Email,Abandoned Cart Flow,4627,136,14.8,12,660.22
+2026-01-05,Influencer,Micro-Influencer Wave 1,8568,154,77.21,6,305.14
+2026-01-05,Influencer,Micro-Influencer Wave 2,7473,176,101.26,7,371.26
+2026-01-06,Google Ads,Search - Brand,7246,309,481.09,23,1491.15
+2026-01-06,Google Ads,Search - Generic,9409,471,600.89,35,2218.39
+2026-01-06,Google Ads,Display Retargeting,8643,426,670.24,33,2489.65
+2026-01-06,Meta Ads,Prospecting - Lookalike,9189,190,117.75,9,485.63
+2026-01-06,Meta Ads,Retargeting - Cart,9362,190,108.34,12,563.42
+2026-01-06,Meta Ads,Awareness - Video,6366,144,104.71,7,420.19
+2026-01-06,TikTok Ads,Spark Ads - GenZ,9113,76,30.75,1,47.8
+2026-01-06,TikTok Ads,In-Feed - Launch,8805,76,28.93,2,70.98
+2026-01-06,Email,Newsletter - Weekly,7262,224,23.22,19,1068.4
+2026-01-06,Email,Abandoned Cart Flow,9671,234,18.46,19,1107.56
+2026-01-06,Influencer,Micro-Influencer Wave 1,9851,255,158.29,8,382.78
+2026-01-06,Influencer,Micro-Influencer Wave 2,6850,136,71.56,5,206.91
+2026-01-07,Google Ads,Search - Brand,10387,531,731.27,39,2750.32
+2026-01-07,Google Ads,Search - Generic,8271,379,531.6,26,1529.21
+2026-01-07,Google Ads,Display Retargeting,9249,434,739.86,34,2795.67
+2026-01-07,Meta Ads,Prospecting - Lookalike,7429,159,106.19,10,485.34
+2026-01-07,Meta Ads,Retargeting - Cart,7263,113,50.05,4,195.71
+2026-01-07,Meta Ads,Awareness - Video,9539,184,153.26,10,503.85
+2026-01-07,TikTok Ads,Spark Ads - GenZ,7128,99,31.76,4,197.74
+2026-01-07,TikTok Ads,In-Feed - Launch,8115,41,19.73,1,49.9
+2026-01-07,Email,Newsletter - Weekly,5528,152,15.21,13,733.19
+2026-01-07,Email,Abandoned Cart Flow,10624,273,26.72,24,1538.77
+2026-01-07,Influencer,Micro-Influencer Wave 1,10828,167,70.71,7,354.61
+2026-01-07,Influencer,Micro-Influencer Wave 2,7473,195,109.11,9,436.86
+2026-01-08,Google Ads,Search - Brand,13929,724,975.75,57,3999.29
+2026-01-08,Google Ads,Search - Generic,12339,507,782.84,40,2037.2
+2026-01-08,Google Ads,Display Retargeting,6473,238,319.74,18,1386.34
+2026-01-08,Meta Ads,Prospecting - Lookalike,9363,229,118.04,6,327.33
+2026-01-08,Meta Ads,Retargeting - Cart,10076,180,80.72,7,311.95
+2026-01-08,Meta Ads,Awareness - Video,10732,208,116.14,8,372.21
+2026-01-08,TikTok Ads,Spark Ads - GenZ,9049,143,48.74,5,178.79
+2026-01-08,TikTok Ads,In-Feed - Launch,7371,85,28.72,2,60.83
+2026-01-08,Email,Newsletter - Weekly,13709,413,36.97,38,2245.85
+2026-01-08,Email,Abandoned Cart Flow,8685,281,31.29,23,1274.05
+2026-01-08,Influencer,Micro-Influencer Wave 1,8561,92,39.1,4,244.64
+2026-01-08,Influencer,Micro-Influencer Wave 2,8621,192,110.53,12,683.48
+2026-01-09,Google Ads,Search - Brand,8848,364,386.8,26,1532.68
+2026-01-09,Google Ads,Search - Generic,5890,249,292.05,21,1513.12
+2026-01-09,Google Ads,Display Retargeting,9123,464,657.14,28,2161.18
+2026-01-09,Meta Ads,Prospecting - Lookalike,10372,143,90.3,5,219.69
+2026-01-09,Meta Ads,Retargeting - Cart,11257,288,147.93,14,697.13
+2026-01-09,Meta Ads,Awareness - Video,8028,125,70.72,5,241.76
+2026-01-09,TikTok Ads,Spark Ads - GenZ,9759,115,44.35,2,70.77
+2026-01-09,TikTok Ads,In-Feed - Launch,10867,152,51.88,4,184.04
+2026-01-09,Email,Newsletter - Weekly,5326,171,15.4,16,862.3
+2026-01-09,Email,Abandoned Cart Flow,5016,117,11.78,10,527.65
+2026-01-09,Influencer,Micro-Influencer Wave 1,10600,141,76.78,3,128.36
+2026-01-09,Influencer,Micro-Influencer Wave 2,9249,153,79.3,6,260.31
+2026-01-10,Google Ads,Search - Brand,9288,375,566.72,31,1402.03
+2026-01-10,Google Ads,Search - Generic,6152,291,394.99,21,1263.53
+2026-01-10,Google Ads,Display Retargeting,7849,348,572.54,25,1692.52
+2026-01-10,Meta Ads,Prospecting - Lookalike,6892,110,66.86,5,258.16
+2026-01-10,Meta Ads,Retargeting - Cart,8239,216,158.75,9,581.49
+2026-01-10,Meta Ads,Awareness - Video,6899,67,36.96,1,52.19
+2026-01-10,TikTok Ads,Spark Ads - GenZ,7718,144,60.42,4,186.54
+2026-01-10,TikTok Ads,In-Feed - Launch,3436,44,19.64,0,0.0
+2026-01-10,Email,Newsletter - Weekly,8333,236,25.84,26,1597.83
+2026-01-10,Email,Abandoned Cart Flow,8160,229,19.98,22,1169.33
+2026-01-10,Influencer,Micro-Influencer Wave 1,7820,141,83.12,5,281.5
+2026-01-10,Influencer,Micro-Influencer Wave 2,6703,126,59.13,3,153.06
+2026-01-11,Google Ads,Search - Brand,8988,371,587.15,30,2049.22
+2026-01-11,Google Ads,Search - Generic,11104,465,529.46,24,1847.24
+2026-01-11,Google Ads,Display Retargeting,8794,393,573.31,23,1945.02
+2026-01-11,Meta Ads,Prospecting - Lookalike,7802,143,103.07,7,397.54
+2026-01-11,Meta Ads,Retargeting - Cart,6064,120,100.02,7,474.22
+2026-01-11,Meta Ads,Awareness - Video,6592,92,58.67,4,255.01
+2026-01-11,TikTok Ads,Spark Ads - GenZ,4360,78,30.46,2,63.81
+2026-01-11,TikTok Ads,In-Feed - Launch,4431,67,27.09,1,29.64
+2026-01-11,Email,Newsletter - Weekly,6923,253,24.31,18,1044.61
+2026-01-11,Email,Abandoned Cart Flow,7042,135,13.39,11,721.27
+2026-01-11,Influencer,Micro-Influencer Wave 1,11051,270,142.51,6,411.52
+2026-01-11,Influencer,Micro-Influencer Wave 2,7669,153,83.85,5,234.23
+2026-01-12,Google Ads,Search - Brand,7456,319,444.41,20,1185.94
+2026-01-12,Google Ads,Search - Generic,8936,393,674.32,17,1253.44
+2026-01-12,Google Ads,Display Retargeting,11417,419,556.45,27,1450.98
+2026-01-12,Meta Ads,Prospecting - Lookalike,7012,95,77.98,5,325.86
+2026-01-12,Meta Ads,Retargeting - Cart,10275,138,82.64,6,271.34
+2026-01-12,Meta Ads,Awareness - Video,10257,174,106.74,9,526.99
+2026-01-12,TikTok Ads,Spark Ads - GenZ,7919,131,43.9,4,178.98
+2026-01-12,TikTok Ads,In-Feed - Launch,8031,106,34.44,4,154.08
+2026-01-12,Email,Newsletter - Weekly,7567,258,23.07,19,903.39
+2026-01-12,Email,Abandoned Cart Flow,10024,249,31.45,17,1250.72
+2026-01-12,Influencer,Micro-Influencer Wave 1,9164,179,90.4,6,286.19
+2026-01-12,Influencer,Micro-Influencer Wave 2,11106,227,127.66,7,332.81
+2026-01-13,Google Ads,Search - Brand,9141,348,388.67,26,1725.54
+2026-01-13,Google Ads,Search - Generic,8097,364,536.17,23,1351.79
+2026-01-13,Google Ads,Display Retargeting,8903,365,542.29,19,1391.43
+2026-01-13,Meta Ads,Prospecting - Lookalike,9490,180,134.25,11,694.26
+2026-01-13,Meta Ads,Retargeting - Cart,4581,59,34.76,2,118.28
+2026-01-13,Meta Ads,Awareness - Video,6948,130,74.93,5,218.73
+2026-01-13,TikTok Ads,Spark Ads - GenZ,6528,43,14.68,1,32.4
+2026-01-13,TikTok Ads,In-Feed - Launch,14074,196,80.57,4,182.41
+2026-01-13,Email,Newsletter - Weekly,7266,221,30.59,19,1314.69
+2026-01-13,Email,Abandoned Cart Flow,6995,208,26.32,17,1266.49
+2026-01-13,Influencer,Micro-Influencer Wave 1,9989,177,106.58,7,370.82
+2026-01-13,Influencer,Micro-Influencer Wave 2,5156,88,46.6,3,158.9
+2026-01-14,Google Ads,Search - Brand,8615,341,504.63,25,1736.96
+2026-01-14,Google Ads,Search - Generic,10478,506,757.19,35,1809.93
+2026-01-14,Google Ads,Display Retargeting,9135,418,609.04,23,1296.09
+2026-01-14,Meta Ads,Prospecting - Lookalike,10421,185,132.54,8,441.9
+2026-01-14,Meta Ads,Retargeting - Cart,10184,162,106.82,6,309.14
+2026-01-14,Meta Ads,Awareness - Video,7611,143,86.28,8,382.75
+2026-01-14,TikTok Ads,Spark Ads - GenZ,7864,80,38.95,2,96.51
+2026-01-14,TikTok Ads,In-Feed - Launch,5185,67,30.38,2,97.05
+2026-01-14,Email,Newsletter - Weekly,7182,255,34.29,22,1241.59
+2026-01-14,Email,Abandoned Cart Flow,11246,408,37.6,35,2021.1
+2026-01-14,Influencer,Micro-Influencer Wave 1,5476,89,41.58,2,95.45
+2026-01-14,Influencer,Micro-Influencer Wave 2,8732,228,106.62,10,462.88
+2026-01-15,Google Ads,Search - Brand,7901,376,437.75,27,1790.95
+2026-01-15,Google Ads,Search - Generic,8984,414,793.06,26,1579.55
+2026-01-15,Google Ads,Display Retargeting,6753,288,364.65,23,1756.37
+2026-01-15,Meta Ads,Prospecting - Lookalike,6858,100,69.6,3,180.19
+2026-01-15,Meta Ads,Retargeting - Cart,8405,100,80.09,6,300.59
+2026-01-15,Meta Ads,Awareness - Video,7224,138,94.2,7,497.57
+2026-01-15,TikTok Ads,Spark Ads - GenZ,7646,67,21.26,1,39.73
+2026-01-15,TikTok Ads,In-Feed - Launch,11589,115,47.54,3,148.52
+2026-01-15,Email,Newsletter - Weekly,13053,363,33.64,36,2356.38
+2026-01-15,Email,Abandoned Cart Flow,11693,378,35.76,36,2479.31
+2026-01-15,Influencer,Micro-Influencer Wave 1,9640,212,135.26,9,531.52
+2026-01-15,Influencer,Micro-Influencer Wave 2,9297,179,100.62,8,331.72
+2026-01-16,Google Ads,Search - Brand,8464,367,516.02,30,1995.86
+2026-01-16,Google Ads,Search - Generic,7840,310,482.58,23,1893.04
+2026-01-16,Google Ads,Display Retargeting,7154,328,476.38,28,1798.65
+2026-01-16,Meta Ads,Prospecting - Lookalike,8291,169,112.92,6,339.32
+2026-01-16,Meta Ads,Retargeting - Cart,9830,136,90.16,5,322.8
+2026-01-16,Meta Ads,Awareness - Video,4799,75,51.51,4,217.9
+2026-01-16,TikTok Ads,Spark Ads - GenZ,6674,130,40.71,1,43.52
+2026-01-16,TikTok Ads,In-Feed - Launch,6777,53,23.45,1,35.49
+2026-01-16,Email,Newsletter - Weekly,5269,176,19.32,15,1121.6
+2026-01-16,Email,Abandoned Cart Flow,5677,135,12.1,12,743.36
+2026-01-16,Influencer,Micro-Influencer Wave 1,7283,155,69.25,7,331.4
+2026-01-16,Influencer,Micro-Influencer Wave 2,9915,211,124.0,8,412.65
+2026-01-17,Google Ads,Search - Brand,7411,372,536.15,28,1799.9
+2026-01-17,Google Ads,Search - Generic,8683,367,652.6,25,1338.84
+2026-01-17,Google Ads,Display Retargeting,6589,278,438.28,17,1044.32
+2026-01-17,Meta Ads,Prospecting - Lookalike,3368,54,22.34,1,61.08
+2026-01-17,Meta Ads,Retargeting - Cart,7639,150,83.36,6,329.83
+2026-01-17,Meta Ads,Awareness - Video,4536,108,79.44,4,220.86
+2026-01-17,TikTok Ads,Spark Ads - GenZ,6717,25,9.63,0,0.0
+2026-01-17,TikTok Ads,In-Feed - Launch,5936,113,49.54,2,89.16
+2026-01-17,Email,Newsletter - Weekly,8618,290,29.26,24,1574.06
+2026-01-17,Email,Abandoned Cart Flow,7013,235,25.74,23,1281.52
+2026-01-17,Influencer,Micro-Influencer Wave 1,8488,176,126.93,4,247.55
+2026-01-17,Influencer,Micro-Influencer Wave 2,6701,116,59.17,3,154.18
+2026-01-18,Google Ads,Search - Brand,7010,299,417.07,27,2128.15
+2026-01-18,Google Ads,Search - Generic,6876,310,441.81,23,1306.81
+2026-01-18,Google Ads,Display Retargeting,5801,222,329.41,16,978.15
+2026-01-18,Meta Ads,Prospecting - Lookalike,8640,113,57.32,5,316.88
+2026-01-18,Meta Ads,Retargeting - Cart,8810,142,107.23,6,321.71
+2026-01-18,Meta Ads,Awareness - Video,7570,156,77.42,9,594.37
+2026-01-18,TikTok Ads,Spark Ads - GenZ,5230,71,30.5,2,71.2
+2026-01-18,TikTok Ads,In-Feed - Launch,5159,61,28.69,2,74.07
+2026-01-18,Email,Newsletter - Weekly,7396,137,16.06,9,513.9
+2026-01-18,Email,Abandoned Cart Flow,4464,110,12.92,9,564.95
+2026-01-18,Influencer,Micro-Influencer Wave 1,6127,134,74.55,2,111.94
+2026-01-18,Influencer,Micro-Influencer Wave 2,5435,74,38.09,3,164.41
+2026-01-19,Google Ads,Search - Brand,6488,282,375.75,25,1701.39
+2026-01-19,Google Ads,Search - Generic,7872,386,559.76,26,1649.16
+2026-01-19,Google Ads,Display Retargeting,6980,313,486.03,22,1558.94
+2026-01-19,Meta Ads,Prospecting - Lookalike,6964,127,57.81,6,346.63
+2026-01-19,Meta Ads,Retargeting - Cart,8881,56,47.8,2,127.73
+2026-01-19,Meta Ads,Awareness - Video,5260,107,58.56,4,281.25
+2026-01-19,TikTok Ads,Spark Ads - GenZ,6769,87,39.34,3,123.61
+2026-01-19,TikTok Ads,In-Feed - Launch,7756,167,66.22,5,242.03
+2026-01-19,Email,Newsletter - Weekly,9072,315,34.52,24,1753.62
+2026-01-19,Email,Abandoned Cart Flow,5071,158,14.01,14,876.82
+2026-01-19,Influencer,Micro-Influencer Wave 1,7679,166,113.4,6,276.28
+2026-01-19,Influencer,Micro-Influencer Wave 2,8821,218,97.82,8,428.88
+2026-01-20,Google Ads,Search - Brand,6442,325,444.76,23,1463.15
+2026-01-20,Google Ads,Search - Generic,6987,283,310.62,24,1397.38
+2026-01-20,Google Ads,Display Retargeting,5235,190,240.51,10,781.36
+2026-01-20,Meta Ads,Prospecting - Lookalike,8718,132,114.79,7,366.81
+2026-01-20,Meta Ads,Retargeting - Cart,2611,70,36.02,1,63.18
+2026-01-20,Meta Ads,Awareness - Video,11206,263,185.41,13,803.76
+2026-01-20,TikTok Ads,Spark Ads - GenZ,8281,108,43.88,3,101.9
+2026-01-20,TikTok Ads,In-Feed - Launch,6472,33,13.01,0,0.0
+2026-01-20,Email,Newsletter - Weekly,7273,258,29.35,19,989.58
+2026-01-20,Email,Abandoned Cart Flow,8597,224,21.65,21,1097.32
+2026-01-20,Influencer,Micro-Influencer Wave 1,7144,104,52.04,3,105.77
+2026-01-20,Influencer,Micro-Influencer Wave 2,7727,153,91.12,5,294.57
+2026-01-21,Google Ads,Search - Brand,7073,306,436.26,23,1503.99
+2026-01-21,Google Ads,Search - Generic,6928,292,368.15,16,1263.95
+2026-01-21,Google Ads,Display Retargeting,4725,199,248.58,15,939.61
+2026-01-21,Meta Ads,Prospecting - Lookalike,8998,137,92.78,5,360.81
+2026-01-21,Meta Ads,Retargeting - Cart,4822,92,65.48,4,214.07
+2026-01-21,Meta Ads,Awareness - Video,6636,120,76.28,6,436.11
+2026-01-21,TikTok Ads,Spark Ads - GenZ,5902,38,15.0,2,67.14
+2026-01-21,TikTok Ads,In-Feed - Launch,9669,180,66.02,6,318.16
+2026-01-21,Email,Newsletter - Weekly,6208,181,16.52,14,767.28
+2026-01-21,Email,Abandoned Cart Flow,4760,143,12.65,13,618.19
+2026-01-21,Influencer,Micro-Influencer Wave 1,7426,173,66.69,6,346.93
+2026-01-21,Influencer,Micro-Influencer Wave 2,4784,127,74.24,3,142.66
+2026-01-22,Google Ads,Search - Brand,7756,351,531.11,21,1393.45
+2026-01-22,Google Ads,Search - Generic,4400,196,237.2,12,898.66
+2026-01-22,Google Ads,Display Retargeting,8663,410,479.95,27,2017.03
+2026-01-22,Meta Ads,Prospecting - Lookalike,7047,192,132.16,9,472.74
+2026-01-22,Meta Ads,Retargeting - Cart,7033,122,87.72,6,292.27
+2026-01-22,Meta Ads,Awareness - Video,4541,48,33.58,1,37.78
+2026-01-22,TikTok Ads,Spark Ads - GenZ,7467,164,65.54,6,243.93
+2026-01-22,TikTok Ads,In-Feed - Launch,6638,104,39.79,3,127.72
+2026-01-22,Email,Newsletter - Weekly,5669,192,18.7,15,964.38
+2026-01-22,Email,Abandoned Cart Flow,5277,158,15.78,15,956.96
+2026-01-22,Influencer,Micro-Influencer Wave 1,6763,157,104.36,6,288.5
+2026-01-22,Influencer,Micro-Influencer Wave 2,4574,71,37.26,2,93.01
+2026-01-23,Google Ads,Search - Brand,6902,325,450.19,24,1572.38
+2026-01-23,Google Ads,Search - Generic,3445,142,194.5,8,558.4
+2026-01-23,Google Ads,Display Retargeting,9411,469,635.58,39,2581.38
+2026-01-23,Meta Ads,Prospecting - Lookalike,6232,96,59.57,3,169.09
+2026-01-23,Meta Ads,Retargeting - Cart,7079,127,87.96,7,438.18
+2026-01-23,Meta Ads,Awareness - Video,4279,33,24.46,1,53.2
+2026-01-23,TikTok Ads,Spark Ads - GenZ,4815,23,9.95,0,0.0
+2026-01-23,TikTok Ads,In-Feed - Launch,2397,23,9.74,0,0.0
+2026-01-23,Email,Newsletter - Weekly,6780,219,22.29,17,1182.73
+2026-01-23,Email,Abandoned Cart Flow,6536,195,16.77,16,846.75
+2026-01-23,Influencer,Micro-Influencer Wave 1,6512,174,76.01,3,179.31
+2026-01-23,Influencer,Micro-Influencer Wave 2,6450,111,70.57,3,187.82
+2026-01-24,Google Ads,Search - Brand,6817,293,542.94,18,1276.86
+2026-01-24,Google Ads,Search - Generic,6266,314,542.57,22,1297.4
+2026-01-24,Google Ads,Display Retargeting,6500,274,499.45,19,1179.47
+2026-01-24,Meta Ads,Prospecting - Lookalike,6099,76,42.2,4,198.98
+2026-01-24,Meta Ads,Retargeting - Cart,4304,86,65.84,4,251.87
+2026-01-24,Meta Ads,Awareness - Video,4726,58,46.19,2,105.99
+2026-01-24,TikTok Ads,Spark Ads - GenZ,7765,110,47.01,5,174.26
+2026-01-24,TikTok Ads,In-Feed - Launch,7182,87,36.2,3,132.19
+2026-01-24,Email,Newsletter - Weekly,6614,226,21.36,18,929.55
+2026-01-24,Email,Abandoned Cart Flow,2963,113,9.43,9,520.07
+2026-01-24,Influencer,Micro-Influencer Wave 1,6277,146,90.66,4,186.65
+2026-01-24,Influencer,Micro-Influencer Wave 2,6241,118,80.55,4,215.52
+2026-01-25,Google Ads,Search - Brand,6897,342,491.8,19,1295.75
+2026-01-25,Google Ads,Search - Generic,4953,212,322.9,17,1107.89
+2026-01-25,Google Ads,Display Retargeting,6373,330,478.68,31,2155.25
+2026-01-25,Meta Ads,Prospecting - Lookalike,3312,69,47.41,3,181.16
+2026-01-25,Meta Ads,Retargeting - Cart,5711,74,46.59,2,100.71
+2026-01-25,Meta Ads,Awareness - Video,6787,167,114.98,5,292.78
+2026-01-25,TikTok Ads,Spark Ads - GenZ,7686,73,28.61,2,67.44
+2026-01-25,TikTok Ads,In-Feed - Launch,6875,79,33.59,1,36.5
+2026-01-25,Email,Newsletter - Weekly,6985,199,25.05,17,1050.56
+2026-01-25,Email,Abandoned Cart Flow,7296,177,13.03,13,911.31
+2026-01-25,Influencer,Micro-Influencer Wave 1,5100,154,77.53,5,301.68
+2026-01-25,Influencer,Micro-Influencer Wave 2,8883,250,162.42,11,580.14
+2026-01-26,Google Ads,Search - Brand,8491,363,445.83,25,1590.96
+2026-01-26,Google Ads,Search - Generic,6302,301,481.78,21,1613.23
+2026-01-26,Google Ads,Display Retargeting,5079,224,279.88,11,707.72
+2026-01-26,Meta Ads,Prospecting - Lookalike,6891,165,117.4,5,349.16
+2026-01-26,Meta Ads,Retargeting - Cart,9278,188,118.05,6,312.13
+2026-01-26,Meta Ads,Awareness - Video,9042,230,184.11,9,414.39
+2026-01-26,TikTok Ads,Spark Ads - GenZ,7358,36,15.1,1,36.27
+2026-01-26,TikTok Ads,In-Feed - Launch,4274,60,22.08,1,17.02
+2026-01-26,Email,Newsletter - Weekly,7059,261,32.6,22,1214.01
+2026-01-26,Email,Abandoned Cart Flow,7941,206,21.53,20,1396.31
+2026-01-26,Influencer,Micro-Influencer Wave 1,6930,132,63.04,3,138.56
+2026-01-26,Influencer,Micro-Influencer Wave 2,7761,183,88.52,9,412.48
+2026-01-27,Google Ads,Search - Brand,7255,304,270.84,23,1630.58
+2026-01-27,Google Ads,Search - Generic,6781,306,461.55,16,972.28
+2026-01-27,Google Ads,Display Retargeting,8743,349,510.11,19,1305.9
+2026-01-27,Meta Ads,Prospecting - Lookalike,7229,83,63.38,3,145.55
+2026-01-27,Meta Ads,Retargeting - Cart,7660,173,95.32,7,409.01
+2026-01-27,Meta Ads,Awareness - Video,8558,160,98.27,5,278.45
+2026-01-27,TikTok Ads,Spark Ads - GenZ,5339,10,4.26,0,0.0
+2026-01-27,TikTok Ads,In-Feed - Launch,5453,78,40.83,2,68.35
+2026-01-27,Email,Newsletter - Weekly,6961,247,22.31,20,1122.76
+2026-01-27,Email,Abandoned Cart Flow,5556,169,21.02,15,869.72
+2026-01-27,Influencer,Micro-Influencer Wave 1,6762,92,57.3,3,139.67
+2026-01-27,Influencer,Micro-Influencer Wave 2,13117,278,135.66,8,457.5
+2026-01-28,Google Ads,Search - Brand,7724,303,482.69,19,1519.74
+2026-01-28,Google Ads,Search - Generic,9540,412,687.63,29,2082.84
+2026-01-28,Google Ads,Display Retargeting,8422,350,442.7,28,1745.01
+2026-01-28,Meta Ads,Prospecting - Lookalike,6753,95,65.67,6,278.76
+2026-01-28,Meta Ads,Retargeting - Cart,7557,178,114.32,8,372.01
+2026-01-28,Meta Ads,Awareness - Video,8316,143,106.69,8,605.73
+2026-01-28,TikTok Ads,Spark Ads - GenZ,8600,114,46.93,3,128.12
+2026-01-28,TikTok Ads,In-Feed - Launch,6957,88,42.16,1,49.12
+2026-01-28,Email,Newsletter - Weekly,9985,294,20.04,24,1689.02
+2026-01-28,Email,Abandoned Cart Flow,7468,194,17.93,19,1223.1
+2026-01-28,Influencer,Micro-Influencer Wave 1,7063,130,67.3,3,182.77
+2026-01-28,Influencer,Micro-Influencer Wave 2,6906,171,115.51,7,311.83
+2026-01-29,Google Ads,Search - Brand,8532,383,463.52,28,1555.9
+2026-01-29,Google Ads,Search - Generic,10051,433,624.49,31,1950.79
+2026-01-29,Google Ads,Display Retargeting,8887,383,606.28,21,1386.23
+2026-01-29,Meta Ads,Prospecting - Lookalike,11507,161,94.01,8,451.49
+2026-01-29,Meta Ads,Retargeting - Cart,8429,168,119.6,9,524.51
+2026-01-29,Meta Ads,Awareness - Video,7283,150,125.29,6,283.22
+2026-01-29,TikTok Ads,Spark Ads - GenZ,9895,113,30.47,4,142.87
+2026-01-29,TikTok Ads,In-Feed - Launch,7575,100,41.14,3,109.55
+2026-01-29,Email,Newsletter - Weekly,8744,253,28.1,24,1260.4
+2026-01-29,Email,Abandoned Cart Flow,9854,274,30.72,25,1867.64
+2026-01-29,Influencer,Micro-Influencer Wave 1,7317,136,74.58,4,217.6
+2026-01-29,Influencer,Micro-Influencer Wave 2,4618,72,33.26,3,185.05
+2026-01-30,Google Ads,Search - Brand,7791,345,488.08,28,1612.27
+2026-01-30,Google Ads,Search - Generic,8476,414,623.17,29,2117.24
+2026-01-30,Google Ads,Display Retargeting,2593,123,155.31,6,414.54
+2026-01-30,Meta Ads,Prospecting - Lookalike,10747,187,138.92,11,720.71
+2026-01-30,Meta Ads,Retargeting - Cart,11279,236,155.14,6,318.19
+2026-01-30,Meta Ads,Awareness - Video,6313,168,106.32,7,415.88
+2026-01-30,TikTok Ads,Spark Ads - GenZ,8087,151,54.76,4,136.24
+2026-01-30,TikTok Ads,In-Feed - Launch,5359,51,20.29,1,34.46
+2026-01-30,Email,Newsletter - Weekly,5187,153,11.85,14,849.23
+2026-01-30,Email,Abandoned Cart Flow,5084,146,12.95,13,919.41
+2026-01-30,Influencer,Micro-Influencer Wave 1,4249,86,46.16,3,149.12
+2026-01-30,Influencer,Micro-Influencer Wave 2,6496,121,58.6,5,240.85
+2026-01-31,Google Ads,Search - Brand,10344,462,578.07,25,1264.37
+2026-01-31,Google Ads,Search - Generic,4235,195,293.83,10,721.6
+2026-01-31,Google Ads,Display Retargeting,6165,281,488.54,22,1382.74
+2026-01-31,Meta Ads,Prospecting - Lookalike,5449,51,29.57,2,94.21
+2026-01-31,Meta Ads,Retargeting - Cart,6781,124,77.88,4,225.4
+2026-01-31,Meta Ads,Awareness - Video,7786,106,83.48,4,220.6
+2026-01-31,TikTok Ads,Spark Ads - GenZ,8253,106,48.46,3,105.3
+2026-01-31,TikTok Ads,In-Feed - Launch,7645,56,22.76,1,38.34
+2026-01-31,Email,Newsletter - Weekly,6786,152,13.95,13,796.63
+2026-01-31,Email,Abandoned Cart Flow,5210,182,15.84,18,1141.52
+2026-01-31,Influencer,Micro-Influencer Wave 1,5879,159,71.79,7,392.03
+2026-01-31,Influencer,Micro-Influencer Wave 2,5836,149,78.88,5,250.41
+2026-02-01,Google Ads,Search - Brand,6972,336,526.39,17,1282.39
+2026-02-01,Google Ads,Search - Generic,4216,207,338.78,12,740.56
+2026-02-01,Google Ads,Display Retargeting,5220,230,307.12,17,1283.2
+2026-02-01,Meta Ads,Prospecting - Lookalike,9732,153,96.33,4,194.21
+2026-02-01,Meta Ads,Retargeting - Cart,8955,219,115.99,8,438.31
+2026-02-01,Meta Ads,Awareness - Video,7720,113,78.12,4,219.54
+2026-02-01,TikTok Ads,Spark Ads - GenZ,8200,98,36.63,2,78.59
+2026-02-01,TikTok Ads,In-Feed - Launch,6547,71,35.21,2,75.27
+2026-02-01,Email,Newsletter - Weekly,8471,242,28.46,22,1301.11
+2026-02-01,Email,Abandoned Cart Flow,8022,190,15.79,14,856.01
+2026-02-01,Influencer,Micro-Influencer Wave 1,10339,299,180.19,11,369.51
+2026-02-01,Influencer,Micro-Influencer Wave 2,6236,105,52.37,3,132.67
+2026-02-02,Google Ads,Search - Brand,4397,211,247.87,15,1223.89
+2026-02-02,Google Ads,Search - Generic,6704,233,312.21,18,1452.0
+2026-02-02,Google Ads,Display Retargeting,6029,283,368.55,19,1636.94
+2026-02-02,Meta Ads,Prospecting - Lookalike,5434,103,71.65,5,278.92
+2026-02-02,Meta Ads,Retargeting - Cart,9375,154,104.14,6,359.84
+2026-02-02,Meta Ads,Awareness - Video,7900,154,99.66,8,436.71
+2026-02-02,TikTok Ads,Spark Ads - GenZ,4846,82,28.34,1,35.23
+2026-02-02,TikTok Ads,In-Feed - Launch,11696,40,23.53,1,41.79
+2026-02-02,Email,Newsletter - Weekly,8585,267,28.79,25,1611.12
+2026-02-02,Email,Abandoned Cart Flow,8900,259,25.31,22,1519.54
+2026-02-02,Influencer,Micro-Influencer Wave 1,9997,82,49.54,3,143.55
+2026-02-02,Influencer,Micro-Influencer Wave 2,7859,192,120.61,5,256.28
+2026-02-03,Google Ads,Search - Brand,6731,265,336.12,20,1452.5
+2026-02-03,Google Ads,Search - Generic,10032,480,724.03,30,2053.66
+2026-02-03,Google Ads,Display Retargeting,10671,512,844.63,39,2644.65
+2026-02-03,Meta Ads,Prospecting - Lookalike,11270,201,113.37,8,392.33
+2026-02-03,Meta Ads,Retargeting - Cart,7390,128,73.31,5,199.26
+2026-02-03,Meta Ads,Awareness - Video,9365,168,95.82,8,500.0
+2026-02-03,TikTok Ads,Spark Ads - GenZ,5318,47,16.63,0,0.0
+2026-02-03,TikTok Ads,In-Feed - Launch,8460,92,25.74,3,90.26
+2026-02-03,Email,Newsletter - Weekly,9025,280,33.71,21,752.72
+2026-02-03,Email,Abandoned Cart Flow,9300,345,40.91,31,1738.07
+2026-02-03,Influencer,Micro-Influencer Wave 1,10685,172,101.36,6,338.89
+2026-02-03,Influencer,Micro-Influencer Wave 2,15026,324,164.6,11,372.32
+2026-02-04,Google Ads,Search - Brand,7469,323,416.65,23,1343.67
+2026-02-04,Google Ads,Search - Generic,11572,520,726.98,34,2252.21
+2026-02-04,Google Ads,Display Retargeting,10903,452,570.33,30,1626.99
+2026-02-04,Meta Ads,Prospecting - Lookalike,7187,115,84.55,5,282.74
+2026-02-04,Meta Ads,Retargeting - Cart,10962,191,131.42,8,456.98
+2026-02-04,Meta Ads,Awareness - Video,7722,63,40.13,3,187.23
+2026-02-04,TikTok Ads,Spark Ads - GenZ,11220,190,77.01,6,210.35
+2026-02-04,TikTok Ads,In-Feed - Launch,8324,120,56.67,3,109.2
+2026-02-04,Email,Newsletter - Weekly,9040,292,22.88,19,1056.32
+2026-02-04,Email,Abandoned Cart Flow,6280,175,17.11,14,1002.68
+2026-02-04,Influencer,Micro-Influencer Wave 1,9777,207,124.48,4,225.25
+2026-02-04,Influencer,Micro-Influencer Wave 2,8868,201,92.78,3,163.63
+2026-02-05,Google Ads,Search - Brand,10001,413,502.77,33,1831.0
+2026-02-05,Google Ads,Search - Generic,12895,533,817.66,35,2443.89
+2026-02-05,Google Ads,Display Retargeting,7897,350,493.01,20,1418.53
+2026-02-05,Meta Ads,Prospecting - Lookalike,7968,136,75.21,2,106.94
+2026-02-05,Meta Ads,Retargeting - Cart,14654,309,200.27,13,717.34
+2026-02-05,Meta Ads,Awareness - Video,10391,137,103.93,7,425.22
+2026-02-05,TikTok Ads,Spark Ads - GenZ,10143,122,53.73,4,148.67
+2026-02-05,TikTok Ads,In-Feed - Launch,7830,97,47.82,1,28.26
+2026-02-05,Email,Newsletter - Weekly,9517,287,29.45,26,1513.57
+2026-02-05,Email,Abandoned Cart Flow,12546,296,25.92,26,1218.22
+2026-02-05,Influencer,Micro-Influencer Wave 1,8739,232,128.0,8,303.35
+2026-02-05,Influencer,Micro-Influencer Wave 2,7732,143,74.9,6,314.77
+2026-02-06,Google Ads,Search - Brand,6638,305,458.91,24,1863.46
+2026-02-06,Google Ads,Search - Generic,6860,286,324.87,19,1305.89
+2026-02-06,Google Ads,Display Retargeting,11462,512,682.41,36,2099.48
+2026-02-06,Meta Ads,Prospecting - Lookalike,13995,161,107.55,10,550.54
+2026-02-06,Meta Ads,Retargeting - Cart,8756,145,91.7,8,298.44
+2026-02-06,Meta Ads,Awareness - Video,12717,156,97.34,6,358.25
+2026-02-06,TikTok Ads,Spark Ads - GenZ,5520,76,39.63,1,41.52
+2026-02-06,TikTok Ads,In-Feed - Launch,7671,105,42.12,2,87.81
+2026-02-06,Email,Newsletter - Weekly,13340,390,43.21,30,1570.46
+2026-02-06,Email,Abandoned Cart Flow,10279,369,38.87,32,1919.82
+2026-02-06,Influencer,Micro-Influencer Wave 1,6319,141,87.81,4,176.96
+2026-02-06,Influencer,Micro-Influencer Wave 2,9804,178,96.93,9,414.21
+2026-02-07,Google Ads,Search - Brand,7114,301,468.44,20,1196.1
+2026-02-07,Google Ads,Search - Generic,10395,526,670.08,27,1972.62
+2026-02-07,Google Ads,Display Retargeting,6476,311,306.73,24,1327.45
+2026-02-07,Meta Ads,Prospecting - Lookalike,9242,166,92.46,6,362.94
+2026-02-07,Meta Ads,Retargeting - Cart,8021,163,137.36,4,271.75
+2026-02-07,Meta Ads,Awareness - Video,8018,115,59.83,4,249.49
+2026-02-07,TikTok Ads,Spark Ads - GenZ,7565,136,42.56,4,119.92
+2026-02-07,TikTok Ads,In-Feed - Launch,8524,132,49.47,0,0.0
+2026-02-07,Email,Newsletter - Weekly,8667,274,32.48,21,1374.28
+2026-02-07,Email,Abandoned Cart Flow,10144,232,24.31,19,1127.61
+2026-02-07,Influencer,Micro-Influencer Wave 1,8493,153,75.62,5,196.51
+2026-02-07,Influencer,Micro-Influencer Wave 2,5693,129,58.72,5,258.5
+2026-02-08,Google Ads,Search - Brand,4417,186,307.04,11,674.13
+2026-02-08,Google Ads,Search - Generic,8667,417,561.77,26,1985.85
+2026-02-08,Google Ads,Display Retargeting,11147,545,772.76,33,1925.76
+2026-02-08,Meta Ads,Prospecting - Lookalike,8785,172,135.3,8,343.8
+2026-02-08,Meta Ads,Retargeting - Cart,9813,137,83.92,6,425.79
+2026-02-08,Meta Ads,Awareness - Video,13811,282,178.26,14,869.42
+2026-02-08,TikTok Ads,Spark Ads - GenZ,7147,137,56.69,4,181.31
+2026-02-08,TikTok Ads,In-Feed - Launch,8589,131,47.55,3,93.6
+2026-02-08,Email,Newsletter - Weekly,8623,285,30.46,30,1798.66
+2026-02-08,Email,Abandoned Cart Flow,9069,232,21.85,22,1469.44
+2026-02-08,Influencer,Micro-Influencer Wave 1,7199,141,59.89,4,220.49
+2026-02-08,Influencer,Micro-Influencer Wave 2,8887,195,108.05,6,256.3
+2026-02-09,Google Ads,Search - Brand,10618,495,744.15,32,1528.74
+2026-02-09,Google Ads,Search - Generic,11518,496,604.53,38,2350.83
+2026-02-09,Google Ads,Display Retargeting,11434,542,836.6,30,2240.87
+2026-02-09,Meta Ads,Prospecting - Lookalike,9629,159,105.57,4,233.08
+2026-02-09,Meta Ads,Retargeting - Cart,6713,84,42.13,4,199.86
+2026-02-09,Meta Ads,Awareness - Video,12505,198,95.74,6,389.32
+2026-02-09,TikTok Ads,Spark Ads - GenZ,8686,85,34.82,2,97.88
+2026-02-09,TikTok Ads,In-Feed - Launch,12312,130,41.66,3,126.25
+2026-02-09,Email,Newsletter - Weekly,6861,179,18.82,16,964.2
+2026-02-09,Email,Abandoned Cart Flow,7325,212,18.26,20,1365.64
+2026-02-09,Influencer,Micro-Influencer Wave 1,4867,79,33.7,2,94.66
+2026-02-09,Influencer,Micro-Influencer Wave 2,5763,94,43.91,3,145.66
+2026-02-10,Google Ads,Search - Brand,7287,333,427.97,22,1724.53
+2026-02-10,Google Ads,Search - Generic,11871,472,743.04,36,2009.3
+2026-02-10,Google Ads,Display Retargeting,10711,547,636.85,33,2413.66
+2026-02-10,Meta Ads,Prospecting - Lookalike,9495,191,130.49,9,399.49
+2026-02-10,Meta Ads,Retargeting - Cart,11219,254,159.42,11,470.26
+2026-02-10,Meta Ads,Awareness - Video,10034,203,130.72,11,575.6
+2026-02-10,TikTok Ads,Spark Ads - GenZ,10146,80,31.89,2,83.6
+2026-02-10,TikTok Ads,In-Feed - Launch,8070,92,41.36,2,54.29
+2026-02-10,Email,Newsletter - Weekly,12780,454,36.6,43,2406.98
+2026-02-10,Email,Abandoned Cart Flow,9477,295,28.46,24,1307.42
+2026-02-10,Influencer,Micro-Influencer Wave 1,6855,114,62.07,3,160.37
+2026-02-10,Influencer,Micro-Influencer Wave 2,12197,215,122.5,8,414.21
+2026-02-11,Google Ads,Search - Brand,8870,425,638.04,24,1726.88
+2026-02-11,Google Ads,Search - Generic,10636,446,627.95,34,2153.07
+2026-02-11,Google Ads,Display Retargeting,11040,601,742.2,33,2225.21
+2026-02-11,Meta Ads,Prospecting - Lookalike,10275,175,138.55,5,302.72
+2026-02-11,Meta Ads,Retargeting - Cart,7386,183,154.5,6,303.62
+2026-02-11,Meta Ads,Awareness - Video,10576,173,111.68,7,277.5
+2026-02-11,TikTok Ads,Spark Ads - GenZ,8675,80,29.63,3,89.84
+2026-02-11,TikTok Ads,In-Feed - Launch,10475,114,43.69,4,170.88
+2026-02-11,Email,Newsletter - Weekly,9947,336,31.93,28,1436.93
+2026-02-11,Email,Abandoned Cart Flow,6908,288,34.18,22,1087.25
+2026-02-11,Influencer,Micro-Influencer Wave 1,9754,216,128.58,7,328.97
+2026-02-11,Influencer,Micro-Influencer Wave 2,9418,191,70.08,6,247.13
+2026-02-12,Google Ads,Search - Brand,8859,504,744.49,33,2388.36
+2026-02-12,Google Ads,Search - Generic,9512,444,678.18,40,2238.12
+2026-02-12,Google Ads,Display Retargeting,9493,392,594.53,23,1418.2
+2026-02-12,Meta Ads,Prospecting - Lookalike,7861,172,127.2,5,277.2
+2026-02-12,Meta Ads,Retargeting - Cart,6982,90,56.6,3,223.24
+2026-02-12,Meta Ads,Awareness - Video,9406,117,69.61,6,430.25
+2026-02-12,TikTok Ads,Spark Ads - GenZ,5122,22,11.27,0,0.0
+2026-02-12,TikTok Ads,In-Feed - Launch,9622,19,7.6,0,0.0
+2026-02-12,Email,Newsletter - Weekly,6336,192,16.53,17,898.23
+2026-02-12,Email,Abandoned Cart Flow,7622,198,21.73,19,1104.34
+2026-02-12,Influencer,Micro-Influencer Wave 1,8569,121,63.56,4,275.87
+2026-02-12,Influencer,Micro-Influencer Wave 2,6128,158,99.89,5,310.34
+2026-02-13,Google Ads,Search - Brand,9016,419,581.93,34,2508.24
+2026-02-13,Google Ads,Search - Generic,6959,276,374.64,17,1096.36
+2026-02-13,Google Ads,Display Retargeting,10801,466,648.21,32,2297.2
+2026-02-13,Meta Ads,Prospecting - Lookalike,3615,56,37.55,3,153.19
+2026-02-13,Meta Ads,Retargeting - Cart,4379,89,52.34,2,100.01
+2026-02-13,Meta Ads,Awareness - Video,7868,122,53.06,6,391.19
+2026-02-13,TikTok Ads,Spark Ads - GenZ,9593,71,27.54,2,89.58
+2026-02-13,TikTok Ads,In-Feed - Launch,9627,87,35.23,3,154.94
+2026-02-13,Email,Newsletter - Weekly,9702,321,32.5,33,2088.18
+2026-02-13,Email,Abandoned Cart Flow,6473,230,25.41,19,1067.12
+2026-02-13,Influencer,Micro-Influencer Wave 1,8861,193,109.29,7,431.2
+2026-02-13,Influencer,Micro-Influencer Wave 2,10459,217,136.2,5,255.92
+2026-02-14,Google Ads,Search - Brand,9875,435,531.57,27,1519.64
+2026-02-14,Google Ads,Search - Generic,5465,237,261.84,16,1155.49
+2026-02-14,Google Ads,Display Retargeting,5256,268,403.95,21,1254.48
+2026-02-14,Meta Ads,Prospecting - Lookalike,8252,112,82.52,5,297.13
+2026-02-14,Meta Ads,Retargeting - Cart,4801,69,48.87,2,117.41
+2026-02-14,Meta Ads,Awareness - Video,4475,95,50.33,4,240.02
+2026-02-14,TikTok Ads,Spark Ads - GenZ,5615,80,33.25,1,31.93
+2026-02-14,TikTok Ads,In-Feed - Launch,3463,46,14.08,1,37.89
+2026-02-14,Email,Newsletter - Weekly,7954,229,21.77,22,1378.97
+2026-02-14,Email,Abandoned Cart Flow,7337,233,17.93,22,1427.79
+2026-02-14,Influencer,Micro-Influencer Wave 1,5071,96,52.49,3,152.01
+2026-02-14,Influencer,Micro-Influencer Wave 2,9233,224,98.95,9,527.68
+2026-02-15,Google Ads,Search - Brand,7224,356,648.84,28,1875.85
+2026-02-15,Google Ads,Search - Generic,8309,378,531.1,25,1937.68
+2026-02-15,Google Ads,Display Retargeting,5239,267,401.83,14,951.18
+2026-02-15,Meta Ads,Prospecting - Lookalike,3129,64,47.12,2,111.98
+2026-02-15,Meta Ads,Retargeting - Cart,9806,156,85.29,9,636.31
+2026-02-15,Meta Ads,Awareness - Video,6594,145,113.22,5,255.59
+2026-02-15,TikTok Ads,Spark Ads - GenZ,8615,161,69.84,3,167.69
+2026-02-15,TikTok Ads,In-Feed - Launch,5713,60,25.23,2,93.66
+2026-02-15,Email,Newsletter - Weekly,7271,231,23.25,22,874.8
+2026-02-15,Email,Abandoned Cart Flow,6099,188,15.55,17,992.19
+2026-02-15,Influencer,Micro-Influencer Wave 1,9479,249,127.38,8,379.27
+2026-02-15,Influencer,Micro-Influencer Wave 2,5844,121,58.98,2,105.96
+2026-02-16,Google Ads,Search - Brand,8694,363,576.45,23,1541.58
+2026-02-16,Google Ads,Search - Generic,9052,406,607.17,26,1649.13
+2026-02-16,Google Ads,Display Retargeting,7125,299,407.5,16,977.13
+2026-02-16,Meta Ads,Prospecting - Lookalike,6976,118,73.92,5,294.18
+2026-02-16,Meta Ads,Retargeting - Cart,9154,140,74.58,4,204.41
+2026-02-16,Meta Ads,Awareness - Video,6851,102,53.41,4,225.81
+2026-02-16,TikTok Ads,Spark Ads - GenZ,8629,84,31.52,1,39.75
+2026-02-16,TikTok Ads,In-Feed - Launch,5918,84,24.6,2,84.82
+2026-02-16,Email,Newsletter - Weekly,7857,320,33.68,25,1480.91
+2026-02-16,Email,Abandoned Cart Flow,4176,123,10.76,12,667.24
+2026-02-16,Influencer,Micro-Influencer Wave 1,7292,127,88.07,4,250.64
+2026-02-16,Influencer,Micro-Influencer Wave 2,9040,198,114.92,7,228.05
+2026-02-17,Google Ads,Search - Brand,6786,328,455.83,18,1162.45
+2026-02-17,Google Ads,Search - Generic,10402,519,719.84,41,2544.79
+2026-02-17,Google Ads,Display Retargeting,4187,172,297.25,11,693.58
+2026-02-17,Meta Ads,Prospecting - Lookalike,6747,172,139.07,11,591.0
+2026-02-17,Meta Ads,Retargeting - Cart,7833,93,73.84,3,170.2
+2026-02-17,Meta Ads,Awareness - Video,5293,82,46.61,3,152.06
+2026-02-17,TikTok Ads,Spark Ads - GenZ,6294,96,32.04,3,149.23
+2026-02-17,TikTok Ads,In-Feed - Launch,6358,58,22.4,2,83.11
+2026-02-17,Email,Newsletter - Weekly,6325,201,16.78,19,1202.11
+2026-02-17,Email,Abandoned Cart Flow,6733,179,15.52,17,1187.14
+2026-02-17,Influencer,Micro-Influencer Wave 1,6132,133,50.25,3,143.25
+2026-02-17,Influencer,Micro-Influencer Wave 2,5635,91,45.04,3,139.5
+2026-02-18,Google Ads,Search - Brand,3130,114,145.07,8,344.16
+2026-02-18,Google Ads,Search - Generic,6220,266,449.95,17,1157.09
+2026-02-18,Google Ads,Display Retargeting,7359,268,418.43,19,1312.26
+2026-02-18,Meta Ads,Prospecting - Lookalike,14085,136,111.27,5,286.49
+2026-02-18,Meta Ads,Retargeting - Cart,7027,114,67.77,5,214.31
+2026-02-18,Meta Ads,Awareness - Video,8442,137,73.96,5,325.29
+2026-02-18,TikTok Ads,Spark Ads - GenZ,6156,82,29.2,3,136.45
+2026-02-18,TikTok Ads,In-Feed - Launch,10393,117,51.49,3,151.1
+2026-02-18,Email,Newsletter - Weekly,5830,192,18.64,17,1032.48
+2026-02-18,Email,Abandoned Cart Flow,7556,223,23.02,23,1561.32
+2026-02-18,Influencer,Micro-Influencer Wave 1,8652,157,74.83,6,330.05
+2026-02-18,Influencer,Micro-Influencer Wave 2,9725,171,90.81,3,134.58
+2026-02-19,Google Ads,Search - Brand,8694,375,575.44,25,1689.81
+2026-02-19,Google Ads,Search - Generic,4963,225,173.67,15,779.34
+2026-02-19,Google Ads,Display Retargeting,9059,435,651.63,37,2124.12
+2026-02-19,Meta Ads,Prospecting - Lookalike,10001,217,136.05,12,553.8
+2026-02-19,Meta Ads,Retargeting - Cart,5525,86,51.46,2,129.57
+2026-02-19,Meta Ads,Awareness - Video,6510,126,74.89,3,171.48
+2026-02-19,TikTok Ads,Spark Ads - GenZ,3633,42,13.35,2,94.58
+2026-02-19,TikTok Ads,In-Feed - Launch,7144,121,42.26,4,166.39
+2026-02-19,Email,Newsletter - Weekly,7420,260,28.86,24,1122.26
+2026-02-19,Email,Abandoned Cart Flow,5290,156,15.82,12,951.52
+2026-02-19,Influencer,Micro-Influencer Wave 1,9599,215,119.53,7,282.69
+2026-02-19,Influencer,Micro-Influencer Wave 2,7095,149,66.69,5,233.79
+2026-02-20,Google Ads,Search - Brand,3587,149,195.66,13,902.88
+2026-02-20,Google Ads,Search - Generic,4568,214,230.06,17,1040.93
+2026-02-20,Google Ads,Display Retargeting,6698,336,379.58,18,1085.96
+2026-02-20,Meta Ads,Prospecting - Lookalike,8639,102,38.13,4,237.66
+2026-02-20,Meta Ads,Retargeting - Cart,8916,143,87.21,8,320.34
+2026-02-20,Meta Ads,Awareness - Video,6192,116,80.48,4,221.1
+2026-02-20,TikTok Ads,Spark Ads - GenZ,2592,24,10.25,0,0.0
+2026-02-20,TikTok Ads,In-Feed - Launch,7624,81,33.23,1,38.35
+2026-02-20,Email,Newsletter - Weekly,7905,242,22.07,22,1445.77
+2026-02-20,Email,Abandoned Cart Flow,3343,115,10.92,10,695.78
+2026-02-20,Influencer,Micro-Influencer Wave 1,4506,77,40.52,2,123.76
+2026-02-20,Influencer,Micro-Influencer Wave 2,5389,95,53.85,2,89.67
+2026-02-21,Google Ads,Search - Brand,6244,272,375.47,17,899.03
+2026-02-21,Google Ads,Search - Generic,6250,325,456.26,23,1622.46
+2026-02-21,Google Ads,Display Retargeting,3949,204,294.27,17,1005.31
+2026-02-21,Meta Ads,Prospecting - Lookalike,8415,177,124.59,8,424.09
+2026-02-21,Meta Ads,Retargeting - Cart,7522,139,63.69,4,214.05
+2026-02-21,Meta Ads,Awareness - Video,6233,110,84.57,2,112.3
+2026-02-21,TikTok Ads,Spark Ads - GenZ,3156,47,18.53,1,33.09
+2026-02-21,TikTok Ads,In-Feed - Launch,7636,123,53.51,3,133.92
+2026-02-21,Email,Newsletter - Weekly,4763,159,19.83,16,866.61
+2026-02-21,Email,Abandoned Cart Flow,6308,156,16.94,14,630.58
+2026-02-21,Influencer,Micro-Influencer Wave 1,4105,77,40.44,1,51.11
+2026-02-21,Influencer,Micro-Influencer Wave 2,6149,118,57.54,5,306.22
+2026-02-22,Google Ads,Search - Brand,5086,216,324.68,14,894.39
+2026-02-22,Google Ads,Search - Generic,6855,256,429.27,18,1110.74
+2026-02-22,Google Ads,Display Retargeting,5656,253,262.22,21,1371.94
+2026-02-22,Meta Ads,Prospecting - Lookalike,6426,140,77.06,6,317.15
+2026-02-22,Meta Ads,Retargeting - Cart,7010,66,42.26,2,116.92
+2026-02-22,Meta Ads,Awareness - Video,6465,98,56.9,4,191.31
+2026-02-22,TikTok Ads,Spark Ads - GenZ,7003,73,16.47,1,31.69
+2026-02-22,TikTok Ads,In-Feed - Launch,3426,24,9.76,1,42.51
+2026-02-22,Email,Newsletter - Weekly,4908,156,14.53,12,609.18
+2026-02-22,Email,Abandoned Cart Flow,3251,92,9.42,8,453.38
+2026-02-22,Influencer,Micro-Influencer Wave 1,4417,99,43.69,4,159.93
+2026-02-22,Influencer,Micro-Influencer Wave 2,4697,66,33.57,2,104.25
+2026-02-23,Google Ads,Search - Brand,8536,401,468.46,26,1527.72
+2026-02-23,Google Ads,Search - Generic,9140,367,582.68,28,2229.83
+2026-02-23,Google Ads,Display Retargeting,6156,294,552.47,18,948.95
+2026-02-23,Meta Ads,Prospecting - Lookalike,3635,75,34.98,3,175.5
+2026-02-23,Meta Ads,Retargeting - Cart,7176,141,94.71,8,379.05
+2026-02-23,Meta Ads,Awareness - Video,5697,84,61.4,4,234.44
+2026-02-23,TikTok Ads,Spark Ads - GenZ,8888,64,32.0,2,91.77
+2026-02-23,TikTok Ads,In-Feed - Launch,9913,53,19.53,1,45.77
+2026-02-23,Email,Newsletter - Weekly,5058,167,20.13,16,996.32
+2026-02-23,Email,Abandoned Cart Flow,5164,137,16.27,13,775.94
+2026-02-23,Influencer,Micro-Influencer Wave 1,6142,73,33.7,3,113.27
+2026-02-23,Influencer,Micro-Influencer Wave 2,7183,172,76.79,6,333.02
+2026-02-24,Google Ads,Search - Brand,6982,394,413.54,31,1972.15
+2026-02-24,Google Ads,Search - Generic,8304,388,483.46,28,1403.83
+2026-02-24,Google Ads,Display Retargeting,8010,370,567.62,29,1970.29
+2026-02-24,Meta Ads,Prospecting - Lookalike,7218,104,60.38,5,332.45
+2026-02-24,Meta Ads,Retargeting - Cart,6546,119,66.85,6,361.94
+2026-02-24,Meta Ads,Awareness - Video,10338,149,91.36,7,421.2
+2026-02-24,TikTok Ads,Spark Ads - GenZ,6585,56,25.36,2,65.34
+2026-02-24,TikTok Ads,In-Feed - Launch,9319,155,63.25,4,177.73
+2026-02-24,Email,Newsletter - Weekly,5461,164,11.11,16,760.13
+2026-02-24,Email,Abandoned Cart Flow,9577,274,26.53,22,1269.31
+2026-02-24,Influencer,Micro-Influencer Wave 1,9429,94,61.6,3,115.03
+2026-02-24,Influencer,Micro-Influencer Wave 2,5089,135,63.72,3,171.3
+2026-02-25,Google Ads,Search - Brand,7709,317,458.22,18,1328.52
+2026-02-25,Google Ads,Search - Generic,8994,423,624.33,37,2404.91
+2026-02-25,Google Ads,Display Retargeting,5007,234,430.11,14,869.52
+2026-02-25,Meta Ads,Prospecting - Lookalike,7848,139,77.04,7,514.92
+2026-02-25,Meta Ads,Retargeting - Cart,7456,107,53.39,5,319.16
+2026-02-25,Meta Ads,Awareness - Video,7952,143,84.73,4,246.71
+2026-02-25,TikTok Ads,Spark Ads - GenZ,8732,50,24.77,1,51.2
+2026-02-25,TikTok Ads,In-Feed - Launch,4723,30,11.73,1,54.37
+2026-02-25,Email,Newsletter - Weekly,8362,242,20.47,24,1254.78
+2026-02-25,Email,Abandoned Cart Flow,10002,288,35.67,27,1590.41
+2026-02-25,Influencer,Micro-Influencer Wave 1,6185,115,67.31,4,173.0
+2026-02-25,Influencer,Micro-Influencer Wave 2,6813,138,51.66,5,200.81
+2026-02-26,Google Ads,Search - Brand,5191,198,202.61,11,652.61
+2026-02-26,Google Ads,Search - Generic,10856,465,668.36,34,2245.65
+2026-02-26,Google Ads,Display Retargeting,7153,287,489.25,25,1288.47
+2026-02-26,Meta Ads,Prospecting - Lookalike,5427,91,50.59,4,196.7
+2026-02-26,Meta Ads,Retargeting - Cart,11242,255,171.04,14,893.86
+2026-02-26,Meta Ads,Awareness - Video,6266,92,60.5,4,224.45
+2026-02-26,TikTok Ads,Spark Ads - GenZ,4418,38,15.03,1,55.78
+2026-02-26,TikTok Ads,In-Feed - Launch,4767,66,32.3,3,110.29
+2026-02-26,Email,Newsletter - Weekly,8190,264,27.17,23,1460.22
+2026-02-26,Email,Abandoned Cart Flow,2676,87,8.86,7,534.62
+2026-02-26,Influencer,Micro-Influencer Wave 1,6063,111,79.29,2,87.2
+2026-02-26,Influencer,Micro-Influencer Wave 2,7026,164,93.01,3,131.23
+2026-02-27,Google Ads,Search - Brand,6371,284,423.0,21,1066.63
+2026-02-27,Google Ads,Search - Generic,9509,437,738.86,32,2361.94
+2026-02-27,Google Ads,Display Retargeting,8388,422,637.08,29,2412.2
+2026-02-27,Meta Ads,Prospecting - Lookalike,9181,186,97.75,5,286.71
+2026-02-27,Meta Ads,Retargeting - Cart,7785,121,80.31,7,423.94
+2026-02-27,Meta Ads,Awareness - Video,5369,94,53.72,3,155.07
+2026-02-27,TikTok Ads,Spark Ads - GenZ,6614,46,18.05,1,16.56
+2026-02-27,TikTok Ads,In-Feed - Launch,11367,185,69.82,5,153.13
+2026-02-27,Email,Newsletter - Weekly,10696,402,41.14,40,2456.09
+2026-02-27,Email,Abandoned Cart Flow,5001,141,14.38,12,699.01
+2026-02-27,Influencer,Micro-Influencer Wave 1,7340,144,79.82,3,126.79
+2026-02-27,Influencer,Micro-Influencer Wave 2,5099,121,45.53,5,295.45
+2026-02-28,Google Ads,Search - Brand,6090,210,278.07,14,796.81
+2026-02-28,Google Ads,Search - Generic,5739,293,451.11,17,887.73
+2026-02-28,Google Ads,Display Retargeting,6049,267,401.62,17,1174.56
+2026-02-28,Meta Ads,Prospecting - Lookalike,9775,207,133.58,8,417.17
+2026-02-28,Meta Ads,Retargeting - Cart,8532,132,86.38,6,305.91
+2026-02-28,Meta Ads,Awareness - Video,4327,83,53.46,4,202.92
+2026-02-28,TikTok Ads,Spark Ads - GenZ,8598,73,36.7,0,0.0
+2026-02-28,TikTok Ads,In-Feed - Launch,7370,64,27.23,2,44.53
+2026-02-28,Email,Newsletter - Weekly,7415,148,12.66,15,830.19
+2026-02-28,Email,Abandoned Cart Flow,4654,135,17.69,9,464.31
+2026-02-28,Influencer,Micro-Influencer Wave 1,9054,248,134.28,5,323.83
+2026-02-28,Influencer,Micro-Influencer Wave 2,9213,209,100.94,7,327.02
+2026-03-01,Google Ads,Search - Brand,7362,374,592.67,22,1672.26
+2026-03-01,Google Ads,Search - Generic,7332,350,597.79,20,1294.27
+2026-03-01,Google Ads,Display Retargeting,5896,228,335.8,21,1055.87
+2026-03-01,Meta Ads,Prospecting - Lookalike,6745,138,91.36,6,267.64
+2026-03-01,Meta Ads,Retargeting - Cart,7195,107,46.7,6,376.0
+2026-03-01,Meta Ads,Awareness - Video,6887,130,98.12,6,373.39
+2026-03-01,TikTok Ads,Spark Ads - GenZ,6294,108,45.28,3,89.52
+2026-03-01,TikTok Ads,In-Feed - Launch,7287,63,22.79,1,31.47
+2026-03-01,Email,Newsletter - Weekly,10412,367,47.27,28,1695.96
+2026-03-01,Email,Abandoned Cart Flow,4601,125,10.78,12,681.96
+2026-03-01,Influencer,Micro-Influencer Wave 1,8616,193,142.83,3,174.22
+2026-03-01,Influencer,Micro-Influencer Wave 2,8748,140,88.63,5,230.9
+2026-03-02,Google Ads,Search - Brand,6550,275,503.38,19,1353.88
+2026-03-02,Google Ads,Search - Generic,6618,277,450.74,15,925.17
+2026-03-02,Google Ads,Display Retargeting,8319,378,514.98,27,1904.66
+2026-03-02,Meta Ads,Prospecting - Lookalike,9764,137,85.25,7,435.1
+2026-03-02,Meta Ads,Retargeting - Cart,5418,105,48.0,4,280.73
+2026-03-02,Meta Ads,Awareness - Video,6294,92,66.65,2,99.88
+2026-03-02,TikTok Ads,Spark Ads - GenZ,9479,89,34.34,3,130.12
+2026-03-02,TikTok Ads,In-Feed - Launch,8799,93,39.26,2,87.32
+2026-03-02,Email,Newsletter - Weekly,7224,211,17.97,18,963.22
+2026-03-02,Email,Abandoned Cart Flow,5951,184,18.99,18,1017.92
+2026-03-02,Influencer,Micro-Influencer Wave 1,9091,201,117.93,5,245.97
+2026-03-02,Influencer,Micro-Influencer Wave 2,9000,180,68.02,6,394.2
+2026-03-03,Google Ads,Search - Brand,7724,325,480.48,23,1714.46
+2026-03-03,Google Ads,Search - Generic,5818,278,423.67,19,1286.48
+2026-03-03,Google Ads,Display Retargeting,10672,517,599.7,40,2579.3
+2026-03-03,Meta Ads,Prospecting - Lookalike,8642,158,100.39,8,434.64
+2026-03-03,Meta Ads,Retargeting - Cart,6112,100,66.74,5,299.12
+2026-03-03,Meta Ads,Awareness - Video,6683,186,125.7,10,537.86
+2026-03-03,TikTok Ads,Spark Ads - GenZ,9619,147,69.54,5,234.89
+2026-03-03,TikTok Ads,In-Feed - Launch,7819,75,31.5,2,76.44
+2026-03-03,Email,Newsletter - Weekly,10748,384,33.12,31,1825.19
+2026-03-03,Email,Abandoned Cart Flow,9140,255,30.67,24,1447.57
+2026-03-03,Influencer,Micro-Influencer Wave 1,5441,80,45.85,1,56.1
+2026-03-03,Influencer,Micro-Influencer Wave 2,8152,268,198.43,8,377.19
+2026-03-04,Google Ads,Search - Brand,10872,563,594.54,29,1740.69
+2026-03-04,Google Ads,Search - Generic,9973,468,760.34,27,1254.71
+2026-03-04,Google Ads,Display Retargeting,10572,440,429.49,31,2211.71
+2026-03-04,Meta Ads,Prospecting - Lookalike,8439,136,86.29,5,221.08
+2026-03-04,Meta Ads,Retargeting - Cart,7149,143,97.44,6,282.23
+2026-03-04,Meta Ads,Awareness - Video,8310,77,51.39,4,172.83
+2026-03-04,TikTok Ads,Spark Ads - GenZ,7430,98,46.57,2,68.92
+2026-03-04,TikTok Ads,In-Feed - Launch,4420,54,28.22,1,39.82
+2026-03-04,Email,Newsletter - Weekly,9406,281,24.67,27,1668.76
+2026-03-04,Email,Abandoned Cart Flow,8743,228,27.26,22,1222.69
+2026-03-04,Influencer,Micro-Influencer Wave 1,10885,196,95.16,5,169.16
+2026-03-04,Influencer,Micro-Influencer Wave 2,9731,123,55.18,1,47.31
+2026-03-05,Google Ads,Search - Brand,8557,373,440.53,21,1443.01
+2026-03-05,Google Ads,Search - Generic,7667,354,429.79,25,1885.66
+2026-03-05,Google Ads,Display Retargeting,10194,441,641.22,29,1886.83
+2026-03-05,Meta Ads,Prospecting - Lookalike,8167,141,94.57,4,187.49
+2026-03-05,Meta Ads,Retargeting - Cart,5805,67,35.6,3,143.57
+2026-03-05,Meta Ads,Awareness - Video,10033,181,82.91,9,553.38
+2026-03-05,TikTok Ads,Spark Ads - GenZ,6682,91,31.72,2,59.77
+2026-03-05,TikTok Ads,In-Feed - Launch,4905,51,20.02,1,30.53
+2026-03-05,Email,Newsletter - Weekly,8002,248,24.63,22,1202.06
+2026-03-05,Email,Abandoned Cart Flow,11496,290,31.12,29,1851.57
+2026-03-05,Influencer,Micro-Influencer Wave 1,8441,150,95.32,3,120.72
+2026-03-05,Influencer,Micro-Influencer Wave 2,8008,199,115.68,5,227.59
+2026-03-06,Google Ads,Search - Brand,7650,322,516.99,18,1401.66
+2026-03-06,Google Ads,Search - Generic,10910,538,700.9,36,1927.25
+2026-03-06,Google Ads,Display Retargeting,7853,368,615.36,21,1303.6
+2026-03-06,Meta Ads,Prospecting - Lookalike,8697,107,75.72,4,213.75
+2026-03-06,Meta Ads,Retargeting - Cart,8017,118,76.62,5,260.13
+2026-03-06,Meta Ads,Awareness - Video,7393,142,115.19,6,377.81
+2026-03-06,TikTok Ads,Spark Ads - GenZ,5897,74,24.73,1,34.09
+2026-03-06,TikTok Ads,In-Feed - Launch,11732,185,76.7,2,76.86
+2026-03-06,Email,Newsletter - Weekly,9721,298,21.56,24,1427.7
+2026-03-06,Email,Abandoned Cart Flow,10251,217,21.17,19,1269.14
+2026-03-06,Influencer,Micro-Influencer Wave 1,10604,236,114.23,3,134.57
+2026-03-06,Influencer,Micro-Influencer Wave 2,11302,289,175.89,11,561.41
+2026-03-07,Google Ads,Search - Brand,6689,297,519.9,17,1324.61
+2026-03-07,Google Ads,Search - Generic,7144,359,396.54,27,1595.86
+2026-03-07,Google Ads,Display Retargeting,5020,230,370.76,14,742.11
+2026-03-07,Meta Ads,Prospecting - Lookalike,7591,133,93.56,7,381.67
+2026-03-07,Meta Ads,Retargeting - Cart,11374,214,131.87,6,317.39
+2026-03-07,Meta Ads,Awareness - Video,7116,155,107.74,5,281.89
+2026-03-07,TikTok Ads,Spark Ads - GenZ,9074,164,74.33,6,242.88
+2026-03-07,TikTok Ads,In-Feed - Launch,8524,144,46.08,3,101.46
+2026-03-07,Email,Newsletter - Weekly,8506,297,27.04,19,1077.34
+2026-03-07,Email,Abandoned Cart Flow,9544,306,32.57,26,1293.96
+2026-03-07,Influencer,Micro-Influencer Wave 1,8771,146,106.61,5,216.77
+2026-03-07,Influencer,Micro-Influencer Wave 2,6582,129,68.4,5,247.46
+2026-03-08,Google Ads,Search - Brand,6385,335,472.47,26,1563.49
+2026-03-08,Google Ads,Search - Generic,8523,394,395.25,35,2636.38
+2026-03-08,Google Ads,Display Retargeting,7038,285,419.8,20,1356.91
+2026-03-08,Meta Ads,Prospecting - Lookalike,8188,163,128.95,8,372.82
+2026-03-08,Meta Ads,Retargeting - Cart,10476,257,246.03,8,455.54
+2026-03-08,Meta Ads,Awareness - Video,3746,75,44.74,4,195.21
+2026-03-08,TikTok Ads,Spark Ads - GenZ,4514,45,12.67,1,23.48
+2026-03-08,TikTok Ads,In-Feed - Launch,7870,29,11.04,1,42.89
+2026-03-08,Email,Newsletter - Weekly,6127,183,18.35,17,834.11
+2026-03-08,Email,Abandoned Cart Flow,8972,172,15.57,14,910.93
+2026-03-08,Influencer,Micro-Influencer Wave 1,7858,112,52.5,4,189.47
+2026-03-08,Influencer,Micro-Influencer Wave 2,6683,120,72.89,3,141.89
+2026-03-09,Google Ads,Search - Brand,14180,557,563.19,43,2561.55
+2026-03-09,Google Ads,Search - Generic,8462,354,476.29,30,2142.51
+2026-03-09,Google Ads,Display Retargeting,11175,439,508.48,18,1053.45
+2026-03-09,Meta Ads,Prospecting - Lookalike,11392,228,143.28,10,494.89
+2026-03-09,Meta Ads,Retargeting - Cart,9664,203,99.97,9,562.14
+2026-03-09,Meta Ads,Awareness - Video,8239,171,158.08,7,407.03
+2026-03-09,TikTok Ads,Spark Ads - GenZ,7497,95,40.62,3,95.53
+2026-03-09,TikTok Ads,In-Feed - Launch,9667,172,73.43,6,228.62
+2026-03-09,Email,Newsletter - Weekly,10916,339,29.06,31,1614.06
+2026-03-09,Email,Abandoned Cart Flow,7738,238,24.86,18,1231.77
+2026-03-09,Influencer,Micro-Influencer Wave 1,10508,180,76.17,6,266.59
+2026-03-09,Influencer,Micro-Influencer Wave 2,9453,175,67.27,5,227.78
+2026-03-10,Google Ads,Search - Brand,10589,446,781.62,22,1660.77
+2026-03-10,Google Ads,Search - Generic,8628,417,590.79,33,2042.74
+2026-03-10,Google Ads,Display Retargeting,6630,336,462.39,24,1797.07
+2026-03-10,Meta Ads,Prospecting - Lookalike,6782,138,81.76,6,333.47
+2026-03-10,Meta Ads,Retargeting - Cart,5712,85,66.45,4,218.0
+2026-03-10,Meta Ads,Awareness - Video,9696,163,127.51,7,397.98
+2026-03-10,TikTok Ads,Spark Ads - GenZ,11760,104,51.33,1,53.04
+2026-03-10,TikTok Ads,In-Feed - Launch,8289,91,26.08,2,63.36
+2026-03-10,Email,Newsletter - Weekly,7752,228,26.08,20,1249.23
+2026-03-10,Email,Abandoned Cart Flow,6637,175,22.22,14,1025.5
+2026-03-10,Influencer,Micro-Influencer Wave 1,8585,171,109.15,8,376.91
+2026-03-10,Influencer,Micro-Influencer Wave 2,8254,163,94.19,7,336.24
+2026-03-11,Google Ads,Search - Brand,10437,538,796.28,39,2061.1
+2026-03-11,Google Ads,Search - Generic,3094,144,198.73,9,602.53
+2026-03-11,Google Ads,Display Retargeting,8902,440,623.96,27,1968.88
+2026-03-11,Meta Ads,Prospecting - Lookalike,8548,171,103.19,6,334.04
+2026-03-11,Meta Ads,Retargeting - Cart,9068,180,112.29,4,206.15
+2026-03-11,Meta Ads,Awareness - Video,10833,182,113.93,9,443.74
+2026-03-11,TikTok Ads,Spark Ads - GenZ,5552,63,23.37,1,38.6
+2026-03-11,TikTok Ads,In-Feed - Launch,10149,121,50.63,5,186.28
+2026-03-11,Email,Newsletter - Weekly,9668,270,23.57,22,1235.74
+2026-03-11,Email,Abandoned Cart Flow,9851,388,34.63,33,1963.34
+2026-03-11,Influencer,Micro-Influencer Wave 1,9933,209,137.09,2,57.81
+2026-03-11,Influencer,Micro-Influencer Wave 2,7918,193,81.22,0,0.0
+2026-03-12,Google Ads,Search - Brand,9433,383,456.93,23,1515.34
+2026-03-12,Google Ads,Search - Generic,7499,352,281.79,21,1175.82
+2026-03-12,Google Ads,Display Retargeting,8321,356,558.05,18,1176.55
+2026-03-12,Meta Ads,Prospecting - Lookalike,10132,257,154.98,12,486.83
+2026-03-12,Meta Ads,Retargeting - Cart,3574,76,49.36,4,176.05
+2026-03-12,Meta Ads,Awareness - Video,10047,255,176.18,12,660.82
+2026-03-12,TikTok Ads,Spark Ads - GenZ,5399,94,34.15,3,82.49
+2026-03-12,TikTok Ads,In-Feed - Launch,6269,111,42.09,4,157.5
+2026-03-12,Email,Newsletter - Weekly,4797,161,14.68,15,903.03
+2026-03-12,Email,Abandoned Cart Flow,5461,167,22.2,15,893.1
+2026-03-12,Influencer,Micro-Influencer Wave 1,11282,235,133.31,5,249.35
+2026-03-12,Influencer,Micro-Influencer Wave 2,11193,186,124.16,6,245.39
+2026-03-13,Google Ads,Search - Brand,10876,476,742.32,31,2000.16
+2026-03-13,Google Ads,Search - Generic,9779,451,442.4,26,1883.32
+2026-03-13,Google Ads,Display Retargeting,8417,361,402.41,21,1025.34
+2026-03-13,Meta Ads,Prospecting - Lookalike,8484,132,73.36,5,289.56
+2026-03-13,Meta Ads,Retargeting - Cart,13260,158,120.56,8,390.14
+2026-03-13,Meta Ads,Awareness - Video,9147,147,98.21,8,478.76
+2026-03-13,TikTok Ads,Spark Ads - GenZ,9812,100,31.1,2,99.31
+2026-03-13,TikTok Ads,In-Feed - Launch,5381,41,16.71,0,0.0
+2026-03-13,Email,Newsletter - Weekly,7783,190,16.22,18,891.74
+2026-03-13,Email,Abandoned Cart Flow,5227,143,15.87,12,675.4
+2026-03-13,Influencer,Micro-Influencer Wave 1,8801,114,67.35,4,178.9
+2026-03-13,Influencer,Micro-Influencer Wave 2,10894,168,108.03,6,271.85
+2026-03-14,Google Ads,Search - Brand,7179,319,528.35,18,1060.2
+2026-03-14,Google Ads,Search - Generic,9084,387,614.99,33,2038.93
+2026-03-14,Google Ads,Display Retargeting,8443,340,529.89,24,1650.82
+2026-03-14,Meta Ads,Prospecting - Lookalike,6050,68,47.54,1,52.46
+2026-03-14,Meta Ads,Retargeting - Cart,8912,167,140.27,9,447.92
+2026-03-14,Meta Ads,Awareness - Video,7264,129,63.95,4,202.06
+2026-03-14,TikTok Ads,Spark Ads - GenZ,3542,43,16.56,0,0.0
+2026-03-14,TikTok Ads,In-Feed - Launch,8506,109,41.48,3,136.33
+2026-03-14,Email,Newsletter - Weekly,7769,207,21.56,21,1159.77
+2026-03-14,Email,Abandoned Cart Flow,10998,306,30.75,25,1544.65
+2026-03-14,Influencer,Micro-Influencer Wave 1,4072,72,33.11,2,111.91
+2026-03-14,Influencer,Micro-Influencer Wave 2,8380,88,63.23,3,125.36
+2026-03-15,Google Ads,Search - Brand,7287,333,419.57,23,1383.23
+2026-03-15,Google Ads,Search - Generic,6303,266,292.37,19,1323.97
+2026-03-15,Google Ads,Display Retargeting,7914,382,560.82,24,1721.22
+2026-03-15,Meta Ads,Prospecting - Lookalike,4632,66,36.7,3,187.63
+2026-03-15,Meta Ads,Retargeting - Cart,7866,175,98.75,8,431.99
+2026-03-15,Meta Ads,Awareness - Video,8496,149,91.26,7,434.07
+2026-03-15,TikTok Ads,Spark Ads - GenZ,5840,68,22.88,0,0.0
+2026-03-15,TikTok Ads,In-Feed - Launch,8079,105,29.72,2,44.51
+2026-03-15,Email,Newsletter - Weekly,9413,241,28.64,23,1214.29
+2026-03-15,Email,Abandoned Cart Flow,5026,157,13.71,14,785.92
+2026-03-15,Influencer,Micro-Influencer Wave 1,3889,43,24.45,1,43.58
+2026-03-15,Influencer,Micro-Influencer Wave 2,8231,203,107.09,6,312.01
+2026-03-16,Google Ads,Search - Brand,5286,242,366.85,18,891.11
+2026-03-16,Google Ads,Search - Generic,6477,268,380.82,20,1539.47
+2026-03-16,Google Ads,Display Retargeting,7010,301,494.07,21,1577.97
+2026-03-16,Meta Ads,Prospecting - Lookalike,8577,114,59.28,3,180.89
+2026-03-16,Meta Ads,Retargeting - Cart,10377,263,192.57,14,705.04
+2026-03-16,Meta Ads,Awareness - Video,5687,121,83.58,5,290.49
+2026-03-16,TikTok Ads,Spark Ads - GenZ,8646,148,70.7,5,233.83
+2026-03-16,TikTok Ads,In-Feed - Launch,9028,91,40.53,1,48.43
+2026-03-16,Email,Newsletter - Weekly,5610,174,15.19,16,955.66
+2026-03-16,Email,Abandoned Cart Flow,4810,152,13.88,15,900.16
+2026-03-16,Influencer,Micro-Influencer Wave 1,8790,142,71.2,4,219.41
+2026-03-16,Influencer,Micro-Influencer Wave 2,11354,190,121.38,2,76.89
+2026-03-17,Google Ads,Search - Brand,5892,233,248.72,17,1075.89
+2026-03-17,Google Ads,Search - Generic,8485,405,589.59,31,1997.76
+2026-03-17,Google Ads,Display Retargeting,5450,268,342.04,16,1017.23
+2026-03-17,Meta Ads,Prospecting - Lookalike,5981,97,66.3,4,191.27
+2026-03-17,Meta Ads,Retargeting - Cart,6805,151,105.46,9,579.97
+2026-03-17,Meta Ads,Awareness - Video,9967,124,89.84,5,252.96
+2026-03-17,TikTok Ads,Spark Ads - GenZ,8076,127,54.62,2,91.88
+2026-03-17,TikTok Ads,In-Feed - Launch,6515,83,31.69,2,92.26
+2026-03-17,Email,Newsletter - Weekly,5734,216,15.7,18,1133.31
+2026-03-17,Email,Abandoned Cart Flow,8882,262,25.97,24,1395.63
+2026-03-17,Influencer,Micro-Influencer Wave 1,10449,244,151.77,6,284.19
+2026-03-17,Influencer,Micro-Influencer Wave 2,7168,114,66.09,3,159.73
+2026-03-18,Google Ads,Search - Brand,5502,285,345.35,20,1426.7
+2026-03-18,Google Ads,Search - Generic,6440,311,355.12,26,1692.94
+2026-03-18,Google Ads,Display Retargeting,6391,279,437.99,17,1003.09
+2026-03-18,Meta Ads,Prospecting - Lookalike,7095,94,77.79,3,184.96
+2026-03-18,Meta Ads,Retargeting - Cart,7905,111,72.09,5,267.47
+2026-03-18,Meta Ads,Awareness - Video,9752,215,159.01,8,370.89
+2026-03-18,TikTok Ads,Spark Ads - GenZ,6359,81,35.05,0,0.0
+2026-03-18,TikTok Ads,In-Feed - Launch,7808,85,40.59,2,100.96
+2026-03-18,Email,Newsletter - Weekly,7106,239,29.76,24,1230.31
+2026-03-18,Email,Abandoned Cart Flow,7035,201,21.58,19,1012.49
+2026-03-18,Influencer,Micro-Influencer Wave 1,7639,91,60.88,2,96.89
+2026-03-18,Influencer,Micro-Influencer Wave 2,6930,170,53.7,5,235.77
+2026-03-19,Google Ads,Search - Brand,6467,335,406.58,26,1764.1
+2026-03-19,Google Ads,Search - Generic,9595,406,505.91,32,2188.88
+2026-03-19,Google Ads,Display Retargeting,4477,191,282.9,14,833.93
+2026-03-19,Meta Ads,Prospecting - Lookalike,1980,39,20.71,0,0.0
+2026-03-19,Meta Ads,Retargeting - Cart,8779,162,101.74,9,540.89
+2026-03-19,Meta Ads,Awareness - Video,10242,127,82.12,3,159.49
+2026-03-19,TikTok Ads,Spark Ads - GenZ,6841,99,39.87,3,136.88
+2026-03-19,TikTok Ads,In-Feed - Launch,11224,120,41.22,3,100.75
+2026-03-19,Email,Newsletter - Weekly,9997,288,26.36,24,1577.94
+2026-03-19,Email,Abandoned Cart Flow,7006,192,24.0,15,904.27
+2026-03-19,Influencer,Micro-Influencer Wave 1,8484,114,67.22,2,109.16
+2026-03-19,Influencer,Micro-Influencer Wave 2,5539,126,80.8,5,250.05
+2026-03-20,Google Ads,Search - Brand,6697,285,487.04,17,963.96
+2026-03-20,Google Ads,Search - Generic,8290,346,415.37,19,1161.6
+2026-03-20,Google Ads,Display Retargeting,6961,320,511.93,24,1523.35
+2026-03-20,Meta Ads,Prospecting - Lookalike,6756,135,104.5,6,307.48
+2026-03-20,Meta Ads,Retargeting - Cart,5343,65,46.47,3,178.86
+2026-03-20,Meta Ads,Awareness - Video,6879,162,97.65,8,437.52
+2026-03-20,TikTok Ads,Spark Ads - GenZ,6027,86,36.51,2,81.3
+2026-03-20,TikTok Ads,In-Feed - Launch,7040,151,71.13,5,204.47
+2026-03-20,Email,Newsletter - Weekly,8898,285,28.61,24,1424.46
+2026-03-20,Email,Abandoned Cart Flow,1474,45,4.17,4,240.62
+2026-03-20,Influencer,Micro-Influencer Wave 1,4995,98,45.44,3,150.98
+2026-03-20,Influencer,Micro-Influencer Wave 2,8810,148,81.82,3,160.84
+2026-03-21,Google Ads,Search - Brand,6684,314,439.71,23,1790.2
+2026-03-21,Google Ads,Search - Generic,5494,250,292.98,15,986.74
+2026-03-21,Google Ads,Display Retargeting,7549,331,447.0,21,1275.16
+2026-03-21,Meta Ads,Prospecting - Lookalike,6352,76,58.89,2,121.55
+2026-03-21,Meta Ads,Retargeting - Cart,4038,83,59.39,4,188.18
+2026-03-21,Meta Ads,Awareness - Video,6285,83,51.9,4,245.49
+2026-03-21,TikTok Ads,Spark Ads - GenZ,5939,48,21.06,1,21.44
+2026-03-21,TikTok Ads,In-Feed - Launch,7074,84,39.66,1,15.0
+2026-03-21,Email,Newsletter - Weekly,6329,197,14.7,15,1230.63
+2026-03-21,Email,Abandoned Cart Flow,5464,179,16.15,12,703.66
+2026-03-21,Influencer,Micro-Influencer Wave 1,5523,101,54.59,3,140.4
+2026-03-21,Influencer,Micro-Influencer Wave 2,4046,88,34.25,1,53.91
+2026-03-22,Google Ads,Search - Brand,6568,294,325.45,18,1132.16
+2026-03-22,Google Ads,Search - Generic,3503,147,225.94,12,739.73
+2026-03-22,Google Ads,Display Retargeting,6932,258,396.93,15,1011.88
+2026-03-22,Meta Ads,Prospecting - Lookalike,5468,127,71.72,6,316.58
+2026-03-22,Meta Ads,Retargeting - Cart,5599,96,54.48,4,218.0
+2026-03-22,Meta Ads,Awareness - Video,6181,113,82.24,6,279.57
+2026-03-22,TikTok Ads,Spark Ads - GenZ,7096,51,22.2,1,24.71
+2026-03-22,TikTok Ads,In-Feed - Launch,5965,60,21.27,2,69.54
+2026-03-22,Email,Newsletter - Weekly,4654,141,15.55,12,831.97
+2026-03-22,Email,Abandoned Cart Flow,6603,140,12.89,11,702.18
+2026-03-22,Influencer,Micro-Influencer Wave 1,2004,60,35.63,2,114.91
+2026-03-22,Influencer,Micro-Influencer Wave 2,9245,217,136.34,7,328.07
+2026-03-23,Google Ads,Search - Brand,5996,250,313.93,14,901.5
+2026-03-23,Google Ads,Search - Generic,3939,180,250.63,12,729.88
+2026-03-23,Google Ads,Display Retargeting,12042,607,691.16,43,2585.85
+2026-03-23,Meta Ads,Prospecting - Lookalike,5080,64,44.3,2,125.49
+2026-03-23,Meta Ads,Retargeting - Cart,8497,199,112.81,9,540.54
+2026-03-23,Meta Ads,Awareness - Video,5999,89,71.82,4,240.35
+2026-03-23,TikTok Ads,Spark Ads - GenZ,5407,38,13.9,1,31.49
+2026-03-23,TikTok Ads,In-Feed - Launch,6789,35,11.65,1,44.83
+2026-03-23,Email,Newsletter - Weekly,6139,159,13.45,13,847.03
+2026-03-23,Email,Abandoned Cart Flow,8386,234,19.35,21,1121.65
+2026-03-23,Influencer,Micro-Influencer Wave 1,5924,149,92.12,5,189.12
+2026-03-23,Influencer,Micro-Influencer Wave 2,7166,173,89.79,8,466.74
+2026-03-24,Google Ads,Search - Brand,9637,445,677.89,37,2537.43
+2026-03-24,Google Ads,Search - Generic,5953,257,372.67,14,893.96
+2026-03-24,Google Ads,Display Retargeting,8672,314,540.78,25,1533.05
+2026-03-24,Meta Ads,Prospecting - Lookalike,7731,139,107.02,7,306.6
+2026-03-24,Meta Ads,Retargeting - Cart,7805,134,88.18,5,344.93
+2026-03-24,Meta Ads,Awareness - Video,8576,128,66.54,5,292.38
+2026-03-24,TikTok Ads,Spark Ads - GenZ,7215,122,54.58,4,170.46
+2026-03-24,TikTok Ads,In-Feed - Launch,4442,49,22.72,1,44.02
+2026-03-24,Email,Newsletter - Weekly,6264,162,15.9,15,821.32
+2026-03-24,Email,Abandoned Cart Flow,6405,168,19.62,14,1002.71
+2026-03-24,Influencer,Micro-Influencer Wave 1,9407,185,86.36,2,72.45
+2026-03-24,Influencer,Micro-Influencer Wave 2,4468,113,63.23,4,120.95
+2026-03-25,Google Ads,Search - Brand,4804,233,340.23,15,1042.78
+2026-03-25,Google Ads,Search - Generic,9663,426,602.61,30,2524.11
+2026-03-25,Google Ads,Display Retargeting,3259,155,213.26,11,657.15
+2026-03-25,Meta Ads,Prospecting - Lookalike,6774,141,134.44,7,337.51
+2026-03-25,Meta Ads,Retargeting - Cart,6132,99,47.02,4,243.45
+2026-03-25,Meta Ads,Awareness - Video,4673,103,71.85,3,161.6
+2026-03-25,TikTok Ads,Spark Ads - GenZ,9599,143,57.28,3,121.84
+2026-03-25,TikTok Ads,In-Feed - Launch,5981,21,10.97,0,0.0
+2026-03-25,Email,Newsletter - Weekly,6759,182,17.69,13,1016.82
+2026-03-25,Email,Abandoned Cart Flow,4741,122,11.39,12,721.39
+2026-03-25,Influencer,Micro-Influencer Wave 1,4739,118,72.02,4,214.9
+2026-03-25,Influencer,Micro-Influencer Wave 2,10964,315,155.4,16,817.05
+2026-03-26,Google Ads,Search - Brand,7829,299,407.9,18,1289.24
+2026-03-26,Google Ads,Search - Generic,8824,323,450.71,26,1651.17
+2026-03-26,Google Ads,Display Retargeting,8229,381,560.74,25,1381.68
+2026-03-26,Meta Ads,Prospecting - Lookalike,5009,104,67.8,4,206.44
+2026-03-26,Meta Ads,Retargeting - Cart,6429,142,87.66,4,243.8
+2026-03-26,Meta Ads,Awareness - Video,6604,119,96.0,5,286.57
+2026-03-26,TikTok Ads,Spark Ads - GenZ,4909,54,23.57,0,0.0
+2026-03-26,TikTok Ads,In-Feed - Launch,7136,86,39.75,2,103.65
+2026-03-26,Email,Newsletter - Weekly,5231,159,16.1,12,811.8
+2026-03-26,Email,Abandoned Cart Flow,11006,329,35.39,29,1574.45
+2026-03-26,Influencer,Micro-Influencer Wave 1,3792,65,28.29,3,141.24
+2026-03-26,Influencer,Micro-Influencer Wave 2,6358,149,68.16,4,194.18
+2026-03-27,Google Ads,Search - Brand,8936,420,609.9,29,1977.85
+2026-03-27,Google Ads,Search - Generic,7466,305,429.95,18,1181.68
+2026-03-27,Google Ads,Display Retargeting,6254,344,478.72,19,1214.6
+2026-03-27,Meta Ads,Prospecting - Lookalike,8031,198,117.32,5,307.67
+2026-03-27,Meta Ads,Retargeting - Cart,4654,75,46.87,3,181.54
+2026-03-27,Meta Ads,Awareness - Video,5893,99,64.21,4,223.13
+2026-03-27,TikTok Ads,Spark Ads - GenZ,7883,121,51.25,4,109.37
+2026-03-27,TikTok Ads,In-Feed - Launch,7197,100,44.37,2,69.46
+2026-03-27,Email,Newsletter - Weekly,6088,195,22.52,16,1076.22
+2026-03-27,Email,Abandoned Cart Flow,7327,216,20.92,21,1314.7
+2026-03-27,Influencer,Micro-Influencer Wave 1,11152,185,109.66,5,205.23
+2026-03-27,Influencer,Micro-Influencer Wave 2,7088,145,114.66,4,155.83
+2026-03-28,Google Ads,Search - Brand,6623,243,335.51,17,1213.07
+2026-03-28,Google Ads,Search - Generic,7709,331,452.93,20,1119.51
+2026-03-28,Google Ads,Display Retargeting,6680,266,349.24,15,1040.96
+2026-03-28,Meta Ads,Prospecting - Lookalike,8992,115,53.97,5,275.63
+2026-03-28,Meta Ads,Retargeting - Cart,6539,106,66.83,5,316.62
+2026-03-28,Meta Ads,Awareness - Video,3169,52,34.88,1,68.85
+2026-03-28,TikTok Ads,Spark Ads - GenZ,5215,61,26.44,1,25.23
+2026-03-28,TikTok Ads,In-Feed - Launch,5535,89,33.8,1,47.41
+2026-03-28,Email,Newsletter - Weekly,5687,159,16.26,15,1185.81
+2026-03-28,Email,Abandoned Cart Flow,7482,259,23.93,20,1209.97
+2026-03-28,Influencer,Micro-Influencer Wave 1,6366,99,53.02,3,152.65
+2026-03-28,Influencer,Micro-Influencer Wave 2,6982,147,74.7,4,153.63
+2026-03-29,Google Ads,Search - Brand,9234,416,562.76,25,2212.13
+2026-03-29,Google Ads,Search - Generic,4671,202,300.44,15,1089.95
+2026-03-29,Google Ads,Display Retargeting,9270,435,512.53,29,1956.42
+2026-03-29,Meta Ads,Prospecting - Lookalike,9686,120,92.07,5,308.51
+2026-03-29,Meta Ads,Retargeting - Cart,6222,91,65.81,4,251.11
+2026-03-29,Meta Ads,Awareness - Video,6363,99,49.3,5,291.96
+2026-03-29,TikTok Ads,Spark Ads - GenZ,4843,47,17.48,0,0.0
+2026-03-29,TikTok Ads,In-Feed - Launch,4575,47,16.72,0,0.0
+2026-03-29,Email,Newsletter - Weekly,8384,225,23.42,21,1460.1
+2026-03-29,Email,Abandoned Cart Flow,5078,174,15.97,13,855.31
+2026-03-29,Influencer,Micro-Influencer Wave 1,8445,256,115.46,10,447.22
+2026-03-29,Influencer,Micro-Influencer Wave 2,7635,107,47.7,2,97.26
+2026-03-30,Google Ads,Search - Brand,6508,310,500.85,23,1792.86
+2026-03-30,Google Ads,Search - Generic,8556,343,578.4,21,1517.95
+2026-03-30,Google Ads,Display Retargeting,10799,505,548.33,30,2267.46
+2026-03-30,Meta Ads,Prospecting - Lookalike,7422,135,97.74,7,400.61
+2026-03-30,Meta Ads,Retargeting - Cart,7346,123,90.24,6,317.65
+2026-03-30,Meta Ads,Awareness - Video,9847,172,97.52,6,283.02
+2026-03-30,TikTok Ads,Spark Ads - GenZ,7222,122,42.91,3,104.24
+2026-03-30,TikTok Ads,In-Feed - Launch,7246,43,16.63,1,44.32
+2026-03-30,Email,Newsletter - Weekly,8183,206,23.95,18,1108.57
+2026-03-30,Email,Abandoned Cart Flow,7732,215,22.2,20,920.5
+2026-03-30,Influencer,Micro-Influencer Wave 1,6706,127,72.53,5,209.13
+2026-03-30,Influencer,Micro-Influencer Wave 2,6785,121,58.55,3,162.5
+2026-03-31,Google Ads,Search - Brand,5892,275,286.72,17,1060.19
+2026-03-31,Google Ads,Search - Generic,11349,498,466.99,24,1566.53
+2026-03-31,Google Ads,Display Retargeting,9227,429,615.7,35,2123.91
+2026-03-31,Meta Ads,Prospecting - Lookalike,9789,112,62.92,3,158.4
+2026-03-31,Meta Ads,Retargeting - Cart,7907,145,95.12,5,267.39
+2026-03-31,Meta Ads,Awareness - Video,5005,117,72.59,4,270.85
+2026-03-31,TikTok Ads,Spark Ads - GenZ,5515,41,13.7,1,43.45
+2026-03-31,TikTok Ads,In-Feed - Launch,9479,211,55.92,7,248.8
+2026-03-31,Email,Newsletter - Weekly,6827,187,16.15,19,1268.03
+2026-03-31,Email,Abandoned Cart Flow,8046,284,21.96,21,894.1
+2026-03-31,Influencer,Micro-Influencer Wave 1,6601,136,75.95,4,146.85
+2026-03-31,Influencer,Micro-Influencer Wave 2,9606,201,122.71,3,151.48
+2026-04-01,Google Ads,Search - Brand,5799,251,379.57,17,989.19
+2026-04-01,Google Ads,Search - Generic,8262,321,526.94,21,1552.92
+2026-04-01,Google Ads,Display Retargeting,7163,307,380.53,24,1423.79
+2026-04-01,Meta Ads,Prospecting - Lookalike,9578,157,71.8,6,273.4
+2026-04-01,Meta Ads,Retargeting - Cart,8319,110,81.43,4,214.32
+2026-04-01,Meta Ads,Awareness - Video,9602,209,135.44,7,285.66
+2026-04-01,TikTok Ads,Spark Ads - GenZ,6834,65,26.42,1,45.5
+2026-04-01,TikTok Ads,In-Feed - Launch,6985,82,38.63,2,79.04
+2026-04-01,Email,Newsletter - Weekly,7008,192,16.75,16,1056.73
+2026-04-01,Email,Abandoned Cart Flow,7791,191,24.17,17,828.66
+2026-04-01,Influencer,Micro-Influencer Wave 1,7338,150,103.59,3,167.42
+2026-04-01,Influencer,Micro-Influencer Wave 2,11135,194,102.26,4,185.49
+2026-04-02,Google Ads,Search - Brand,8410,400,651.58,25,1231.53
+2026-04-02,Google Ads,Search - Generic,8443,389,564.97,25,1649.95
+2026-04-02,Google Ads,Display Retargeting,11703,544,718.95,35,2227.44
+2026-04-02,Meta Ads,Prospecting - Lookalike,11961,206,133.5,8,510.33
+2026-04-02,Meta Ads,Retargeting - Cart,12646,250,164.52,11,395.18
+2026-04-02,Meta Ads,Awareness - Video,10069,186,128.67,7,363.47
+2026-04-02,TikTok Ads,Spark Ads - GenZ,7615,122,46.03,6,260.68
+2026-04-02,TikTok Ads,In-Feed - Launch,5781,66,23.82,0,0.0
+2026-04-02,Email,Newsletter - Weekly,9980,320,32.79,24,1347.15
+2026-04-02,Email,Abandoned Cart Flow,10274,265,16.44,23,1353.92
+2026-04-02,Influencer,Micro-Influencer Wave 1,8775,201,121.12,7,402.95
+2026-04-02,Influencer,Micro-Influencer Wave 2,5264,115,69.19,2,71.95
+2026-04-03,Google Ads,Search - Brand,7081,299,465.91,19,1104.84
+2026-04-03,Google Ads,Search - Generic,7374,364,510.6,24,1538.88
+2026-04-03,Google Ads,Display Retargeting,11517,483,809.63,34,2166.37
+2026-04-03,Meta Ads,Prospecting - Lookalike,14148,194,119.41,6,375.72
+2026-04-03,Meta Ads,Retargeting - Cart,12381,305,234.65,13,677.01
+2026-04-03,Meta Ads,Awareness - Video,5068,132,91.84,5,328.12
+2026-04-03,TikTok Ads,Spark Ads - GenZ,6588,89,34.68,3,118.47
+2026-04-03,TikTok Ads,In-Feed - Launch,5547,68,31.48,2,92.4
+2026-04-03,Email,Newsletter - Weekly,6429,192,17.4,18,1084.53
+2026-04-03,Email,Abandoned Cart Flow,10207,350,38.63,32,1664.46
+2026-04-03,Influencer,Micro-Influencer Wave 1,8699,155,80.85,4,160.64
+2026-04-03,Influencer,Micro-Influencer Wave 2,4445,77,43.58,1,48.13
+2026-04-04,Google Ads,Search - Brand,11148,547,954.59,40,2973.6
+2026-04-04,Google Ads,Search - Generic,6190,262,216.09,21,1623.77
+2026-04-04,Google Ads,Display Retargeting,6512,286,355.12,21,1553.99
+2026-04-04,Meta Ads,Prospecting - Lookalike,4265,83,51.71,3,176.02
+2026-04-04,Meta Ads,Retargeting - Cart,7202,126,79.27,6,350.1
+2026-04-04,Meta Ads,Awareness - Video,7974,102,62.54,5,276.51
+2026-04-04,TikTok Ads,Spark Ads - GenZ,8804,167,77.21,5,179.56
+2026-04-04,TikTok Ads,In-Feed - Launch,2733,30,11.41,1,38.77
+2026-04-04,Email,Newsletter - Weekly,6952,159,13.66,15,1105.91
+2026-04-04,Email,Abandoned Cart Flow,7373,230,26.29,18,1132.82
+2026-04-04,Influencer,Micro-Influencer Wave 1,6158,144,81.0,5,208.7
+2026-04-04,Influencer,Micro-Influencer Wave 2,8893,252,117.65,7,348.97
+2026-04-05,Google Ads,Search - Brand,9193,393,316.39,32,2274.69
+2026-04-05,Google Ads,Search - Generic,4335,184,318.19,15,1087.64
+2026-04-05,Google Ads,Display Retargeting,7345,332,455.67,26,1507.82
+2026-04-05,Meta Ads,Prospecting - Lookalike,6135,135,87.17,7,347.4
+2026-04-05,Meta Ads,Retargeting - Cart,7578,108,70.28,3,153.3
+2026-04-05,Meta Ads,Awareness - Video,4924,102,73.43,2,131.34
+2026-04-05,TikTok Ads,Spark Ads - GenZ,12480,152,54.95,8,235.59
+2026-04-05,TikTok Ads,In-Feed - Launch,7721,98,47.11,3,108.03
+2026-04-05,Email,Newsletter - Weekly,5856,167,14.18,15,832.3
+2026-04-05,Email,Abandoned Cart Flow,4813,168,15.55,12,703.85
+2026-04-05,Influencer,Micro-Influencer Wave 1,7814,101,58.31,2,123.38
+2026-04-05,Influencer,Micro-Influencer Wave 2,8689,159,77.68,5,264.51
+2026-04-06,Google Ads,Search - Brand,9083,400,564.9,25,1556.36
+2026-04-06,Google Ads,Search - Generic,4374,213,311.57,13,1042.47
+2026-04-06,Google Ads,Display Retargeting,9340,381,601.95,28,1908.39
+2026-04-06,Meta Ads,Prospecting - Lookalike,8168,161,100.54,8,318.08
+2026-04-06,Meta Ads,Retargeting - Cart,8149,202,116.19,7,359.91
+2026-04-06,Meta Ads,Awareness - Video,6365,58,36.4,2,109.16
+2026-04-06,TikTok Ads,Spark Ads - GenZ,8810,107,49.37,3,106.22
+2026-04-06,TikTok Ads,In-Feed - Launch,8498,121,58.65,2,81.58
+2026-04-06,Email,Newsletter - Weekly,9914,258,25.88,19,871.1
+2026-04-06,Email,Abandoned Cart Flow,9979,284,29.26,25,1304.72
+2026-04-06,Influencer,Micro-Influencer Wave 1,9037,136,90.41,2,92.87
+2026-04-06,Influencer,Micro-Influencer Wave 2,6759,150,78.4,4,219.3
+2026-04-07,Google Ads,Search - Brand,9261,435,519.36,24,1580.58
+2026-04-07,Google Ads,Search - Generic,8460,401,554.67,28,1456.36
+2026-04-07,Google Ads,Display Retargeting,13533,600,927.9,36,2428.71
+2026-04-07,Meta Ads,Prospecting - Lookalike,6199,122,75.07,5,302.92
+2026-04-07,Meta Ads,Retargeting - Cart,6360,97,67.38,6,323.37
+2026-04-07,Meta Ads,Awareness - Video,10552,185,155.28,5,278.78
+2026-04-07,TikTok Ads,Spark Ads - GenZ,5457,10,4.18,0,0.0
+2026-04-07,TikTok Ads,In-Feed - Launch,8949,218,83.82,7,243.64
+2026-04-07,Email,Newsletter - Weekly,9871,286,26.84,30,2082.52
+2026-04-07,Email,Abandoned Cart Flow,9507,197,18.63,23,1337.56
+2026-04-07,Influencer,Micro-Influencer Wave 1,11729,302,171.56,8,228.14
+2026-04-07,Influencer,Micro-Influencer Wave 2,10765,180,101.62,4,183.51
+2026-04-08,Google Ads,Search - Brand,9270,427,497.83,35,2107.87
+2026-04-08,Google Ads,Search - Generic,5344,238,334.92,17,1290.25
+2026-04-08,Google Ads,Display Retargeting,8649,385,449.81,30,1994.23
+2026-04-08,Meta Ads,Prospecting - Lookalike,8228,85,67.22,2,100.54
+2026-04-08,Meta Ads,Retargeting - Cart,10017,132,66.58,3,182.3
+2026-04-08,Meta Ads,Awareness - Video,7940,235,129.97,8,403.81
+2026-04-08,TikTok Ads,Spark Ads - GenZ,9752,98,42.8,1,28.95
+2026-04-08,TikTok Ads,In-Feed - Launch,5060,15,5.53,0,0.0
+2026-04-08,Email,Newsletter - Weekly,12051,420,39.89,30,1663.99
+2026-04-08,Email,Abandoned Cart Flow,7814,213,19.07,17,967.43
+2026-04-08,Influencer,Micro-Influencer Wave 1,7732,161,93.34,4,232.67
+2026-04-08,Influencer,Micro-Influencer Wave 2,6940,93,54.07,2,101.14
+2026-04-09,Google Ads,Search - Brand,3648,184,283.58,10,531.7
+2026-04-09,Google Ads,Search - Generic,12962,545,667.53,25,1554.84
+2026-04-09,Google Ads,Display Retargeting,8620,412,455.75,22,1509.37
+2026-04-09,Meta Ads,Prospecting - Lookalike,11441,134,101.23,6,382.41
+2026-04-09,Meta Ads,Retargeting - Cart,8980,71,45.1,3,143.55
+2026-04-09,Meta Ads,Awareness - Video,8254,142,52.16,8,382.31
+2026-04-09,TikTok Ads,Spark Ads - GenZ,10297,119,56.58,4,152.48
+2026-04-09,TikTok Ads,In-Feed - Launch,7099,107,30.77,3,93.62
+2026-04-09,Email,Newsletter - Weekly,12003,367,40.25,33,1517.37
+2026-04-09,Email,Abandoned Cart Flow,7174,234,23.98,23,1454.2
+2026-04-09,Influencer,Micro-Influencer Wave 1,6932,116,64.78,1,61.39
+2026-04-09,Influencer,Micro-Influencer Wave 2,10150,252,105.74,11,724.37
+2026-04-10,Google Ads,Search - Brand,6054,291,407.47,15,1034.15
+2026-04-10,Google Ads,Search - Generic,10923,465,764.85,24,1273.01
+2026-04-10,Google Ads,Display Retargeting,9347,421,526.05,32,2215.91
+2026-04-10,Meta Ads,Prospecting - Lookalike,10978,192,136.08,7,500.01
+2026-04-10,Meta Ads,Retargeting - Cart,7203,190,124.15,5,329.72
+2026-04-10,Meta Ads,Awareness - Video,9323,199,153.1,9,452.36
+2026-04-10,TikTok Ads,Spark Ads - GenZ,11244,134,59.11,1,43.58
+2026-04-10,TikTok Ads,In-Feed - Launch,7596,141,61.67,4,175.56
+2026-04-10,Email,Newsletter - Weekly,6782,247,32.08,23,1672.63
+2026-04-10,Email,Abandoned Cart Flow,7753,207,20.83,19,1080.11
+2026-04-10,Influencer,Micro-Influencer Wave 1,10254,217,101.48,8,439.27
+2026-04-10,Influencer,Micro-Influencer Wave 2,9426,231,103.85,9,347.74
+2026-04-11,Google Ads,Search - Brand,5452,231,277.7,14,886.02
+2026-04-11,Google Ads,Search - Generic,9139,399,425.74,32,1865.7
+2026-04-11,Google Ads,Display Retargeting,7447,348,501.79,28,1927.3
+2026-04-11,Meta Ads,Prospecting - Lookalike,5930,158,105.69,6,376.27
+2026-04-11,Meta Ads,Retargeting - Cart,8029,157,140.2,6,314.75
+2026-04-11,Meta Ads,Awareness - Video,7778,173,87.04,4,201.21
+2026-04-11,TikTok Ads,Spark Ads - GenZ,4470,46,19.79,0,0.0
+2026-04-11,TikTok Ads,In-Feed - Launch,7689,118,35.2,4,186.15
+2026-04-11,Email,Newsletter - Weekly,9360,326,43.37,28,1704.54
+2026-04-11,Email,Abandoned Cart Flow,6771,203,24.97,15,796.67
+2026-04-11,Influencer,Micro-Influencer Wave 1,10160,244,126.89,10,507.3
+2026-04-11,Influencer,Micro-Influencer Wave 2,10392,210,133.27,12,633.42
+2026-04-12,Google Ads,Search - Brand,7490,358,473.74,33,2192.54
+2026-04-12,Google Ads,Search - Generic,6894,287,467.93,22,1342.47
+2026-04-12,Google Ads,Display Retargeting,8465,329,473.38,24,1887.81
+2026-04-12,Meta Ads,Prospecting - Lookalike,5973,76,42.76,2,131.39
+2026-04-12,Meta Ads,Retargeting - Cart,10264,197,151.51,9,488.15
+2026-04-12,Meta Ads,Awareness - Video,6783,113,56.4,5,273.39
+2026-04-12,TikTok Ads,Spark Ads - GenZ,8778,108,42.15,2,81.15
+2026-04-12,TikTok Ads,In-Feed - Launch,8765,65,26.34,2,68.51
+2026-04-12,Email,Newsletter - Weekly,6312,195,16.18,18,951.07
+2026-04-12,Email,Abandoned Cart Flow,9365,368,32.05,35,1896.51
+2026-04-12,Influencer,Micro-Influencer Wave 1,9325,139,81.96,3,139.03
+2026-04-12,Influencer,Micro-Influencer Wave 2,5492,127,61.08,5,226.24
+2026-04-13,Google Ads,Search - Brand,8245,375,465.01,27,2085.55
+2026-04-13,Google Ads,Search - Generic,6836,339,581.25,20,1067.19
+2026-04-13,Google Ads,Display Retargeting,9128,390,699.04,27,1581.72
+2026-04-13,Meta Ads,Prospecting - Lookalike,6053,135,80.23,6,375.88
+2026-04-13,Meta Ads,Retargeting - Cart,7460,132,85.59,6,358.36
+2026-04-13,Meta Ads,Awareness - Video,8020,146,89.61,4,228.24
+2026-04-13,TikTok Ads,Spark Ads - GenZ,12503,105,37.13,2,91.59
+2026-04-13,TikTok Ads,In-Feed - Launch,9439,107,36.91,3,82.45
+2026-04-13,Email,Newsletter - Weekly,8792,294,23.88,21,1525.35
+2026-04-13,Email,Abandoned Cart Flow,7189,248,24.23,21,1333.65
+2026-04-13,Influencer,Micro-Influencer Wave 1,6612,135,70.0,2,101.4
+2026-04-13,Influencer,Micro-Influencer Wave 2,7929,153,68.87,7,385.1
+2026-04-14,Google Ads,Search - Brand,10237,448,464.52,40,2580.45
+2026-04-14,Google Ads,Search - Generic,6705,312,513.27,21,1579.8
+2026-04-14,Google Ads,Display Retargeting,10483,426,536.12,33,1428.87
+2026-04-14,Meta Ads,Prospecting - Lookalike,7941,97,58.54,4,208.54
+2026-04-14,Meta Ads,Retargeting - Cart,7110,96,83.85,6,274.22
+2026-04-14,Meta Ads,Awareness - Video,11512,188,124.57,8,397.78
+2026-04-14,TikTok Ads,Spark Ads - GenZ,10278,128,47.54,2,65.7
+2026-04-14,TikTok Ads,In-Feed - Launch,4864,58,19.04,1,50.96
+2026-04-14,Email,Newsletter - Weekly,10722,320,31.58,34,2181.65
+2026-04-14,Email,Abandoned Cart Flow,7573,183,19.38,17,934.1
+2026-04-14,Influencer,Micro-Influencer Wave 1,8850,164,87.71,1,46.23
+2026-04-14,Influencer,Micro-Influencer Wave 2,10248,179,99.23,4,203.53
+2026-04-15,Google Ads,Search - Brand,7566,312,524.11,24,1443.86
+2026-04-15,Google Ads,Search - Generic,8995,424,650.79,22,1607.16
+2026-04-15,Google Ads,Display Retargeting,6860,298,582.28,21,1300.1
+2026-04-15,Meta Ads,Prospecting - Lookalike,3589,84,43.58,2,104.7
+2026-04-15,Meta Ads,Retargeting - Cart,10832,228,144.69,10,501.97
+2026-04-15,Meta Ads,Awareness - Video,8279,151,112.41,8,471.61
+2026-04-15,TikTok Ads,Spark Ads - GenZ,7275,108,42.6,2,73.55
+2026-04-15,TikTok Ads,In-Feed - Launch,8169,127,49.4,2,80.91
+2026-04-15,Email,Newsletter - Weekly,8226,252,28.68,25,1381.16
+2026-04-15,Email,Abandoned Cart Flow,6767,174,19.22,18,1034.63
+2026-04-15,Influencer,Micro-Influencer Wave 1,7517,194,114.79,7,269.31
+2026-04-15,Influencer,Micro-Influencer Wave 2,9357,152,69.38,4,173.25
+2026-04-16,Google Ads,Search - Brand,7321,287,459.59,23,1136.69
+2026-04-16,Google Ads,Search - Generic,9646,402,635.15,27,1761.22
+2026-04-16,Google Ads,Display Retargeting,7391,368,419.4,27,1992.89
+2026-04-16,Meta Ads,Prospecting - Lookalike,9138,249,149.01,13,703.97
+2026-04-16,Meta Ads,Retargeting - Cart,10140,182,111.42,10,510.68
+2026-04-16,Meta Ads,Awareness - Video,5013,79,56.12,4,223.56
+2026-04-16,TikTok Ads,Spark Ads - GenZ,10304,67,25.02,1,39.08
+2026-04-16,TikTok Ads,In-Feed - Launch,7913,116,43.3,3,118.92
+2026-04-16,Email,Newsletter - Weekly,5956,175,17.12,15,903.81
+2026-04-16,Email,Abandoned Cart Flow,7897,223,26.56,17,921.95
+2026-04-16,Influencer,Micro-Influencer Wave 1,13137,208,91.17,8,251.06
+2026-04-16,Influencer,Micro-Influencer Wave 2,7294,208,87.89,3,108.02
+2026-04-17,Google Ads,Search - Brand,9199,455,588.02,34,2588.15
+2026-04-17,Google Ads,Search - Generic,10868,478,438.18,29,1785.98
+2026-04-17,Google Ads,Display Retargeting,7025,310,506.84,25,1590.67
+2026-04-17,Meta Ads,Prospecting - Lookalike,9574,186,122.07,10,555.78
+2026-04-17,Meta Ads,Retargeting - Cart,11376,139,83.37,6,351.09
+2026-04-17,Meta Ads,Awareness - Video,9893,177,90.51,9,549.36
+2026-04-17,TikTok Ads,Spark Ads - GenZ,3865,46,14.01,1,32.78
+2026-04-17,TikTok Ads,In-Feed - Launch,9031,112,36.16,4,114.12
+2026-04-17,Email,Newsletter - Weekly,8131,217,20.51,20,1283.43
+2026-04-17,Email,Abandoned Cart Flow,10022,297,31.07,25,1536.4
+2026-04-17,Influencer,Micro-Influencer Wave 1,8337,163,65.39,6,305.5
+2026-04-17,Influencer,Micro-Influencer Wave 2,6234,92,61.8,3,138.5
+2026-04-18,Google Ads,Search - Brand,4437,185,309.61,13,787.74
+2026-04-18,Google Ads,Search - Generic,6990,291,499.12,24,1470.42
+2026-04-18,Google Ads,Display Retargeting,5225,180,196.0,10,660.82
+2026-04-18,Meta Ads,Prospecting - Lookalike,5694,71,44.2,3,177.67
+2026-04-18,Meta Ads,Retargeting - Cart,3255,56,28.85,3,183.82
+2026-04-18,Meta Ads,Awareness - Video,4808,71,42.96,1,57.69
+2026-04-18,TikTok Ads,Spark Ads - GenZ,5777,91,30.4,2,55.9
+2026-04-18,TikTok Ads,In-Feed - Launch,4643,33,15.17,0,0.0
+2026-04-18,Email,Newsletter - Weekly,5610,139,13.55,13,654.39
+2026-04-18,Email,Abandoned Cart Flow,7454,198,18.37,18,984.47
+2026-04-18,Influencer,Micro-Influencer Wave 1,6258,117,65.6,1,33.36
+2026-04-18,Influencer,Micro-Influencer Wave 2,7155,172,81.68,5,251.79
+2026-04-19,Google Ads,Search - Brand,7089,261,316.84,17,1200.63
+2026-04-19,Google Ads,Search - Generic,9815,432,477.16,31,2342.61
+2026-04-19,Google Ads,Display Retargeting,6205,256,409.9,19,1079.04
+2026-04-19,Meta Ads,Prospecting - Lookalike,6618,145,110.96,6,312.81
+2026-04-19,Meta Ads,Retargeting - Cart,7895,103,71.35,3,190.57
+2026-04-19,Meta Ads,Awareness - Video,5652,130,90.73,4,265.59
+2026-04-19,TikTok Ads,Spark Ads - GenZ,8385,130,46.06,3,123.49
+2026-04-19,TikTok Ads,In-Feed - Launch,4979,93,38.01,0,0.0
+2026-04-19,Email,Newsletter - Weekly,5516,163,15.4,15,1034.36
+2026-04-19,Email,Abandoned Cart Flow,6469,185,18.39,16,857.29
+2026-04-19,Influencer,Micro-Influencer Wave 1,6916,151,102.24,7,297.6
+2026-04-19,Influencer,Micro-Influencer Wave 2,7281,117,71.07,3,119.44
+2026-04-20,Google Ads,Search - Brand,7448,255,263.24,17,1116.21
+2026-04-20,Google Ads,Search - Generic,6318,244,299.69,18,1253.78
+2026-04-20,Google Ads,Display Retargeting,6932,344,510.31,21,1317.88
+2026-04-20,Meta Ads,Prospecting - Lookalike,4519,79,59.92,4,264.86
+2026-04-20,Meta Ads,Retargeting - Cart,6433,150,94.67,8,438.6
+2026-04-20,Meta Ads,Awareness - Video,8191,195,123.07,9,587.8
+2026-04-20,TikTok Ads,Spark Ads - GenZ,6729,45,23.79,1,41.27
+2026-04-20,TikTok Ads,In-Feed - Launch,8972,85,28.86,2,51.31
+2026-04-20,Email,Newsletter - Weekly,6459,200,19.19,14,1018.55
+2026-04-20,Email,Abandoned Cart Flow,7140,255,24.51,20,1243.07
+2026-04-20,Influencer,Micro-Influencer Wave 1,6585,100,67.13,2,66.56
+2026-04-20,Influencer,Micro-Influencer Wave 2,9272,166,82.98,2,123.86
+2026-04-21,Google Ads,Search - Brand,4647,210,334.25,15,967.84
+2026-04-21,Google Ads,Search - Generic,3940,164,236.07,10,666.27
+2026-04-21,Google Ads,Display Retargeting,8027,392,447.86,36,2561.03
+2026-04-21,Meta Ads,Prospecting - Lookalike,6855,153,134.74,4,212.79
+2026-04-21,Meta Ads,Retargeting - Cart,2780,52,35.65,2,99.53
+2026-04-21,Meta Ads,Awareness - Video,3344,65,51.47,2,117.04
+2026-04-21,TikTok Ads,Spark Ads - GenZ,4169,57,21.45,1,33.92
+2026-04-21,TikTok Ads,In-Feed - Launch,6183,83,26.67,2,79.34
+2026-04-21,Email,Newsletter - Weekly,4974,184,16.04,15,782.6
+2026-04-21,Email,Abandoned Cart Flow,9942,320,27.5,32,1971.38
+2026-04-21,Influencer,Micro-Influencer Wave 1,7299,135,65.9,5,218.2
+2026-04-21,Influencer,Micro-Influencer Wave 2,9973,148,100.16,5,251.96
+2026-04-22,Google Ads,Search - Brand,8224,349,551.94,14,829.36
+2026-04-22,Google Ads,Search - Generic,5234,209,283.17,15,1059.32
+2026-04-22,Google Ads,Display Retargeting,7216,305,450.64,21,1522.26
+2026-04-22,Meta Ads,Prospecting - Lookalike,8128,147,82.69,5,253.01
+2026-04-22,Meta Ads,Retargeting - Cart,6270,119,85.65,5,275.64
+2026-04-22,Meta Ads,Awareness - Video,7050,112,62.69,3,148.32
+2026-04-22,TikTok Ads,Spark Ads - GenZ,7611,69,26.62,2,88.33
+2026-04-22,TikTok Ads,In-Feed - Launch,4969,79,36.94,1,33.41
+2026-04-22,Email,Newsletter - Weekly,8833,259,17.28,19,1102.1
+2026-04-22,Email,Abandoned Cart Flow,4827,136,13.67,14,807.47
+2026-04-22,Influencer,Micro-Influencer Wave 1,8631,221,147.7,8,258.35
+2026-04-22,Influencer,Micro-Influencer Wave 2,7590,183,99.43,9,493.91
+2026-04-23,Google Ads,Search - Brand,7773,383,563.01,17,1037.12
+2026-04-23,Google Ads,Search - Generic,8843,369,499.28,21,1664.7
+2026-04-23,Google Ads,Display Retargeting,9667,400,572.37,25,1747.99
+2026-04-23,Meta Ads,Prospecting - Lookalike,7673,163,111.23,12,561.32
+2026-04-23,Meta Ads,Retargeting - Cart,3895,63,31.32,1,46.99
+2026-04-23,Meta Ads,Awareness - Video,5237,74,51.84,2,107.13
+2026-04-23,TikTok Ads,Spark Ads - GenZ,8328,74,28.43,2,48.93
+2026-04-23,TikTok Ads,In-Feed - Launch,2748,36,15.46,1,41.26
+2026-04-23,Email,Newsletter - Weekly,8201,239,24.97,25,1075.2
+2026-04-23,Email,Abandoned Cart Flow,7510,289,30.12,30,1648.99
+2026-04-23,Influencer,Micro-Influencer Wave 1,6752,135,49.55,3,117.67
+2026-04-23,Influencer,Micro-Influencer Wave 2,8205,192,110.73,8,373.49
+2026-04-24,Google Ads,Search - Brand,8919,401,566.27,27,1902.84
+2026-04-24,Google Ads,Search - Generic,6136,300,348.67,17,1198.49
+2026-04-24,Google Ads,Display Retargeting,6706,289,458.62,18,1141.17
+2026-04-24,Meta Ads,Prospecting - Lookalike,9257,223,179.14,9,583.61
+2026-04-24,Meta Ads,Retargeting - Cart,5231,75,31.56,4,192.35
+2026-04-24,Meta Ads,Awareness - Video,6641,95,68.19,3,133.68
+2026-04-24,TikTok Ads,Spark Ads - GenZ,7616,47,16.44,0,0.0
+2026-04-24,TikTok Ads,In-Feed - Launch,7164,29,9.02,0,0.0
+2026-04-24,Email,Newsletter - Weekly,10274,383,33.31,36,2375.79
+2026-04-24,Email,Abandoned Cart Flow,5834,140,13.97,12,678.17
+2026-04-24,Influencer,Micro-Influencer Wave 1,7617,129,58.69,4,204.35
+2026-04-24,Influencer,Micro-Influencer Wave 2,4841,114,46.05,3,137.81
+2026-04-25,Google Ads,Search - Brand,4975,212,380.1,13,1098.89
+2026-04-25,Google Ads,Search - Generic,6563,297,445.5,28,1597.44
+2026-04-25,Google Ads,Display Retargeting,4259,178,250.4,9,586.61
+2026-04-25,Meta Ads,Prospecting - Lookalike,8421,156,96.95,6,373.13
+2026-04-25,Meta Ads,Retargeting - Cart,4695,119,99.78,5,274.54
+2026-04-25,Meta Ads,Awareness - Video,7441,166,94.86,6,266.53
+2026-04-25,TikTok Ads,Spark Ads - GenZ,6521,95,30.31,2,58.44
+2026-04-25,TikTok Ads,In-Feed - Launch,4587,65,23.14,1,26.98
+2026-04-25,Email,Newsletter - Weekly,6193,184,16.39,16,983.08
+2026-04-25,Email,Abandoned Cart Flow,4711,113,14.36,9,533.03
+2026-04-25,Influencer,Micro-Influencer Wave 1,7411,252,112.73,9,381.06
+2026-04-25,Influencer,Micro-Influencer Wave 2,5119,87,39.77,3,108.61
+2026-04-26,Google Ads,Search - Brand,7472,337,501.7,22,1365.37
+2026-04-26,Google Ads,Search - Generic,6476,261,345.78,16,926.01
+2026-04-26,Google Ads,Display Retargeting,2855,143,179.58,11,809.05
+2026-04-26,Meta Ads,Prospecting - Lookalike,4099,55,49.48,3,164.24
+2026-04-26,Meta Ads,Retargeting - Cart,6430,99,68.52,3,116.22
+2026-04-26,Meta Ads,Awareness - Video,4045,73,39.4,3,139.21
+2026-04-26,TikTok Ads,Spark Ads - GenZ,4860,74,30.7,2,94.06
+2026-04-26,TikTok Ads,In-Feed - Launch,6767,120,44.69,3,88.77
+2026-04-26,Email,Newsletter - Weekly,5394,182,21.75,18,821.64
+2026-04-26,Email,Abandoned Cart Flow,7678,173,19.63,14,918.68
+2026-04-26,Influencer,Micro-Influencer Wave 1,4029,99,42.48,2,80.03
+2026-04-26,Influencer,Micro-Influencer Wave 2,3392,69,48.23,4,195.11
+2026-04-27,Google Ads,Search - Brand,9331,428,644.04,28,1863.7
+2026-04-27,Google Ads,Search - Generic,8274,353,488.46,24,1718.67
+2026-04-27,Google Ads,Display Retargeting,5350,239,430.56,19,1440.08
+2026-04-27,Meta Ads,Prospecting - Lookalike,7339,141,105.43,8,315.1
+2026-04-27,Meta Ads,Retargeting - Cart,4895,113,70.4,4,179.87
+2026-04-27,Meta Ads,Awareness - Video,6282,77,65.75,3,163.61
+2026-04-27,TikTok Ads,Spark Ads - GenZ,8367,132,60.29,5,174.77
+2026-04-27,TikTok Ads,In-Feed - Launch,6751,101,37.2,3,129.57
+2026-04-27,Email,Newsletter - Weekly,8726,199,22.03,17,1116.21
+2026-04-27,Email,Abandoned Cart Flow,8711,317,38.14,32,2289.58
+2026-04-27,Influencer,Micro-Influencer Wave 1,7826,157,97.66,6,273.16
+2026-04-27,Influencer,Micro-Influencer Wave 2,8032,159,76.25,7,339.09
+2026-04-28,Google Ads,Search - Brand,11359,437,560.7,30,2222.97
+2026-04-28,Google Ads,Search - Generic,8262,382,444.37,22,1486.76
+2026-04-28,Google Ads,Display Retargeting,4950,212,319.1,12,934.11
+2026-04-28,Meta Ads,Prospecting - Lookalike,9810,114,63.74,2,97.48
+2026-04-28,Meta Ads,Retargeting - Cart,8951,146,101.46,4,245.54
+2026-04-28,Meta Ads,Awareness - Video,6469,116,74.35,3,137.33
+2026-04-28,TikTok Ads,Spark Ads - GenZ,9329,126,58.34,4,164.58
+2026-04-28,TikTok Ads,In-Feed - Launch,4270,46,18.32,2,90.99
+2026-04-28,Email,Newsletter - Weekly,10396,336,30.02,30,1856.69
+2026-04-28,Email,Abandoned Cart Flow,5748,163,15.8,17,737.02
+2026-04-28,Influencer,Micro-Influencer Wave 1,9776,158,69.01,7,376.99
+2026-04-28,Influencer,Micro-Influencer Wave 2,9867,228,164.15,9,420.73
+2026-04-29,Google Ads,Search - Brand,8414,420,519.26,26,1625.74
+2026-04-29,Google Ads,Search - Generic,3672,167,167.65,11,791.15
+2026-04-29,Google Ads,Display Retargeting,6826,352,384.84,28,1971.23
+2026-04-29,Meta Ads,Prospecting - Lookalike,4425,127,81.76,4,174.97
+2026-04-29,Meta Ads,Retargeting - Cart,7324,128,84.48,5,300.33
+2026-04-29,Meta Ads,Awareness - Video,6999,71,45.12,1,57.83
+2026-04-29,TikTok Ads,Spark Ads - GenZ,5852,74,35.43,1,48.49
+2026-04-29,TikTok Ads,In-Feed - Launch,6910,131,49.53,2,91.0
+2026-04-29,Email,Newsletter - Weekly,6906,183,16.99,16,1131.8
+2026-04-29,Email,Abandoned Cart Flow,4002,120,13.12,11,775.27
+2026-04-29,Influencer,Micro-Influencer Wave 1,7606,146,87.43,5,224.38
+2026-04-29,Influencer,Micro-Influencer Wave 2,8750,152,75.94,4,235.3
+2026-04-30,Google Ads,Search - Brand,1557,72,101.32,3,202.43
+2026-04-30,Google Ads,Search - Generic,8951,423,356.64,35,2068.43
+2026-04-30,Google Ads,Display Retargeting,9373,449,545.94,34,2105.15
+2026-04-30,Meta Ads,Prospecting - Lookalike,3857,87,49.98,3,155.33
+2026-04-30,Meta Ads,Retargeting - Cart,8544,151,106.22,4,196.24
+2026-04-30,Meta Ads,Awareness - Video,7768,198,126.5,11,608.39
+2026-04-30,TikTok Ads,Spark Ads - GenZ,7032,77,30.02,2,101.99
+2026-04-30,TikTok Ads,In-Feed - Launch,8719,146,49.95,3,102.62
+2026-04-30,Email,Newsletter - Weekly,8628,246,27.29,19,1146.54
+2026-04-30,Email,Abandoned Cart Flow,9373,203,26.76,17,744.59
+2026-04-30,Influencer,Micro-Influencer Wave 1,8316,167,90.72,7,377.86
+2026-04-30,Influencer,Micro-Influencer Wave 2,8595,187,101.24,9,325.5
+2026-05-01,Google Ads,Search - Brand,8537,386,606.32,23,1174.16
+2026-05-01,Google Ads,Search - Generic,8572,395,676.56,22,1633.23
+2026-05-01,Google Ads,Display Retargeting,13131,571,644.6,37,2409.15
+2026-05-01,Meta Ads,Prospecting - Lookalike,9412,147,117.84,4,164.35
+2026-05-01,Meta Ads,Retargeting - Cart,10531,93,58.6,7,384.33
+2026-05-01,Meta Ads,Awareness - Video,5938,105,67.73,4,241.19
+2026-05-01,TikTok Ads,Spark Ads - GenZ,6106,114,47.28,4,139.9
+2026-05-01,TikTok Ads,In-Feed - Launch,10902,119,49.58,2,64.05
+2026-05-01,Email,Newsletter - Weekly,9668,272,23.72,22,1443.02
+2026-05-01,Email,Abandoned Cart Flow,6952,205,20.55,14,675.23
+2026-05-01,Influencer,Micro-Influencer Wave 1,8943,152,96.85,6,322.52
+2026-05-01,Influencer,Micro-Influencer Wave 2,12002,236,142.43,6,405.71
+2026-05-02,Google Ads,Search - Brand,10792,486,719.85,40,2552.92
+2026-05-02,Google Ads,Search - Generic,6030,292,413.61,20,1166.52
+2026-05-02,Google Ads,Display Retargeting,4116,189,300.52,12,917.9
+2026-05-02,Meta Ads,Prospecting - Lookalike,5945,81,52.12,3,183.48
+2026-05-02,Meta Ads,Retargeting - Cart,5817,136,114.48,6,389.99
+2026-05-02,Meta Ads,Awareness - Video,5309,118,88.75,6,329.25
+2026-05-02,TikTok Ads,Spark Ads - GenZ,1886,17,6.16,0,0.0
+2026-05-02,TikTok Ads,In-Feed - Launch,6459,56,18.84,1,48.97
+2026-05-02,Email,Newsletter - Weekly,6022,168,15.65,15,954.75
+2026-05-02,Email,Abandoned Cart Flow,1723,58,7.05,4,208.89
+2026-05-02,Influencer,Micro-Influencer Wave 1,6402,108,61.4,1,39.06
+2026-05-02,Influencer,Micro-Influencer Wave 2,9991,162,105.72,6,201.16
+2026-05-03,Google Ads,Search - Brand,8574,381,496.96,27,1857.52
+2026-05-03,Google Ads,Search - Generic,8708,432,641.83,24,1469.06
+2026-05-03,Google Ads,Display Retargeting,12843,615,1166.99,51,3413.66
+2026-05-03,Meta Ads,Prospecting - Lookalike,7957,142,68.24,6,388.11
+2026-05-03,Meta Ads,Retargeting - Cart,6290,123,90.16,4,205.56
+2026-05-03,Meta Ads,Awareness - Video,5516,81,42.48,2,132.71
+2026-05-03,TikTok Ads,Spark Ads - GenZ,5706,71,26.26,2,100.98
+2026-05-03,TikTok Ads,In-Feed - Launch,8997,118,45.56,2,111.1
+2026-05-03,Email,Newsletter - Weekly,5994,195,22.6,16,1092.87
+2026-05-03,Email,Abandoned Cart Flow,8813,325,30.21,25,1398.9
+2026-05-03,Influencer,Micro-Influencer Wave 1,7785,157,81.25,2,103.53
+2026-05-03,Influencer,Micro-Influencer Wave 2,11048,241,144.66,9,460.59
+2026-05-04,Google Ads,Search - Brand,10962,510,680.51,31,1953.25
+2026-05-04,Google Ads,Search - Generic,9590,419,614.26,31,2221.63
+2026-05-04,Google Ads,Display Retargeting,11743,532,598.7,35,2287.34
+2026-05-04,Meta Ads,Prospecting - Lookalike,4810,113,75.02,5,329.62
+2026-05-04,Meta Ads,Retargeting - Cart,7491,152,97.17,6,292.93
+2026-05-04,Meta Ads,Awareness - Video,12594,207,148.67,5,322.2
+2026-05-04,TikTok Ads,Spark Ads - GenZ,11230,139,53.71,4,233.24
+2026-05-04,TikTok Ads,In-Feed - Launch,4972,75,25.9,2,76.03
+2026-05-04,Email,Newsletter - Weekly,7939,237,19.67,23,1049.88
+2026-05-04,Email,Abandoned Cart Flow,10091,289,23.82,26,1236.15
+2026-05-04,Influencer,Micro-Influencer Wave 1,8980,128,75.27,3,133.18
+2026-05-04,Influencer,Micro-Influencer Wave 2,9545,161,87.78,3,159.14
+2026-05-05,Google Ads,Search - Brand,13027,731,1037.4,56,2842.28
+2026-05-05,Google Ads,Search - Generic,12435,598,776.43,49,3085.25
+2026-05-05,Google Ads,Display Retargeting,8004,375,441.26,30,1696.56
+2026-05-05,Meta Ads,Prospecting - Lookalike,6666,95,68.78,3,132.65
+2026-05-05,Meta Ads,Retargeting - Cart,7670,137,73.28,4,287.56
+2026-05-05,Meta Ads,Awareness - Video,7094,118,72.47,4,239.88
+2026-05-05,TikTok Ads,Spark Ads - GenZ,11181,120,39.1,5,196.19
+2026-05-05,TikTok Ads,In-Feed - Launch,12949,39,16.06,1,37.17
+2026-05-05,Email,Newsletter - Weekly,8529,265,24.28,23,1317.84
+2026-05-05,Email,Abandoned Cart Flow,7621,266,28.44,24,1595.25
+2026-05-05,Influencer,Micro-Influencer Wave 1,8441,142,71.04,4,158.11
+2026-05-05,Influencer,Micro-Influencer Wave 2,7908,141,102.26,1,46.56
+2026-05-06,Google Ads,Search - Brand,13085,595,927.14,42,2505.78
+2026-05-06,Google Ads,Search - Generic,4017,184,227.63,11,671.09
+2026-05-06,Google Ads,Display Retargeting,13128,717,1036.5,46,2556.78
+2026-05-06,Meta Ads,Prospecting - Lookalike,10212,256,160.23,5,301.8
+2026-05-06,Meta Ads,Retargeting - Cart,11393,132,88.07,6,326.49
+2026-05-06,Meta Ads,Awareness - Video,7334,161,98.32,4,154.42
+2026-05-06,TikTok Ads,Spark Ads - GenZ,12022,173,70.11,4,143.07
+2026-05-06,TikTok Ads,In-Feed - Launch,6682,68,18.55,1,37.51
+2026-05-06,Email,Newsletter - Weekly,10535,314,35.14,32,2190.89
+2026-05-06,Email,Abandoned Cart Flow,10216,306,26.1,29,2129.7
+2026-05-06,Influencer,Micro-Influencer Wave 1,9923,274,116.21,6,329.05
+2026-05-06,Influencer,Micro-Influencer Wave 2,9745,246,134.99,6,277.75
+2026-05-07,Google Ads,Search - Brand,5670,229,367.36,18,1222.27
+2026-05-07,Google Ads,Search - Generic,5237,228,260.55,18,1085.94
+2026-05-07,Google Ads,Display Retargeting,6697,302,382.2,25,1478.04
+2026-05-07,Meta Ads,Prospecting - Lookalike,5977,56,36.23,2,87.14
+2026-05-07,Meta Ads,Retargeting - Cart,11926,246,159.22,14,844.2
+2026-05-07,Meta Ads,Awareness - Video,7302,101,73.71,4,225.43
+2026-05-07,TikTok Ads,Spark Ads - GenZ,7247,104,36.89,3,154.73
+2026-05-07,TikTok Ads,In-Feed - Launch,7674,43,14.48,1,42.04
+2026-05-07,Email,Newsletter - Weekly,8897,248,26.61,20,1248.91
+2026-05-07,Email,Abandoned Cart Flow,7512,198,17.91,17,1013.36
+2026-05-07,Influencer,Micro-Influencer Wave 1,9734,51,24.65,1,60.04
+2026-05-07,Influencer,Micro-Influencer Wave 2,6711,138,92.92,3,153.46
+2026-05-08,Google Ads,Search - Brand,7349,315,387.87,19,1648.73
+2026-05-08,Google Ads,Search - Generic,11134,550,826.83,29,1976.63
+2026-05-08,Google Ads,Display Retargeting,11659,484,775.72,37,2953.2
+2026-05-08,Meta Ads,Prospecting - Lookalike,8233,112,68.85,6,242.24
+2026-05-08,Meta Ads,Retargeting - Cart,4439,81,49.15,3,187.69
+2026-05-08,Meta Ads,Awareness - Video,7923,83,70.49,2,93.06
+2026-05-08,TikTok Ads,Spark Ads - GenZ,11730,122,48.34,4,194.67
+2026-05-08,TikTok Ads,In-Feed - Launch,8427,152,41.32,5,166.42
+2026-05-08,Email,Newsletter - Weekly,12347,377,33.89,36,2417.24
+2026-05-08,Email,Abandoned Cart Flow,10668,276,25.6,24,1432.08
+2026-05-08,Influencer,Micro-Influencer Wave 1,10916,130,75.09,4,165.17
+2026-05-08,Influencer,Micro-Influencer Wave 2,7486,143,36.17,4,163.97
+2026-05-09,Google Ads,Search - Brand,8805,367,497.22,31,2261.6
+2026-05-09,Google Ads,Search - Generic,9522,409,619.24,27,1712.64
+2026-05-09,Google Ads,Display Retargeting,8565,364,623.73,24,1678.73
+2026-05-09,Meta Ads,Prospecting - Lookalike,10597,234,119.96,11,679.86
+2026-05-09,Meta Ads,Retargeting - Cart,9502,128,75.0,7,342.34
+2026-05-09,Meta Ads,Awareness - Video,7187,174,112.29,6,287.87
+2026-05-09,TikTok Ads,Spark Ads - GenZ,8416,56,21.57,1,50.39
+2026-05-09,TikTok Ads,In-Feed - Launch,9066,82,38.6,2,60.23
+2026-05-09,Email,Newsletter - Weekly,7435,265,27.16,23,1681.25
+2026-05-09,Email,Abandoned Cart Flow,4989,124,9.39,11,674.65
+2026-05-09,Influencer,Micro-Influencer Wave 1,10766,225,116.25,7,342.59
+2026-05-09,Influencer,Micro-Influencer Wave 2,4522,139,82.41,5,264.61
+2026-05-10,Google Ads,Search - Brand,9046,401,508.24,30,2042.57
+2026-05-10,Google Ads,Search - Generic,6127,310,453.1,23,1751.11
+2026-05-10,Google Ads,Display Retargeting,7725,357,560.53,22,1439.51
+2026-05-10,Meta Ads,Prospecting - Lookalike,7924,112,98.11,3,133.85
+2026-05-10,Meta Ads,Retargeting - Cart,10207,212,116.59,10,667.43
+2026-05-10,Meta Ads,Awareness - Video,7625,216,104.09,11,707.65
+2026-05-10,TikTok Ads,Spark Ads - GenZ,9395,105,40.17,3,139.58
+2026-05-10,TikTok Ads,In-Feed - Launch,8840,142,48.12,3,97.44
+2026-05-10,Email,Newsletter - Weekly,6941,236,23.98,27,1661.78
+2026-05-10,Email,Abandoned Cart Flow,7798,237,21.43,21,1449.47
+2026-05-10,Influencer,Micro-Influencer Wave 1,7902,132,62.53,4,194.36
+2026-05-10,Influencer,Micro-Influencer Wave 2,9976,146,76.45,5,166.65
+2026-05-11,Google Ads,Search - Brand,7038,297,366.16,21,1338.03
+2026-05-11,Google Ads,Search - Generic,7657,357,628.98,30,1488.53
+2026-05-11,Google Ads,Display Retargeting,10174,450,644.66,29,1912.28
+2026-05-11,Meta Ads,Prospecting - Lookalike,9228,144,81.01,5,284.37
+2026-05-11,Meta Ads,Retargeting - Cart,10223,218,131.2,10,627.0
+2026-05-11,Meta Ads,Awareness - Video,11482,203,127.58,9,412.22
+2026-05-11,TikTok Ads,Spark Ads - GenZ,8461,126,55.25,3,125.23
+2026-05-11,TikTok Ads,In-Feed - Launch,7058,104,41.11,2,74.21
+2026-05-11,Email,Newsletter - Weekly,8751,246,27.03,21,1527.62
+2026-05-11,Email,Abandoned Cart Flow,12148,321,32.44,26,1492.06
+2026-05-11,Influencer,Micro-Influencer Wave 1,13343,250,144.93,10,399.95
+2026-05-11,Influencer,Micro-Influencer Wave 2,6990,106,50.55,0,0.0
+2026-05-12,Google Ads,Search - Brand,13175,600,661.55,38,2330.5
+2026-05-12,Google Ads,Search - Generic,6490,314,493.03,18,1274.41
+2026-05-12,Google Ads,Display Retargeting,12028,632,1265.07,38,3328.56
+2026-05-12,Meta Ads,Prospecting - Lookalike,7934,124,84.55,4,232.77
+2026-05-12,Meta Ads,Retargeting - Cart,5832,99,76.76,4,224.53
+2026-05-12,Meta Ads,Awareness - Video,9739,220,107.5,11,581.4
+2026-05-12,TikTok Ads,Spark Ads - GenZ,9068,147,48.27,2,49.03
+2026-05-12,TikTok Ads,In-Feed - Launch,7510,130,51.06,2,72.23
+2026-05-12,Email,Newsletter - Weekly,5467,139,14.71,10,689.01
+2026-05-12,Email,Abandoned Cart Flow,8550,259,24.82,25,1656.63
+2026-05-12,Influencer,Micro-Influencer Wave 1,9434,209,111.29,8,362.38
+2026-05-12,Influencer,Micro-Influencer Wave 2,8710,164,84.01,4,206.97
+2026-05-13,Google Ads,Search - Brand,11269,559,635.09,46,2872.92
+2026-05-13,Google Ads,Search - Generic,9762,403,576.22,29,1540.57
+2026-05-13,Google Ads,Display Retargeting,9778,492,670.76,41,2602.78
+2026-05-13,Meta Ads,Prospecting - Lookalike,10290,93,82.38,5,263.61
+2026-05-13,Meta Ads,Retargeting - Cart,4303,82,41.76,4,233.17
+2026-05-13,Meta Ads,Awareness - Video,6490,145,105.64,7,385.5
+2026-05-13,TikTok Ads,Spark Ads - GenZ,5484,87,33.39,1,50.82
+2026-05-13,TikTok Ads,In-Feed - Launch,12943,153,81.02,4,147.83
+2026-05-13,Email,Newsletter - Weekly,7150,261,23.05,25,1388.17
+2026-05-13,Email,Abandoned Cart Flow,7511,256,24.14,22,1519.37
+2026-05-13,Influencer,Micro-Influencer Wave 1,11877,268,132.92,8,389.11
+2026-05-13,Influencer,Micro-Influencer Wave 2,9169,147,89.62,5,171.37
+2026-05-14,Google Ads,Search - Brand,6333,272,376.64,24,1605.73
+2026-05-14,Google Ads,Search - Generic,6515,298,395.17,21,1462.54
+2026-05-14,Google Ads,Display Retargeting,10743,482,840.7,38,2254.94
+2026-05-14,Meta Ads,Prospecting - Lookalike,12807,247,140.44,15,1074.33
+2026-05-14,Meta Ads,Retargeting - Cart,8181,130,82.32,6,391.34
+2026-05-14,Meta Ads,Awareness - Video,9426,173,137.72,7,442.73
+2026-05-14,TikTok Ads,Spark Ads - GenZ,7655,105,41.28,3,110.94
+2026-05-14,TikTok Ads,In-Feed - Launch,11023,99,35.2,5,239.11
+2026-05-14,Email,Newsletter - Weekly,3330,92,6.7,7,244.24
+2026-05-14,Email,Abandoned Cart Flow,7966,202,20.38,14,849.29
+2026-05-14,Influencer,Micro-Influencer Wave 1,7393,192,127.96,8,363.1
+2026-05-14,Influencer,Micro-Influencer Wave 2,12344,170,73.82,5,330.16
+2026-05-15,Google Ads,Search - Brand,7595,336,368.66,26,1888.26
+2026-05-15,Google Ads,Search - Generic,9578,406,508.15,23,1510.43
+2026-05-15,Google Ads,Display Retargeting,5839,235,308.09,15,910.44
+2026-05-15,Meta Ads,Prospecting - Lookalike,8932,163,101.37,7,329.47
+2026-05-15,Meta Ads,Retargeting - Cart,8210,152,76.52,8,383.59
+2026-05-15,Meta Ads,Awareness - Video,8180,185,136.95,8,416.8
+2026-05-15,TikTok Ads,Spark Ads - GenZ,9895,145,52.62,3,70.26
+2026-05-15,TikTok Ads,In-Feed - Launch,8308,96,44.94,3,152.02
+2026-05-15,Email,Newsletter - Weekly,6605,228,20.99,22,1063.26
+2026-05-15,Email,Abandoned Cart Flow,8470,186,17.85,17,949.15
+2026-05-15,Influencer,Micro-Influencer Wave 1,5899,137,74.18,4,193.34
+2026-05-15,Influencer,Micro-Influencer Wave 2,13273,326,210.57,12,591.98
+2026-05-16,Google Ads,Search - Brand,2641,111,144.2,5,278.7
+2026-05-16,Google Ads,Search - Generic,3325,149,234.22,12,819.82
+2026-05-16,Google Ads,Display Retargeting,5001,186,191.78,10,578.89
+2026-05-16,Meta Ads,Prospecting - Lookalike,6324,88,60.11,3,165.25
+2026-05-16,Meta Ads,Retargeting - Cart,8465,112,77.37,5,261.66
+2026-05-16,Meta Ads,Awareness - Video,8045,173,96.49,7,400.75
+2026-05-16,TikTok Ads,Spark Ads - GenZ,6138,88,36.68,4,111.03
+2026-05-16,TikTok Ads,In-Feed - Launch,6386,53,23.12,0,0.0
+2026-05-16,Email,Newsletter - Weekly,5550,150,11.75,12,824.11
+2026-05-16,Email,Abandoned Cart Flow,6546,212,26.49,19,1055.06
+2026-05-16,Influencer,Micro-Influencer Wave 1,7357,131,66.6,2,110.82
+2026-05-16,Influencer,Micro-Influencer Wave 2,5952,123,57.14,4,167.62
+2026-05-17,Google Ads,Search - Brand,6158,298,466.69,20,1017.1
+2026-05-17,Google Ads,Search - Generic,11162,580,900.02,36,2307.29
+2026-05-17,Google Ads,Display Retargeting,5517,276,401.61,17,1040.98
+2026-05-17,Meta Ads,Prospecting - Lookalike,8174,199,159.0,10,529.79
+2026-05-17,Meta Ads,Retargeting - Cart,1210,23,14.95,1,55.43
+2026-05-17,Meta Ads,Awareness - Video,4268,86,61.2,4,250.29
+2026-05-17,TikTok Ads,Spark Ads - GenZ,7349,76,30.08,2,81.72
+2026-05-17,TikTok Ads,In-Feed - Launch,7978,116,60.86,6,243.82
+2026-05-17,Email,Newsletter - Weekly,260,9,0.83,0,0.0
+2026-05-17,Email,Abandoned Cart Flow,5672,184,14.1,14,878.43
+2026-05-17,Influencer,Micro-Influencer Wave 1,7379,166,80.52,4,175.79
+2026-05-17,Influencer,Micro-Influencer Wave 2,6768,175,66.69,5,186.69
+2026-05-18,Google Ads,Search - Brand,4281,209,316.5,15,1085.52
+2026-05-18,Google Ads,Search - Generic,6419,277,514.94,18,1275.86
+2026-05-18,Google Ads,Display Retargeting,7306,274,265.95,17,1248.63
+2026-05-18,Meta Ads,Prospecting - Lookalike,8732,189,104.66,11,520.09
+2026-05-18,Meta Ads,Retargeting - Cart,7682,137,86.73,7,345.51
+2026-05-18,Meta Ads,Awareness - Video,4833,87,53.16,6,362.47
+2026-05-18,TikTok Ads,Spark Ads - GenZ,6548,50,14.36,0,0.0
+2026-05-18,TikTok Ads,In-Feed - Launch,9897,163,67.44,4,168.6
+2026-05-18,Email,Newsletter - Weekly,6348,234,22.74,20,845.47
+2026-05-18,Email,Abandoned Cart Flow,6938,231,19.4,19,1260.49
+2026-05-18,Influencer,Micro-Influencer Wave 1,4601,111,56.18,3,117.03
+2026-05-18,Influencer,Micro-Influencer Wave 2,7984,238,146.24,6,342.51
+2026-05-19,Google Ads,Search - Brand,6545,330,517.9,13,740.58
+2026-05-19,Google Ads,Search - Generic,8786,400,474.0,25,1243.75
+2026-05-19,Google Ads,Display Retargeting,6951,374,586.82,34,2450.01
+2026-05-19,Meta Ads,Prospecting - Lookalike,8934,231,158.65,9,569.35
+2026-05-19,Meta Ads,Retargeting - Cart,9691,155,89.85,7,431.56
+2026-05-19,Meta Ads,Awareness - Video,8526,104,86.98,4,211.52
+2026-05-19,TikTok Ads,Spark Ads - GenZ,5504,125,51.82,2,93.82
+2026-05-19,TikTok Ads,In-Feed - Launch,8475,95,42.79,2,72.11
+2026-05-19,Email,Newsletter - Weekly,3535,87,11.06,9,544.74
+2026-05-19,Email,Abandoned Cart Flow,10063,295,28.42,26,1534.02
+2026-05-19,Influencer,Micro-Influencer Wave 1,6725,165,92.79,6,337.51
+2026-05-19,Influencer,Micro-Influencer Wave 2,7798,125,54.8,4,186.52
+2026-05-20,Google Ads,Search - Brand,7112,319,619.67,18,883.45
+2026-05-20,Google Ads,Search - Generic,7539,327,479.5,24,1806.55
+2026-05-20,Google Ads,Display Retargeting,4337,185,275.66,14,1155.67
+2026-05-20,Meta Ads,Prospecting - Lookalike,8623,153,86.17,6,301.55
+2026-05-20,Meta Ads,Retargeting - Cart,8101,154,80.23,6,372.12
+2026-05-20,Meta Ads,Awareness - Video,7572,153,105.16,9,512.0
+2026-05-20,TikTok Ads,Spark Ads - GenZ,6289,52,21.58,0,0.0
+2026-05-20,TikTok Ads,In-Feed - Launch,6602,43,14.81,1,41.85
+2026-05-20,Email,Newsletter - Weekly,7137,222,22.51,22,1341.72
+2026-05-20,Email,Abandoned Cart Flow,4423,161,16.99,13,649.65
+2026-05-20,Influencer,Micro-Influencer Wave 1,7649,149,101.3,4,165.2
+2026-05-20,Influencer,Micro-Influencer Wave 2,8519,201,113.35,8,381.59
+2026-05-21,Google Ads,Search - Brand,7259,360,551.27,24,1819.65
+2026-05-21,Google Ads,Search - Generic,2803,149,155.22,9,582.05
+2026-05-21,Google Ads,Display Retargeting,6607,323,380.45,23,1388.61
+2026-05-21,Meta Ads,Prospecting - Lookalike,7364,130,85.68,5,254.6
+2026-05-21,Meta Ads,Retargeting - Cart,7351,160,94.67,5,299.54
+2026-05-21,Meta Ads,Awareness - Video,6802,145,81.44,3,152.21
+2026-05-21,TikTok Ads,Spark Ads - GenZ,5544,64,23.15,2,75.39
+2026-05-21,TikTok Ads,In-Feed - Launch,7116,89,36.64,2,88.17
+2026-05-21,Email,Newsletter - Weekly,5494,195,18.81,14,861.06
+2026-05-21,Email,Abandoned Cart Flow,5399,176,23.43,14,877.23
+2026-05-21,Influencer,Micro-Influencer Wave 1,3848,83,39.59,2,78.38
+2026-05-21,Influencer,Micro-Influencer Wave 2,8114,194,107.07,5,303.58
+2026-05-22,Google Ads,Search - Brand,5529,200,299.25,11,802.0
+2026-05-22,Google Ads,Search - Generic,6158,291,493.05,16,967.56
+2026-05-22,Google Ads,Display Retargeting,6677,341,430.25,21,1445.33
+2026-05-22,Meta Ads,Prospecting - Lookalike,5824,108,53.86,7,309.53
+2026-05-22,Meta Ads,Retargeting - Cart,6259,111,92.85,3,212.61
+2026-05-22,Meta Ads,Awareness - Video,8095,159,88.09,8,393.7
+2026-05-22,TikTok Ads,Spark Ads - GenZ,8961,72,28.31,1,32.1
+2026-05-22,TikTok Ads,In-Feed - Launch,8068,114,53.87,1,48.51
+2026-05-22,Email,Newsletter - Weekly,11069,312,40.07,27,1323.56
+2026-05-22,Email,Abandoned Cart Flow,6286,214,18.71,17,1100.72
+2026-05-22,Influencer,Micro-Influencer Wave 1,6811,152,86.58,6,267.25
+2026-05-22,Influencer,Micro-Influencer Wave 2,7200,117,76.79,3,171.09
+2026-05-23,Google Ads,Search - Brand,5447,249,322.72,14,714.59
+2026-05-23,Google Ads,Search - Generic,4259,186,268.68,14,860.08
+2026-05-23,Google Ads,Display Retargeting,4509,176,264.14,14,1051.83
+2026-05-23,Meta Ads,Prospecting - Lookalike,6812,140,114.17,6,361.01
+2026-05-23,Meta Ads,Retargeting - Cart,5321,66,38.5,2,110.97
+2026-05-23,Meta Ads,Awareness - Video,8571,157,120.1,6,315.04
+2026-05-23,TikTok Ads,Spark Ads - GenZ,3863,34,14.68,1,47.54
+2026-05-23,TikTok Ads,In-Feed - Launch,6047,64,33.85,1,49.3
+2026-05-23,Email,Newsletter - Weekly,5205,170,19.37,15,617.46
+2026-05-23,Email,Abandoned Cart Flow,5811,202,21.8,19,878.22
+2026-05-23,Influencer,Micro-Influencer Wave 1,4743,102,59.55,4,187.36
+2026-05-23,Influencer,Micro-Influencer Wave 2,6372,127,59.51,1,51.45
+2026-05-24,Google Ads,Search - Brand,6083,258,273.47,19,1194.58
+2026-05-24,Google Ads,Search - Generic,6641,348,330.7,21,1329.82
+2026-05-24,Google Ads,Display Retargeting,7950,305,550.99,21,1348.87
+2026-05-24,Meta Ads,Prospecting - Lookalike,5541,90,67.7,3,173.29
+2026-05-24,Meta Ads,Retargeting - Cart,5269,78,70.37,3,179.72
+2026-05-24,Meta Ads,Awareness - Video,7488,92,75.52,1,48.85
+2026-05-24,TikTok Ads,Spark Ads - GenZ,5160,73,30.16,2,79.81
+2026-05-24,TikTok Ads,In-Feed - Launch,4404,26,11.53,0,0.0
+2026-05-24,Email,Newsletter - Weekly,4678,153,14.65,15,1022.64
+2026-05-24,Email,Abandoned Cart Flow,6137,175,20.02,16,872.39
+2026-05-24,Influencer,Micro-Influencer Wave 1,3894,73,49.28,3,117.3
+2026-05-24,Influencer,Micro-Influencer Wave 2,4127,103,47.0,4,172.29
+2026-05-25,Google Ads,Search - Brand,9774,409,670.8,29,1943.51
+2026-05-25,Google Ads,Search - Generic,3532,127,171.92,9,503.99
+2026-05-25,Google Ads,Display Retargeting,5066,239,362.85,16,1139.87
+2026-05-25,Meta Ads,Prospecting - Lookalike,4917,81,65.66,3,168.03
+2026-05-25,Meta Ads,Retargeting - Cart,10973,136,98.96,8,419.21
+2026-05-25,Meta Ads,Awareness - Video,8456,118,68.8,5,306.94
+2026-05-25,TikTok Ads,Spark Ads - GenZ,8911,162,64.14,6,223.57
+2026-05-25,TikTok Ads,In-Feed - Launch,8530,109,46.51,3,81.49
+2026-05-25,Email,Newsletter - Weekly,5004,152,11.35,14,937.61
+2026-05-25,Email,Abandoned Cart Flow,7530,192,23.17,21,1284.71
+2026-05-25,Influencer,Micro-Influencer Wave 1,7849,163,96.78,5,238.62
+2026-05-25,Influencer,Micro-Influencer Wave 2,8536,250,108.62,8,308.45
+2026-05-26,Google Ads,Search - Brand,9937,423,464.0,32,2526.54
+2026-05-26,Google Ads,Search - Generic,8287,379,563.16,31,1798.2
+2026-05-26,Google Ads,Display Retargeting,6909,298,344.11,19,1403.37
+2026-05-26,Meta Ads,Prospecting - Lookalike,8115,166,110.27,8,388.76
+2026-05-26,Meta Ads,Retargeting - Cart,6558,123,83.28,5,269.47
+2026-05-26,Meta Ads,Awareness - Video,6437,197,145.47,9,478.21
+2026-05-26,TikTok Ads,Spark Ads - GenZ,6306,72,30.07,0,0.0
+2026-05-26,TikTok Ads,In-Feed - Launch,5976,76,29.31,3,84.42
+2026-05-26,Email,Newsletter - Weekly,5773,208,21.21,20,1528.2
+2026-05-26,Email,Abandoned Cart Flow,5875,173,16.59,12,690.2
+2026-05-26,Influencer,Micro-Influencer Wave 1,8673,192,115.41,5,213.76
+2026-05-26,Influencer,Micro-Influencer Wave 2,9363,168,96.48,6,358.16
+2026-05-27,Google Ads,Search - Brand,9066,360,414.22,27,1741.1
+2026-05-27,Google Ads,Search - Generic,6464,317,456.28,22,1567.25
+2026-05-27,Google Ads,Display Retargeting,6610,338,417.26,25,1911.77
+2026-05-27,Meta Ads,Prospecting - Lookalike,4782,79,60.15,4,214.51
+2026-05-27,Meta Ads,Retargeting - Cart,5954,129,98.74,4,181.47
+2026-05-27,Meta Ads,Awareness - Video,7705,158,98.09,8,394.55
+2026-05-27,TikTok Ads,Spark Ads - GenZ,3438,35,14.13,0,0.0
+2026-05-27,TikTok Ads,In-Feed - Launch,3983,39,17.7,1,49.5
+2026-05-27,Email,Newsletter - Weekly,5806,147,15.8,14,884.82
+2026-05-27,Email,Abandoned Cart Flow,3621,96,9.56,9,595.25
+2026-05-27,Influencer,Micro-Influencer Wave 1,7557,161,89.68,6,303.02
+2026-05-27,Influencer,Micro-Influencer Wave 2,7414,140,77.94,5,250.7
+2026-05-28,Google Ads,Search - Brand,8227,414,602.65,26,1873.79
+2026-05-28,Google Ads,Search - Generic,4946,201,295.58,15,825.59
+2026-05-28,Google Ads,Display Retargeting,6792,289,375.06,22,1554.34
+2026-05-28,Meta Ads,Prospecting - Lookalike,7476,118,61.17,6,358.42
+2026-05-28,Meta Ads,Retargeting - Cart,6184,129,82.97,5,292.41
+2026-05-28,Meta Ads,Awareness - Video,6119,101,66.85,4,241.41
+2026-05-28,TikTok Ads,Spark Ads - GenZ,11021,98,29.41,0,0.0
+2026-05-28,TikTok Ads,In-Feed - Launch,6266,80,32.64,1,25.48
+2026-05-28,Email,Newsletter - Weekly,8067,246,23.03,18,1147.88
+2026-05-28,Email,Abandoned Cart Flow,9900,308,26.88,27,1324.92
+2026-05-28,Influencer,Micro-Influencer Wave 1,9498,193,78.0,6,310.24
+2026-05-28,Influencer,Micro-Influencer Wave 2,6886,130,58.37,5,214.06
+2026-05-29,Google Ads,Search - Brand,3572,155,248.94,10,789.04
+2026-05-29,Google Ads,Search - Generic,8581,397,545.1,27,1698.1
+2026-05-29,Google Ads,Display Retargeting,7164,337,405.57,19,1064.27
+2026-05-29,Meta Ads,Prospecting - Lookalike,11714,235,159.73,8,479.89
+2026-05-29,Meta Ads,Retargeting - Cart,7524,141,78.22,6,309.66
+2026-05-29,Meta Ads,Awareness - Video,6267,131,65.51,6,362.86
+2026-05-29,TikTok Ads,Spark Ads - GenZ,6046,52,20.1,1,38.78
+2026-05-29,TikTok Ads,In-Feed - Launch,8590,163,60.23,2,93.21
+2026-05-29,Email,Newsletter - Weekly,11012,347,29.04,30,1531.55
+2026-05-29,Email,Abandoned Cart Flow,8996,221,21.11,17,1037.25
+2026-05-29,Influencer,Micro-Influencer Wave 1,7040,145,80.02,3,159.05
+2026-05-29,Influencer,Micro-Influencer Wave 2,7656,122,89.65,4,187.1
+2026-05-30,Google Ads,Search - Brand,9205,482,660.09,35,1998.36
+2026-05-30,Google Ads,Search - Generic,6549,289,415.82,21,1459.05
+2026-05-30,Google Ads,Display Retargeting,7203,289,347.64,18,1129.36
+2026-05-30,Meta Ads,Prospecting - Lookalike,8586,114,70.13,6,315.61
+2026-05-30,Meta Ads,Retargeting - Cart,7582,132,89.1,5,301.68
+2026-05-30,Meta Ads,Awareness - Video,4173,69,46.85,3,200.83
+2026-05-30,TikTok Ads,Spark Ads - GenZ,6135,109,39.29,4,186.16
+2026-05-30,TikTok Ads,In-Feed - Launch,5247,69,27.39,2,76.43
+2026-05-30,Email,Newsletter - Weekly,6277,222,21.87,21,1222.14
+2026-05-30,Email,Abandoned Cart Flow,9633,262,23.79,27,1523.89
+2026-05-30,Influencer,Micro-Influencer Wave 1,9521,224,120.34,3,143.54
+2026-05-30,Influencer,Micro-Influencer Wave 2,6972,171,116.46,4,217.64
+2026-05-31,Google Ads,Search - Brand,8353,411,618.44,20,1275.13
+2026-05-31,Google Ads,Search - Generic,4986,220,353.28,16,1186.96
+2026-05-31,Google Ads,Display Retargeting,7611,302,262.93,21,1329.06
+2026-05-31,Meta Ads,Prospecting - Lookalike,5299,59,34.12,2,120.65
+2026-05-31,Meta Ads,Retargeting - Cart,7342,179,98.28,9,498.41
+2026-05-31,Meta Ads,Awareness - Video,8229,133,100.35,6,297.39
+2026-05-31,TikTok Ads,Spark Ads - GenZ,6990,77,33.06,1,39.77
+2026-05-31,TikTok Ads,In-Feed - Launch,7705,93,44.72,3,119.82
+2026-05-31,Email,Newsletter - Weekly,7391,230,24.39,16,921.4
+2026-05-31,Email,Abandoned Cart Flow,4409,154,15.26,13,873.27
+2026-05-31,Influencer,Micro-Influencer Wave 1,7752,120,65.3,3,102.13
+2026-05-31,Influencer,Micro-Influencer Wave 2,5802,111,60.0,2,114.43
+2026-06-01,Google Ads,Search - Brand,8271,373,553.58,23,1578.97
+2026-06-01,Google Ads,Search - Generic,7709,319,485.02,27,1911.56
+2026-06-01,Google Ads,Display Retargeting,10446,448,476.9,38,3094.57
+2026-06-01,Meta Ads,Prospecting - Lookalike,11761,195,104.8,6,249.18
+2026-06-01,Meta Ads,Retargeting - Cart,8260,201,127.87,9,594.04
+2026-06-01,Meta Ads,Awareness - Video,7630,199,168.0,8,403.04
+2026-06-01,TikTok Ads,Spark Ads - GenZ,9967,105,34.71,4,198.93
+2026-06-01,TikTok Ads,In-Feed - Launch,8818,61,19.9,1,36.0
+2026-06-01,Email,Newsletter - Weekly,7764,264,29.3,27,1406.03
+2026-06-01,Email,Abandoned Cart Flow,7759,256,27.32,26,1647.47
+2026-06-01,Influencer,Micro-Influencer Wave 1,12409,274,174.71,8,384.91
+2026-06-01,Influencer,Micro-Influencer Wave 2,10421,275,167.79,9,531.17
+2026-06-02,Google Ads,Search - Brand,3934,154,237.64,10,698.44
+2026-06-02,Google Ads,Search - Generic,8845,418,513.71,31,2261.61
+2026-06-02,Google Ads,Display Retargeting,11361,602,873.66,43,2271.03
+2026-06-02,Meta Ads,Prospecting - Lookalike,7548,130,97.81,5,306.85
+2026-06-02,Meta Ads,Retargeting - Cart,8701,150,101.14,6,309.41
+2026-06-02,Meta Ads,Awareness - Video,4995,84,50.67,3,175.0
+2026-06-02,TikTok Ads,Spark Ads - GenZ,10138,131,60.22,4,150.56
+2026-06-02,TikTok Ads,In-Feed - Launch,7698,102,44.31,4,198.12
+2026-06-02,Email,Newsletter - Weekly,7526,222,24.43,22,1485.26
+2026-06-02,Email,Abandoned Cart Flow,8566,214,18.19,19,1192.02
+2026-06-02,Influencer,Micro-Influencer Wave 1,6314,127,76.46,2,113.68
+2026-06-02,Influencer,Micro-Influencer Wave 2,7883,197,99.68,4,177.34
+2026-06-03,Google Ads,Search - Brand,8680,377,510.7,27,1718.03
+2026-06-03,Google Ads,Search - Generic,8744,333,493.59,23,1791.29
+2026-06-03,Google Ads,Display Retargeting,6803,256,391.63,18,1024.79
+2026-06-03,Meta Ads,Prospecting - Lookalike,5491,132,104.0,2,102.67
+2026-06-03,Meta Ads,Retargeting - Cart,12591,202,121.64,8,368.26
+2026-06-03,Meta Ads,Awareness - Video,5102,113,53.15,5,310.46
+2026-06-03,TikTok Ads,Spark Ads - GenZ,5665,47,22.22,1,35.06
+2026-06-03,TikTok Ads,In-Feed - Launch,11564,194,80.73,4,146.77
+2026-06-03,Email,Newsletter - Weekly,9528,278,31.72,20,960.92
+2026-06-03,Email,Abandoned Cart Flow,9293,260,23.55,18,1082.81
+2026-06-03,Influencer,Micro-Influencer Wave 1,8774,198,110.03,6,344.5
+2026-06-03,Influencer,Micro-Influencer Wave 2,5974,132,54.4,3,114.9
+2026-06-04,Google Ads,Search - Brand,10806,483,674.83,28,1752.87
+2026-06-04,Google Ads,Search - Generic,7313,340,405.24,28,1444.67
+2026-06-04,Google Ads,Display Retargeting,7216,373,488.12,21,1401.8
+2026-06-04,Meta Ads,Prospecting - Lookalike,7964,116,63.01,8,423.9
+2026-06-04,Meta Ads,Retargeting - Cart,4687,112,79.47,4,190.14
+2026-06-04,Meta Ads,Awareness - Video,10561,179,82.74,11,566.81
+2026-06-04,TikTok Ads,Spark Ads - GenZ,12418,212,72.07,8,278.31
+2026-06-04,TikTok Ads,In-Feed - Launch,4820,49,20.77,1,37.54
+2026-06-04,Email,Newsletter - Weekly,11623,353,30.83,34,2093.77
+2026-06-04,Email,Abandoned Cart Flow,3340,105,11.12,9,604.2
+2026-06-04,Influencer,Micro-Influencer Wave 1,7519,160,67.32,6,381.75
+2026-06-04,Influencer,Micro-Influencer Wave 2,6791,115,56.51,4,157.98
+2026-06-05,Google Ads,Search - Brand,10103,488,737.96,25,1824.03
+2026-06-05,Google Ads,Search - Generic,11283,545,805.67,39,2857.11
+2026-06-05,Google Ads,Display Retargeting,13537,557,905.91,38,2430.58
+2026-06-05,Meta Ads,Prospecting - Lookalike,5629,94,51.96,3,138.64
+2026-06-05,Meta Ads,Retargeting - Cart,8115,132,87.05,3,130.31
+2026-06-05,Meta Ads,Awareness - Video,9968,147,110.95,6,359.12
+2026-06-05,TikTok Ads,Spark Ads - GenZ,12365,133,48.62,5,220.38
+2026-06-05,TikTok Ads,In-Feed - Launch,8713,153,59.25,4,160.68
+2026-06-05,Email,Newsletter - Weekly,7005,212,25.64,20,1204.97
+2026-06-05,Email,Abandoned Cart Flow,8771,274,30.48,26,1490.97
+2026-06-05,Influencer,Micro-Influencer Wave 1,9883,216,100.85,7,214.97
+2026-06-05,Influencer,Micro-Influencer Wave 2,10244,231,141.3,7,353.31
+2026-06-06,Google Ads,Search - Brand,10596,536,747.12,38,2807.72
+2026-06-06,Google Ads,Search - Generic,4882,213,357.94,16,1087.27
+2026-06-06,Google Ads,Display Retargeting,4872,218,278.19,15,877.88
+2026-06-06,Meta Ads,Prospecting - Lookalike,5810,56,43.07,2,112.51
+2026-06-06,Meta Ads,Retargeting - Cart,7810,107,56.41,3,147.64
+2026-06-06,Meta Ads,Awareness - Video,8530,126,103.36,6,368.8
+2026-06-06,TikTok Ads,Spark Ads - GenZ,7580,136,52.62,4,165.44
+2026-06-06,TikTok Ads,In-Feed - Launch,9185,133,49.41,3,135.36
+2026-06-06,Email,Newsletter - Weekly,9211,261,19.89,22,1429.74
+2026-06-06,Email,Abandoned Cart Flow,11341,285,26.68,24,1700.31
+2026-06-06,Influencer,Micro-Influencer Wave 1,7746,126,75.11,3,114.61
+2026-06-06,Influencer,Micro-Influencer Wave 2,6070,163,94.82,5,230.0
+2026-06-07,Google Ads,Search - Brand,8385,386,564.08,27,1942.66
+2026-06-07,Google Ads,Search - Generic,7859,322,409.39,16,1299.43
+2026-06-07,Google Ads,Display Retargeting,9499,395,529.62,25,1933.51
+2026-06-07,Meta Ads,Prospecting - Lookalike,5040,93,59.47,4,216.67
+2026-06-07,Meta Ads,Retargeting - Cart,4379,74,41.09,3,199.42
+2026-06-07,Meta Ads,Awareness - Video,4416,65,38.75,2,121.84
+2026-06-07,TikTok Ads,Spark Ads - GenZ,7475,102,36.97,3,138.67
+2026-06-07,TikTok Ads,In-Feed - Launch,6383,96,38.7,3,115.17
+2026-06-07,Email,Newsletter - Weekly,8559,255,25.13,23,1478.77
+2026-06-07,Email,Abandoned Cart Flow,5373,192,13.84,15,888.69
+2026-06-07,Influencer,Micro-Influencer Wave 1,8619,226,89.65,6,185.91
+2026-06-07,Influencer,Micro-Influencer Wave 2,7876,166,113.09,6,338.11
+2026-06-08,Google Ads,Search - Brand,10475,453,500.17,32,1698.02
+2026-06-08,Google Ads,Search - Generic,12101,536,884.93,34,2283.13
+2026-06-08,Google Ads,Display Retargeting,9619,431,564.24,31,1785.31
+2026-06-08,Meta Ads,Prospecting - Lookalike,6377,146,105.25,6,409.93
+2026-06-08,Meta Ads,Retargeting - Cart,8529,198,132.09,6,418.71
+2026-06-08,Meta Ads,Awareness - Video,11405,199,143.46,8,493.07
+2026-06-08,TikTok Ads,Spark Ads - GenZ,3676,29,13.3,0,0.0
+2026-06-08,TikTok Ads,In-Feed - Launch,6063,117,55.16,3,110.29
+2026-06-08,Email,Newsletter - Weekly,11494,435,49.72,48,2525.82
+2026-06-08,Email,Abandoned Cart Flow,7268,183,19.51,16,940.55
+2026-06-08,Influencer,Micro-Influencer Wave 1,10990,273,115.79,7,381.93
+2026-06-08,Influencer,Micro-Influencer Wave 2,8072,135,85.59,2,91.17
+2026-06-09,Google Ads,Search - Brand,9781,417,652.38,26,1982.99
+2026-06-09,Google Ads,Search - Generic,8755,417,649.13,26,1262.87
+2026-06-09,Google Ads,Display Retargeting,9854,446,676.46,30,1846.7
+2026-06-09,Meta Ads,Prospecting - Lookalike,13577,164,118.34,6,313.88
+2026-06-09,Meta Ads,Retargeting - Cart,8322,123,86.8,7,411.32
+2026-06-09,Meta Ads,Awareness - Video,9272,130,91.05,8,415.64
+2026-06-09,TikTok Ads,Spark Ads - GenZ,8189,79,29.28,0,0.0
+2026-06-09,TikTok Ads,In-Feed - Launch,7128,39,17.36,0,0.0
+2026-06-09,Email,Newsletter - Weekly,12353,300,23.1,27,1868.29
+2026-06-09,Email,Abandoned Cart Flow,5481,173,18.81,12,796.66
+2026-06-09,Influencer,Micro-Influencer Wave 1,11020,206,134.58,9,439.42
+2026-06-09,Influencer,Micro-Influencer Wave 2,8019,129,70.55,5,227.03
+2026-06-10,Google Ads,Search - Brand,4006,200,287.99,13,934.14
+2026-06-10,Google Ads,Search - Generic,12280,414,617.35,23,1586.84
+2026-06-10,Google Ads,Display Retargeting,9176,436,564.69,22,1350.74
+2026-06-10,Meta Ads,Prospecting - Lookalike,9796,216,115.72,11,547.99
+2026-06-10,Meta Ads,Retargeting - Cart,9697,154,102.84,8,361.47
+2026-06-10,Meta Ads,Awareness - Video,7380,138,122.01,5,356.61
+2026-06-10,TikTok Ads,Spark Ads - GenZ,13347,154,58.85,3,118.36
+2026-06-10,TikTok Ads,In-Feed - Launch,5764,67,32.82,1,38.07
+2026-06-10,Email,Newsletter - Weekly,5110,160,16.63,14,815.72
+2026-06-10,Email,Abandoned Cart Flow,8240,263,26.19,24,1481.28
+2026-06-10,Influencer,Micro-Influencer Wave 1,11389,258,146.01,12,616.35
+2026-06-10,Influencer,Micro-Influencer Wave 2,11792,264,105.08,12,588.98
+2026-06-11,Google Ads,Search - Brand,8592,396,525.71,28,1687.42
+2026-06-11,Google Ads,Search - Generic,11478,511,674.34,31,2081.66
+2026-06-11,Google Ads,Display Retargeting,9112,424,502.13,22,1540.1
+2026-06-11,Meta Ads,Prospecting - Lookalike,11936,165,132.82,7,384.6
+2026-06-11,Meta Ads,Retargeting - Cart,7840,97,72.39,3,146.28
+2026-06-11,Meta Ads,Awareness - Video,10864,113,56.66,5,286.73
+2026-06-11,TikTok Ads,Spark Ads - GenZ,9760,105,57.94,2,76.31
+2026-06-11,TikTok Ads,In-Feed - Launch,6970,87,38.01,3,84.26
+2026-06-11,Email,Newsletter - Weekly,8169,259,28.18,23,1479.81
+2026-06-11,Email,Abandoned Cart Flow,6944,251,28.84,19,976.58
+2026-06-11,Influencer,Micro-Influencer Wave 1,6426,145,64.38,4,206.55
+2026-06-11,Influencer,Micro-Influencer Wave 2,8561,180,83.17,7,301.66
+2026-06-12,Google Ads,Search - Brand,7799,358,508.95,25,1474.87
+2026-06-12,Google Ads,Search - Generic,7852,353,392.26,23,1566.33
+2026-06-12,Google Ads,Display Retargeting,5777,286,476.65,16,1213.78
+2026-06-12,Meta Ads,Prospecting - Lookalike,8183,160,96.25,8,465.99
+2026-06-12,Meta Ads,Retargeting - Cart,6760,90,45.69,4,238.32
+2026-06-12,Meta Ads,Awareness - Video,9869,172,92.4,6,385.31
+2026-06-12,TikTok Ads,Spark Ads - GenZ,7459,93,31.2,3,109.02
+2026-06-12,TikTok Ads,In-Feed - Launch,10709,161,59.61,4,142.36
+2026-06-12,Email,Newsletter - Weekly,5476,145,14.93,13,795.45
+2026-06-12,Email,Abandoned Cart Flow,7847,264,26.65,25,1145.24
+2026-06-12,Influencer,Micro-Influencer Wave 1,200,4,1.73,0,0.0
+2026-06-12,Influencer,Micro-Influencer Wave 2,11856,256,144.3,11,560.43
+2026-06-13,Google Ads,Search - Brand,6209,306,357.09,22,1157.63
+2026-06-13,Google Ads,Search - Generic,7369,337,590.44,18,1083.47
+2026-06-13,Google Ads,Display Retargeting,8454,391,562.2,23,1386.29
+2026-06-13,Meta Ads,Prospecting - Lookalike,9194,163,111.92,7,318.75
+2026-06-13,Meta Ads,Retargeting - Cart,8649,173,151.34,6,369.48
+2026-06-13,Meta Ads,Awareness - Video,4712,87,64.83,2,106.72
+2026-06-13,TikTok Ads,Spark Ads - GenZ,6024,55,23.27,2,77.87
+2026-06-13,TikTok Ads,In-Feed - Launch,7372,91,36.41,1,48.87
+2026-06-13,Email,Newsletter - Weekly,7529,237,20.83,20,1171.82
+2026-06-13,Email,Abandoned Cart Flow,4322,100,9.1,9,492.97
+2026-06-13,Influencer,Micro-Influencer Wave 1,5226,87,44.58,2,130.65
+2026-06-13,Influencer,Micro-Influencer Wave 2,8860,213,137.68,5,191.11
+2026-06-14,Google Ads,Search - Brand,4918,247,317.42,14,861.73
+2026-06-14,Google Ads,Search - Generic,6394,294,427.09,18,1268.73
+2026-06-14,Google Ads,Display Retargeting,5713,253,390.69,16,967.12
+2026-06-14,Meta Ads,Prospecting - Lookalike,7805,113,69.21,5,357.16
+2026-06-14,Meta Ads,Retargeting - Cart,7829,155,108.77,5,279.62
+2026-06-14,Meta Ads,Awareness - Video,6749,130,85.98,6,315.05
+2026-06-14,TikTok Ads,Spark Ads - GenZ,6899,48,18.28,2,85.1
+2026-06-14,TikTok Ads,In-Feed - Launch,6764,132,42.02,2,107.4
+2026-06-14,Email,Newsletter - Weekly,6878,199,16.32,18,1158.4
+2026-06-14,Email,Abandoned Cart Flow,4939,145,13.77,13,663.6
+2026-06-14,Influencer,Micro-Influencer Wave 1,8928,211,109.73,6,281.45
+2026-06-14,Influencer,Micro-Influencer Wave 2,5476,99,52.24,5,277.86
+2026-06-15,Google Ads,Search - Brand,9561,444,517.42,30,2182.92
+2026-06-15,Google Ads,Search - Generic,5312,252,475.71,20,1526.24
+2026-06-15,Google Ads,Display Retargeting,8173,399,498.45,31,2177.29
+2026-06-15,Meta Ads,Prospecting - Lookalike,8312,193,115.31,8,446.11
+2026-06-15,Meta Ads,Retargeting - Cart,5755,108,52.1,5,276.87
+2026-06-15,Meta Ads,Awareness - Video,6741,98,61.46,5,296.91
+2026-06-15,TikTok Ads,Spark Ads - GenZ,6383,54,23.73,1,40.48
+2026-06-15,TikTok Ads,In-Feed - Launch,7990,105,47.41,1,24.71
+2026-06-15,Email,Newsletter - Weekly,6651,247,32.19,26,1519.86
+2026-06-15,Email,Abandoned Cart Flow,4297,88,7.99,7,492.84
+2026-06-15,Influencer,Micro-Influencer Wave 1,9431,197,93.89,5,250.17
+2026-06-15,Influencer,Micro-Influencer Wave 2,9101,196,91.07,8,411.26
+2026-06-16,Google Ads,Search - Brand,5501,230,355.25,15,1165.7
+2026-06-16,Google Ads,Search - Generic,8453,363,507.42,25,1479.32
+2026-06-16,Google Ads,Display Retargeting,5798,277,436.97,21,1619.57
+2026-06-16,Meta Ads,Prospecting - Lookalike,6494,160,89.95,5,204.6
+2026-06-16,Meta Ads,Retargeting - Cart,6674,106,74.34,5,227.28
+2026-06-16,Meta Ads,Awareness - Video,6774,111,52.93,3,146.5
+2026-06-16,TikTok Ads,Spark Ads - GenZ,10204,130,57.16,1,49.55
+2026-06-16,TikTok Ads,In-Feed - Launch,9955,39,13.95,1,45.16
+2026-06-16,Email,Newsletter - Weekly,6237,179,16.3,16,1113.24
+2026-06-16,Email,Abandoned Cart Flow,6063,206,18.18,16,1064.78
+2026-06-16,Influencer,Micro-Influencer Wave 1,9243,216,95.35,6,327.5
+2026-06-16,Influencer,Micro-Influencer Wave 2,7589,119,69.95,3,187.07
+2026-06-17,Google Ads,Search - Brand,10111,479,807.5,33,2347.08
+2026-06-17,Google Ads,Search - Generic,9989,459,618.0,24,1544.04
+2026-06-17,Google Ads,Display Retargeting,8796,429,646.04,27,1328.01
+2026-06-17,Meta Ads,Prospecting - Lookalike,6391,107,66.29,5,354.43
+2026-06-17,Meta Ads,Retargeting - Cart,7519,128,79.96,5,241.87
+2026-06-17,Meta Ads,Awareness - Video,7513,148,99.23,7,409.29
+2026-06-17,TikTok Ads,Spark Ads - GenZ,4063,59,21.22,1,31.16
+2026-06-17,TikTok Ads,In-Feed - Launch,8085,89,26.62,3,85.45
+2026-06-17,Email,Newsletter - Weekly,7549,233,26.4,25,1227.06
+2026-06-17,Email,Abandoned Cart Flow,7198,207,22.05,19,1086.41
+2026-06-17,Influencer,Micro-Influencer Wave 1,6490,100,63.15,3,166.03
+2026-06-17,Influencer,Micro-Influencer Wave 2,6728,116,53.48,4,158.73
+2026-06-18,Google Ads,Search - Brand,10393,413,601.93,35,2442.75
+2026-06-18,Google Ads,Search - Generic,7420,305,338.5,23,1772.13
+2026-06-18,Google Ads,Display Retargeting,6328,255,225.37,15,961.36
+2026-06-18,Meta Ads,Prospecting - Lookalike,9949,205,139.35,8,402.68
+2026-06-18,Meta Ads,Retargeting - Cart,9606,180,80.1,6,288.81
+2026-06-18,Meta Ads,Awareness - Video,6137,124,79.3,5,327.54
+2026-06-18,TikTok Ads,Spark Ads - GenZ,5870,114,41.01,3,113.25
+2026-06-18,TikTok Ads,In-Feed - Launch,7327,100,42.6,2,62.03
+2026-06-18,Email,Newsletter - Weekly,11556,324,35.8,23,1328.55
+2026-06-18,Email,Abandoned Cart Flow,6882,219,12.96,20,1016.04
+2026-06-18,Influencer,Micro-Influencer Wave 1,7684,121,58.01,3,118.74
+2026-06-18,Influencer,Micro-Influencer Wave 2,6263,95,37.88,4,150.53
+2026-06-19,Google Ads,Search - Brand,6649,319,405.4,19,1269.39
+2026-06-19,Google Ads,Search - Generic,8906,359,491.28,18,1113.38
+2026-06-19,Google Ads,Display Retargeting,7020,291,379.47,16,1049.87
+2026-06-19,Meta Ads,Prospecting - Lookalike,8797,119,70.13,5,323.48
+2026-06-19,Meta Ads,Retargeting - Cart,4362,75,50.82,3,105.56
+2026-06-19,Meta Ads,Awareness - Video,7832,188,124.34,6,305.37
+2026-06-19,TikTok Ads,Spark Ads - GenZ,10040,157,68.83,5,173.55
+2026-06-19,TikTok Ads,In-Feed - Launch,6611,77,33.34,3,146.84
+2026-06-19,Email,Newsletter - Weekly,4490,138,15.33,13,714.56
+2026-06-19,Email,Abandoned Cart Flow,12031,299,25.04,27,2077.23
+2026-06-19,Influencer,Micro-Influencer Wave 1,5505,104,66.44,3,135.97
+2026-06-19,Influencer,Micro-Influencer Wave 2,7945,167,106.05,8,403.65
+2026-06-20,Google Ads,Search - Brand,6255,286,429.78,20,1299.9
+2026-06-20,Google Ads,Search - Generic,7573,386,418.2,27,1606.24
+2026-06-20,Google Ads,Display Retargeting,5376,250,385.15,17,844.79
+2026-06-20,Meta Ads,Prospecting - Lookalike,4423,95,36.37,5,295.85
+2026-06-20,Meta Ads,Retargeting - Cart,7748,133,59.72,6,391.18
+2026-06-20,Meta Ads,Awareness - Video,7177,110,72.43,4,193.78
+2026-06-20,TikTok Ads,Spark Ads - GenZ,7222,52,18.01,0,0.0
+2026-06-20,TikTok Ads,In-Feed - Launch,6043,100,38.89,1,46.72
+2026-06-20,Email,Newsletter - Weekly,8286,227,21.07,21,1532.47
+2026-06-20,Email,Abandoned Cart Flow,5072,125,13.68,12,720.59
+2026-06-20,Influencer,Micro-Influencer Wave 1,5016,120,71.23,3,145.18
+2026-06-20,Influencer,Micro-Influencer Wave 2,3859,87,45.97,2,95.47
+2026-06-21,Google Ads,Search - Brand,5843,283,431.33,19,1351.08
+2026-06-21,Google Ads,Search - Generic,6365,275,377.8,18,1242.76
+2026-06-21,Google Ads,Display Retargeting,5254,228,413.46,18,1060.47
+2026-06-21,Meta Ads,Prospecting - Lookalike,6611,122,83.96,5,322.59
+2026-06-21,Meta Ads,Retargeting - Cart,6285,111,83.43,5,279.86
+2026-06-21,Meta Ads,Awareness - Video,6239,109,70.95,4,195.96
+2026-06-21,TikTok Ads,Spark Ads - GenZ,4341,27,9.37,0,0.0
+2026-06-21,TikTok Ads,In-Feed - Launch,5393,13,6.43,0,0.0
+2026-06-21,Email,Newsletter - Weekly,8544,222,28.49,17,1052.47
+2026-06-21,Email,Abandoned Cart Flow,3943,118,12.48,10,657.11
+2026-06-21,Influencer,Micro-Influencer Wave 1,5928,106,53.34,4,171.08
+2026-06-21,Influencer,Micro-Influencer Wave 2,7109,176,72.57,8,515.87
+2026-06-22,Google Ads,Search - Brand,7235,342,553.28,22,1462.08
+2026-06-22,Google Ads,Search - Generic,4570,208,312.96,15,1102.85
+2026-06-22,Google Ads,Display Retargeting,5488,235,422.54,16,1065.6
+2026-06-22,Meta Ads,Prospecting - Lookalike,6692,98,79.21,3,137.95
+2026-06-22,Meta Ads,Retargeting - Cart,6039,60,35.19,2,119.88
+2026-06-22,Meta Ads,Awareness - Video,5660,121,95.15,6,319.66
+2026-06-22,TikTok Ads,Spark Ads - GenZ,7046,41,16.07,0,0.0
+2026-06-22,TikTok Ads,In-Feed - Launch,11184,156,43.76,4,163.92
+2026-06-22,Email,Newsletter - Weekly,6955,188,19.49,14,734.17
+2026-06-22,Email,Abandoned Cart Flow,7905,205,22.16,15,1111.78
+2026-06-22,Influencer,Micro-Influencer Wave 1,5489,104,60.04,3,147.44
+2026-06-22,Influencer,Micro-Influencer Wave 2,7785,185,113.83,6,280.96
+2026-06-23,Google Ads,Search - Brand,10886,531,640.61,37,2305.8
+2026-06-23,Google Ads,Search - Generic,6626,265,348.08,23,1601.55
+2026-06-23,Google Ads,Display Retargeting,2587,129,210.12,8,565.9
+2026-06-23,Meta Ads,Prospecting - Lookalike,5385,86,68.47,3,120.13
+2026-06-23,Meta Ads,Retargeting - Cart,6750,119,91.25,5,258.14
+2026-06-23,Meta Ads,Awareness - Video,8650,159,91.72,8,452.39
+2026-06-23,TikTok Ads,Spark Ads - GenZ,6863,87,29.21,2,80.06
+2026-06-23,TikTok Ads,In-Feed - Launch,6524,111,45.85,4,160.3
+2026-06-23,Email,Newsletter - Weekly,8669,273,27.35,24,1256.75
+2026-06-23,Email,Abandoned Cart Flow,7727,230,21.27,23,1149.96
+2026-06-23,Influencer,Micro-Influencer Wave 1,6134,147,84.68,5,250.04
+2026-06-23,Influencer,Micro-Influencer Wave 2,7166,99,51.6,5,213.63
+2026-06-24,Google Ads,Search - Brand,6406,274,378.59,17,1171.2
+2026-06-24,Google Ads,Search - Generic,7304,351,413.94,23,1453.47
+2026-06-24,Google Ads,Display Retargeting,7753,324,515.9,26,1484.31
+2026-06-24,Meta Ads,Prospecting - Lookalike,6106,96,87.04,3,205.26
+2026-06-24,Meta Ads,Retargeting - Cart,4756,66,38.48,2,105.71
+2026-06-24,Meta Ads,Awareness - Video,5727,84,64.09,4,250.38
+2026-06-24,TikTok Ads,Spark Ads - GenZ,7872,97,35.91,1,42.9
+2026-06-24,TikTok Ads,In-Feed - Launch,4918,39,18.3,1,43.15
+2026-06-24,Email,Newsletter - Weekly,8886,257,20.54,24,1549.3
+2026-06-24,Email,Abandoned Cart Flow,7085,205,23.46,16,860.96
+2026-06-24,Influencer,Micro-Influencer Wave 1,5206,105,48.33,2,84.71
+2026-06-24,Influencer,Micro-Influencer Wave 2,6507,91,50.7,4,196.34
+2026-06-25,Google Ads,Search - Brand,9847,495,773.85,35,2281.3
+2026-06-25,Google Ads,Search - Generic,8465,367,368.71,27,1510.69
+2026-06-25,Google Ads,Display Retargeting,5398,242,333.97,13,862.21
+2026-06-25,Meta Ads,Prospecting - Lookalike,8825,119,92.11,3,215.82
+2026-06-25,Meta Ads,Retargeting - Cart,6377,118,54.93,5,284.14
+2026-06-25,Meta Ads,Awareness - Video,6955,109,60.79,6,331.48
+2026-06-25,TikTok Ads,Spark Ads - GenZ,9846,97,36.27,3,81.05
+2026-06-25,TikTok Ads,In-Feed - Launch,4951,81,26.7,0,0.0
+2026-06-25,Email,Newsletter - Weekly,4631,142,14.35,8,462.89
+2026-06-25,Email,Abandoned Cart Flow,7905,248,28.16,21,1379.7
+2026-06-25,Influencer,Micro-Influencer Wave 1,5883,84,37.21,1,56.08
+2026-06-25,Influencer,Micro-Influencer Wave 2,4416,93,49.11,3,176.73
+2026-06-26,Google Ads,Search - Brand,6495,308,433.63,21,1751.39
+2026-06-26,Google Ads,Search - Generic,4666,234,359.86,15,1170.52
+2026-06-26,Google Ads,Display Retargeting,3924,168,192.56,12,673.15
+2026-06-26,Meta Ads,Prospecting - Lookalike,8084,139,83.85,6,317.11
+2026-06-26,Meta Ads,Retargeting - Cart,5309,155,93.39,3,144.79
+2026-06-26,Meta Ads,Awareness - Video,4983,106,72.22,5,260.2
+2026-06-26,TikTok Ads,Spark Ads - GenZ,6785,71,28.05,2,85.38
+2026-06-26,TikTok Ads,In-Feed - Launch,8206,114,51.65,3,128.61
+2026-06-26,Email,Newsletter - Weekly,9462,258,22.49,20,1229.27
+2026-06-26,Email,Abandoned Cart Flow,3914,124,12.2,12,655.5
+2026-06-26,Influencer,Micro-Influencer Wave 1,6923,169,112.23,4,197.82
+2026-06-26,Influencer,Micro-Influencer Wave 2,7831,168,88.76,8,263.06
+2026-06-27,Google Ads,Search - Brand,5712,267,399.44,22,1640.89
+2026-06-27,Google Ads,Search - Generic,5929,297,371.27,23,1828.14
+2026-06-27,Google Ads,Display Retargeting,8324,378,502.86,20,1349.69
+2026-06-27,Meta Ads,Prospecting - Lookalike,4604,68,36.31,2,109.55
+2026-06-27,Meta Ads,Retargeting - Cart,6821,106,79.95,4,194.79
+2026-06-27,Meta Ads,Awareness - Video,6746,174,118.79,7,299.46
+2026-06-27,TikTok Ads,Spark Ads - GenZ,6034,78,29.39,1,33.2
+2026-06-27,TikTok Ads,In-Feed - Launch,8706,154,53.41,5,152.86
+2026-06-27,Email,Newsletter - Weekly,8626,267,30.5,19,1243.0
+2026-06-27,Email,Abandoned Cart Flow,6372,212,24.11,19,1048.67
+2026-06-27,Influencer,Micro-Influencer Wave 1,7629,150,71.7,3,108.55
+2026-06-27,Influencer,Micro-Influencer Wave 2,5570,135,76.23,4,217.76
+2026-06-28,Google Ads,Search - Brand,5216,236,321.5,18,942.88
+2026-06-28,Google Ads,Search - Generic,5187,199,267.75,16,975.3
+2026-06-28,Google Ads,Display Retargeting,5746,278,451.58,19,1339.08
+2026-06-28,Meta Ads,Prospecting - Lookalike,4814,113,97.12,5,191.63
+2026-06-28,Meta Ads,Retargeting - Cart,5668,115,70.02,6,358.23
+2026-06-28,Meta Ads,Awareness - Video,5424,98,55.16,4,202.25
+2026-06-28,TikTok Ads,Spark Ads - GenZ,8522,174,54.66,1,38.04
+2026-06-28,TikTok Ads,In-Feed - Launch,4087,49,21.8,2,83.22
+2026-06-28,Email,Newsletter - Weekly,6269,138,13.85,12,781.34
+2026-06-28,Email,Abandoned Cart Flow,5421,153,11.91,10,511.32
+2026-06-28,Influencer,Micro-Influencer Wave 1,4001,85,43.12,2,80.25
+2026-06-28,Influencer,Micro-Influencer Wave 2,1263,32,14.96,0,0.0
+2026-06-29,Google Ads,Search - Brand,9943,453,555.59,29,2274.34
+2026-06-29,Google Ads,Search - Generic,7854,347,417.2,17,1083.23
+2026-06-29,Google Ads,Display Retargeting,8650,427,396.18,25,1508.85
+2026-06-29,Meta Ads,Prospecting - Lookalike,7993,139,88.7,6,286.64
+2026-06-29,Meta Ads,Retargeting - Cart,9868,194,120.05,11,741.96
+2026-06-29,Meta Ads,Awareness - Video,9865,58,46.63,3,213.15
+2026-06-29,TikTok Ads,Spark Ads - GenZ,10474,191,86.47,8,447.62
+2026-06-29,TikTok Ads,In-Feed - Launch,8433,48,18.31,1,40.6
+2026-06-29,Email,Newsletter - Weekly,5506,129,11.47,12,871.71
+2026-06-29,Email,Abandoned Cart Flow,9833,336,33.19,24,1352.6
+2026-06-29,Influencer,Micro-Influencer Wave 1,7482,134,74.3,5,274.12
+2026-06-29,Influencer,Micro-Influencer Wave 2,7443,92,46.93,3,173.35
+2026-06-30,Google Ads,Search - Brand,7078,333,486.49,23,1666.22
+2026-06-30,Google Ads,Search - Generic,6886,294,410.87,18,1243.15
+2026-06-30,Google Ads,Display Retargeting,6778,311,428.86,22,1349.09
+2026-06-30,Meta Ads,Prospecting - Lookalike,7550,138,92.42,6,411.86
+2026-06-30,Meta Ads,Retargeting - Cart,6206,110,54.62,5,230.39
+2026-06-30,Meta Ads,Awareness - Video,7675,126,85.35,4,200.95
+2026-06-30,TikTok Ads,Spark Ads - GenZ,11210,147,53.85,4,212.65
+2026-06-30,TikTok Ads,In-Feed - Launch,7764,71,25.48,1,35.24
+2026-06-30,Email,Newsletter - Weekly,5610,143,12.52,13,740.35
+2026-06-30,Email,Abandoned Cart Flow,7822,274,32.72,23,1263.92
+2026-06-30,Influencer,Micro-Influencer Wave 1,6466,147,78.37,4,165.96
+2026-06-30,Influencer,Micro-Influencer Wave 2,6662,141,62.25,6,262.38
